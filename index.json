@@ -1,16 +1,16 @@
 {
   "version": 1,
   "name": "a.cloud Official Registry",
-  "generated_at": 1797704821,
+  "generated_at": 1797706959,
   "public_key_ed25519": "4fbe307623e688eea1a533d7ec78e674064e54e0e3ce5c3a33103e1392fcad57",
   "packages": [
     {
       "id": "docs-editor",
-      "name": "Docs Editor",
-      "version": "1.0.0",
-      "description": "Blazing-fast package-preserving DOCX word processor plugin with headings, rich formatting, and instant Drive save.",
+      "name": "Docs Engine (.docx)",
+      "version": "2.0.0",
+      "description": "Full Rust/WASM Word Processor Engine for DOCX & DOCM \u2014 live collaboration, tracked changes, comments, tables, styles, and AI Companion.",
       "author": "a-cloud-dev/plugins",
-      "category": "productivity",
+      "category": "editors",
       "runtime": "wasm",
       "minZone": "public",
       "dependsOn": [],
@@ -25,9 +25,9 @@
       "videoUrl": null,
       "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/docs-editor/README.md",
       "homeUrl": "/apps/docs-editor",
-      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/docs-editor-1.0.0.acpkg",
-      "sha256": "3d2d4d91f2f9042aa63fda9d013f16dc4fb9e85a697ce5ad05dbb59d4867fa90",
-      "signatureEd25519": "d0c2d9968216e6c30aef0f9f2a0751378fe645f42eae08a6975711a3499b098aa5be947d412b2b1b627d96f6b26f2de60180844ca228b8fec32853a0be738e0a"
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/docs-editor-2.0.0.acpkg",
+      "sha256": "28e2c6cfcfdf77ad0b24e2defc5458e087cef16e115e472b2c9d946d0eb305df",
+      "signatureEd25519": "da5fab12cdb4f3639f9e56c48587ea4e4ab1213326cdd61467ff94e4246050c9b4f21a590759135b78a673beaf36d84f63ae34884afbdd79a048811f69f2d608"
     },
     {
       "id": "forms",
@@ -139,9 +139,34 @@
       "signatureEd25519": "ec84a70a75719878b00b9ccfeb59eb3cbf2291230ba6eaf1e6d22f21f6d25b01ae28e6edbce35c883123d33931e4708043cda155d59d28ed45117a44d4fc570d"
     },
     {
+      "id": "pdf-editor",
+      "name": "PDF Engine (.pdf)",
+      "version": "1.0.0",
+      "description": "Full Rust/WASM PDF Viewer & Annotator Engine \u2014 fast page tiling, highlights, comments, form viewing, and instant Drive integration.",
+      "author": "a-cloud-dev/plugins",
+      "category": "editors",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "storage:kv",
+        "files:read",
+        "files:write"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/pdf-editor/icon.svg",
+      "screenshots": [],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/pdf-editor/README.md",
+      "homeUrl": "/apps/pdf-editor",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/pdf-editor-1.0.0.acpkg",
+      "sha256": "d318a8df01184375a41113fc0372ef71e928a71b39e2d715e09d02b12972a007",
+      "signatureEd25519": "959553c14c6ee59e9a2bcb09e8d702ad6be893fbc309634247375116b96ec2a2c2c2a12b8d1a098d626cefaf27528c7c7880566806114e118b8e4e4cccf5c100"
+    },
+    {
       "id": "projects",
       "name": "Projects",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "description": "Kanban boards, backlogs, sprint roadmaps, team assignees, and Drive links \u2014 installable with 1 click.",
       "author": "a-cloud-dev/plugins",
       "category": "engineering",
@@ -167,17 +192,17 @@
       "videoUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/demo.mp4",
       "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/README.md",
       "homeUrl": "/apps/projects",
-      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects-2.0.0.acpkg",
-      "sha256": "6b80505f6cce2a96dd727fa8d317e6bfc44e8d60d1125919a948baf9732a3d9c",
-      "signatureEd25519": "f0ea18d6b6d651a1fd3e082ac0a8f2d0eac0ae2ac187c381c70c50be88a9bcf9050676f28338617614829df7f3354999a77c0b05d578302699e0f1ab6d40a009"
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects-2.1.0.acpkg",
+      "sha256": "a9a5105005be29a65c48c6509b072fc9d21c76754c7507df6f4df2afda904234",
+      "signatureEd25519": "e5a12bd4a776644d0df1954056895520dc60b84cce9f8e5de5c89d2887e33ed2a71c62def4ebab6c75e7184e767c218fb5ba71eef3cb53356e72b552776f2c0e"
     },
     {
       "id": "sheets-editor",
-      "name": "Sheets Editor",
-      "version": "1.0.0",
-      "description": "Blazing-fast spreadsheet editor plugin for XLSX workbooks with multi-sheet tabs, formula engine, and package-preserving Drive save.",
+      "name": "Sheets Engine (.xlsx)",
+      "version": "2.0.0",
+      "description": "Full Rust/WASM Spreadsheet Engine for XLSX & XLSM \u2014 live collaboration, full formula engine, multi-sheet formatting, and AI Companion.",
       "author": "a-cloud-dev/plugins",
-      "category": "productivity",
+      "category": "editors",
       "runtime": "wasm",
       "minZone": "public",
       "dependsOn": [],
@@ -192,17 +217,17 @@
       "videoUrl": null,
       "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/sheets-editor/README.md",
       "homeUrl": "/apps/sheets-editor",
-      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/sheets-editor-1.0.0.acpkg",
-      "sha256": "544445c7d2fb9c364968a67c7cee7d333debccd30f43ec7275c609f4a6157628",
-      "signatureEd25519": "1b08f7107812f6968158b408615c1b1ef997ae472d27b57b1f37cb38d77a4d384f1687647b359520914a7b220c9a891bb1661823130dffef0aea356772353a02"
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/sheets-editor-2.0.0.acpkg",
+      "sha256": "643fb3e3b013638a7b30ab9182199e5437ff2ce926d612580c716a37d8f27fbd",
+      "signatureEd25519": "23768f152f5a601daf609ab20d386624f00e200c0aacf2059fece2496c9d906a7516d9df135c41cc57625d3f61bb889c1e2974df3997b715842b8e1055d78604"
     },
     {
       "id": "slides-editor",
-      "name": "Slides Editor",
-      "version": "1.0.0",
-      "description": "Blazing-fast presentation editor plugin for PPTX decks with filmstrip navigation, theme switcher, presenter mode, and Drive save.",
+      "name": "Slides Engine (.pptx)",
+      "version": "2.0.0",
+      "description": "Full Rust/WASM Presentation Engine for PPTX & PPTM \u2014 live collaboration, shapes, images, master layouts, SlideShow, and AI Companion.",
       "author": "a-cloud-dev/plugins",
-      "category": "productivity",
+      "category": "editors",
       "runtime": "wasm",
       "minZone": "public",
       "dependsOn": [],
@@ -217,14 +242,14 @@
       "videoUrl": null,
       "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/slides-editor/README.md",
       "homeUrl": "/apps/slides-editor",
-      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/slides-editor-1.0.0.acpkg",
-      "sha256": "c6772603f6f7c201ec30025adbdff9e56da745fee861cfdf4ad5d5347bfa82d1",
-      "signatureEd25519": "8aecfe7d306f2c6d63e684ec53f82238cc3ba62c0b8e98ade4086b39267a7aae77c208aaf336f318157e81fcf4a468906f49369cddcd139bffe83e2ef830630f"
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/slides-editor-2.0.0.acpkg",
+      "sha256": "8132365b16b19696d04319eef2d2dce24bbf56ac3e7b66aa7bd36211a6dc1f5e",
+      "signatureEd25519": "b34341e4580b0d432d84f8208dd863490816b9110e3d0f45b55d9d27d732c420341c0aa7afa55357244022ab5a4a456746584a9cca6e22a2ecad2e62cfbbc604"
     },
     {
       "id": "wiki",
       "name": "Wiki",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "description": "Spaces, collaborative Markdown pages, revision history, stars, and Drive attachments \u2014 installable with 1 click.",
       "author": "a-cloud-dev/plugins",
       "category": "knowledge",
@@ -248,9 +273,9 @@
       "videoUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki/demo.mp4",
       "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki/README.md",
       "homeUrl": "/apps/wiki",
-      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki-2.0.0.acpkg",
-      "sha256": "ad7a9b25d4f19da96ed0c4d7d9504721221c1616f7d21508ee78b0c872692c92",
-      "signatureEd25519": "647477bc2dbc6ab7baf7bf29aae7e54697b20e9bcc96300cb87a5ab88c20fbcedc6a0946b34b1a710e3ac3a1820bebc329b32685888e96cf8b117a1a1fbed50e"
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki-2.1.0.acpkg",
+      "sha256": "16cd8f821a33121ef2f221da65f91bac42dafde0ca5d98cf84e35b16b3e0dce5",
+      "signatureEd25519": "bfaaf95cf5e7a068ba6b0eed3fe9bbc2d47f9347c743a77d9d03147db5740db95d649c913b66a157c5e0441d04aacd25581fbfb85f34fbefd5888d7ffe3e480f"
     }
   ]
 }
