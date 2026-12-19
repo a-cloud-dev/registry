@@ -10,7 +10,7 @@ Signed 1-click plugin catalog for [a.cloud](https://github.com/a-cloud-dev/a.clo
 
 | Plugin | Version | Category | Min Zone | Runtime |
 | --- | --- | --- | --- | --- |
-| **Markdown Pro** (`markdown-pro`) | `1.0.0` | `editors` (, ) | `public` | `wasm` |
+| **Markdown Pro** (`markdown-pro`) | `1.0.0` | `editors` (`.md`, `.markdown`) | `public` | `wasm` |
 | **Paperless-ngx** (`paperless-ngx`) | `1.0.0` | `documents` | `vpn` | `wasm` |
 | **GitHub for Projects** (`github-projects`) | `1.0.0` | `developer` | `vpn` | `wasm` |
 | **Forms & Surveys** (`forms`) | `1.0.0` | `productivity` | `public` | `wasm` |
