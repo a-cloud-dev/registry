@@ -2,7 +2,7 @@
 
 This repository is for the catalog that connects [first-party plugins](https://github.com/a-cloud-dev/plugins) to the a.cloud store.
 
-**Current status** · There is no live registry URL or public verification key yet. The [registry proposal in a.cloud](https://github.com/HenrySchwerdt/a.cloud/pull/33) contains the working schema and publishing instructions.
+**Current status** · There is no live registry URL or public verification key yet. The [registry proposal in a.cloud](https://github.com/a-cloud-dev/a.cloud/pull/33) contains the working schema and publishing instructions.
 
 ## Publication model
 
