@@ -1,8 +1,8 @@
 {
   "version": 1,
   "name": "a.cloud Official Registry",
-  "generated_at": 1797701433,
-  "public_key_ed25519": "90afb4374dd38b3ed5500b91734aa7bd3e194303f599b1e01a478bb54ea22c3c",
+  "generated_at": 1797702768,
+  "public_key_ed25519": "4fbe307623e688eea1a533d7ec78e674064e54e0e3ce5c3a33103e1392fcad57",
   "packages": [
     {
       "id": "forms",
@@ -26,7 +26,7 @@
       "homeUrl": "/apps/forms",
       "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/forms-1.0.0.acpkg",
       "sha256": "e58ac99eb403b86f277ed2b660ec7a6ec22027e7748dc31166335d5db81ed218",
-      "signatureEd25519": "0e14802b82aa3a3aee3083e17f3d973a2d81a9abcecb8e428a212c3fcf207879e91af372d087096714aabc70110b49fd5ef646897fa37c2113dedd6a58e8f50c"
+      "signatureEd25519": "e09ebae9ceaa32483aff97ad9bc9551ccc3a4c36b7dd242e2324ebb2946acc0e721bd430b75d08387a67f241470e4084c7ab997406c124e9baddefd24db5e906"
     },
     {
       "id": "github-projects",
@@ -56,7 +56,35 @@
       "homeUrl": "/apps/github-projects",
       "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/github-projects-1.0.0.acpkg",
       "sha256": "28faf6fbffb185bdb412417891cf4a9a506819b121d71ab53caea47d6c23ee82",
-      "signatureEd25519": "60b7bd7f3e4e5293d5ddd0dc440d79c219fb846a4ba46f5573dcc08b39e2b88617f2f4cc5506f1301d93b311e7bb92d8a7df6f430e7d35032b4733c30ebaa408"
+      "signatureEd25519": "7c125c56c1a4e85ab0e110928a567dfe7be66a5c90244e6eaa891a9044b6e370cea17326ce76afce0ba5e49158eccd8d8b005a64cb96722145f4883f18e9520c"
+    },
+    {
+      "id": "markdown-pro",
+      "name": "Markdown Pro",
+      "version": "1.0.0",
+      "description": "Split-pane Markdown & MDX editor plugin for a.cloud Drive with live preview, ETag-safe saving, and PostgreSQL-backed plugin KV.",
+      "author": "a.cloud",
+      "category": "editors",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [
+        "files"
+      ],
+      "scopes": [
+        "storage:kv",
+        "files:read",
+        "files:write",
+        "ai:tools"
+      ],
+      "httpHosts": [],
+      "iconUrl": null,
+      "screenshots": [],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/markdown-pro/README.md",
+      "homeUrl": "/apps/markdown-pro",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/markdown-pro-1.0.0.acpkg",
+      "sha256": "64af243dd1c295bc18d9ea141f77ce58247db06dd8f5b4ea34dfc2d9039d2881",
+      "signatureEd25519": "e7820fc980efbe59f258f7ccbd9e4d3f5c612cd7b7332a82583a3a713bff173272795061d273483d6213b5df22560b8ed28fa3531e4823438633775ea53a2e0f"
     },
     {
       "id": "paperless-ngx",
@@ -86,7 +114,7 @@
       "homeUrl": "/apps/paperless-ngx",
       "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/paperless-ngx-1.0.0.acpkg",
       "sha256": "43c4a52bd959c5c4a52549da66160ac08396acf7c9b3f486656cc5b7fc35878b",
-      "signatureEd25519": "cefe17a98ac355b6364b3e0e8e4c09f3565af31102aef654b762c49f06cb5e9c8bc1a4701b4026583d61c70b26fb5a1e52b7098b3d246d921a08a53532b2c10f"
+      "signatureEd25519": "ec84a70a75719878b00b9ccfeb59eb3cbf2291230ba6eaf1e6d22f21f6d25b01ae28e6edbce35c883123d33931e4708043cda155d59d28ed45117a44d4fc570d"
     }
   ]
 }
