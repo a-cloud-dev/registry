@@ -1,0 +1,37 @@
+name: sign-registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/**'
+      - 'tools/sign_registry.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sign:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Install cryptography
+        run: python3 -m pip install --quiet cryptography
+      - name: Sign packages and index.json
+        env:
+          REGISTRY_SIGNING_KEY: ${{ secrets.REGISTRY_SIGNING_KEY }}
+        run: python3 tools/sign_registry.py
+      - name: Commit signed index
+        run: |
+          git config user.name "a.cloud Registry Bot"
+          git config user.email "registry-bot@a-cloud-dev.invalid"
+          git add index.json index.json.sig
+          if git diff --cached --quiet; then
+            echo "No signature changes"
+            exit 0
+          fi
+          git commit -m "chore(registry): sign index.json and packages [skip ci]"
+          git push origin main
