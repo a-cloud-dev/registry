@@ -21,7 +21,9 @@ RAW_BASE = "https://raw.githubusercontent.com/a-cloud-dev/registry/main"
 def read_manifest_from_acpkg(acpkg_path: Path) -> dict:
     tar_bytes = subprocess.check_output(["zstd", "-d", "-q", "-c", str(acpkg_path)])
     with tarfile.open(fileobj=io.BytesIO(tar_bytes), mode="r:") as tar:
-        member = tar.getmember("plugin.toml")
+        names = set(tar.getnames())
+        target = "manifest.toml" if "manifest.toml" in names else "plugin.toml"
+        member = tar.getmember(target)
         f = tar.extractfile(member)
         assert f is not None
         return tomllib.loads(f.read().decode("utf-8"))
