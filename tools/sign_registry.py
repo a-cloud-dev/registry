@@ -1,6 +1,8 @@
 import hashlib
+import io
 import json
 import os
+import subprocess
 import tarfile
 import time
 import tomllib
@@ -17,7 +19,8 @@ RAW_BASE = "https://raw.githubusercontent.com/a-cloud-dev/registry/main"
 
 
 def read_manifest_from_acpkg(acpkg_path: Path) -> dict:
-    with tarfile.open(acpkg_path, "r:gz") as tar:
+    tar_bytes = subprocess.check_output(["zstd", "-d", "-q", "-c", str(acpkg_path)])
+    with tarfile.open(fileobj=io.BytesIO(tar_bytes), mode="r:") as tar:
         member = tar.getmember("plugin.toml")
         f = tar.extractfile(member)
         assert f is not None
