@@ -1,9 +1,34 @@
 {
   "version": 1,
   "name": "a.cloud Official Registry",
-  "generated_at": 1797702768,
+  "generated_at": 1797704821,
   "public_key_ed25519": "4fbe307623e688eea1a533d7ec78e674064e54e0e3ce5c3a33103e1392fcad57",
   "packages": [
+    {
+      "id": "docs-editor",
+      "name": "Docs Editor",
+      "version": "1.0.0",
+      "description": "Blazing-fast package-preserving DOCX word processor plugin with headings, rich formatting, and instant Drive save.",
+      "author": "a-cloud-dev/plugins",
+      "category": "productivity",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "storage:kv",
+        "files:read",
+        "files:write"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/docs-editor/icon.svg",
+      "screenshots": [],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/docs-editor/README.md",
+      "homeUrl": "/apps/docs-editor",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/docs-editor-1.0.0.acpkg",
+      "sha256": "3d2d4d91f2f9042aa63fda9d013f16dc4fb9e85a697ce5ad05dbb59d4867fa90",
+      "signatureEd25519": "d0c2d9968216e6c30aef0f9f2a0751378fe645f42eae08a6975711a3499b098aa5be947d412b2b1b627d96f6b26f2de60180844ca228b8fec32853a0be738e0a"
+    },
     {
       "id": "forms",
       "name": "Forms & Surveys",
@@ -61,30 +86,27 @@
     {
       "id": "markdown-pro",
       "name": "Markdown Pro",
-      "version": "1.0.0",
-      "description": "Split-pane Markdown & MDX editor plugin for a.cloud Drive with live preview, ETag-safe saving, and PostgreSQL-backed plugin KV.",
-      "author": "a.cloud",
+      "version": "1.1.0",
+      "description": "React + TypeScript + Rust WASM split-pane Markdown editor plugin with outline, interactive tasklists, GFM tables, and persistent preferences.",
+      "author": "a-cloud-dev/plugins",
       "category": "editors",
       "runtime": "wasm",
       "minZone": "public",
-      "dependsOn": [
-        "files"
-      ],
+      "dependsOn": [],
       "scopes": [
         "storage:kv",
         "files:read",
-        "files:write",
-        "ai:tools"
+        "files:write"
       ],
       "httpHosts": [],
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/markdown-pro/icon.svg",
       "screenshots": [],
       "videoUrl": null,
       "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/markdown-pro/README.md",
       "homeUrl": "/apps/markdown-pro",
-      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/markdown-pro-1.0.0.acpkg",
-      "sha256": "64af243dd1c295bc18d9ea141f77ce58247db06dd8f5b4ea34dfc2d9039d2881",
-      "signatureEd25519": "e7820fc980efbe59f258f7ccbd9e4d3f5c612cd7b7332a82583a3a713bff173272795061d273483d6213b5df22560b8ed28fa3531e4823438633775ea53a2e0f"
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/markdown-pro-1.1.0.acpkg",
+      "sha256": "dba984d02c813254b218e515a5a7756dd214622c96708168f9c8b5333a8fe553",
+      "signatureEd25519": "b7fdb5fb256b72c9fbd0bccef9ab633dd9e65b709643a84e9ea96ea8d608f16f49d3db39513c608422633417e7b16759c888cec1b1d176bba9d3809ebb7f7005"
     },
     {
       "id": "paperless-ngx",
@@ -115,6 +137,120 @@
       "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/paperless-ngx-1.0.0.acpkg",
       "sha256": "43c4a52bd959c5c4a52549da66160ac08396acf7c9b3f486656cc5b7fc35878b",
       "signatureEd25519": "ec84a70a75719878b00b9ccfeb59eb3cbf2291230ba6eaf1e6d22f21f6d25b01ae28e6edbce35c883123d33931e4708043cda155d59d28ed45117a44d4fc570d"
+    },
+    {
+      "id": "projects",
+      "name": "Projects",
+      "version": "2.0.0",
+      "description": "Kanban boards, backlogs, sprint roadmaps, team assignees, and Drive links \u2014 installable with 1 click.",
+      "author": "a-cloud-dev/plugins",
+      "category": "engineering",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "storage:collections",
+        "storage:kv",
+        "users:read",
+        "files:read",
+        "entity:links"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/board.webp",
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/board-dark.webp",
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/backlog.webp",
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/roadmap.webp",
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/reports.webp"
+      ],
+      "videoUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/demo.mp4",
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects/README.md",
+      "homeUrl": "/apps/projects",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/projects-2.0.0.acpkg",
+      "sha256": "6b80505f6cce2a96dd727fa8d317e6bfc44e8d60d1125919a948baf9732a3d9c",
+      "signatureEd25519": "f0ea18d6b6d651a1fd3e082ac0a8f2d0eac0ae2ac187c381c70c50be88a9bcf9050676f28338617614829df7f3354999a77c0b05d578302699e0f1ab6d40a009"
+    },
+    {
+      "id": "sheets-editor",
+      "name": "Sheets Editor",
+      "version": "1.0.0",
+      "description": "Blazing-fast spreadsheet editor plugin for XLSX workbooks with multi-sheet tabs, formula engine, and package-preserving Drive save.",
+      "author": "a-cloud-dev/plugins",
+      "category": "productivity",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "storage:kv",
+        "files:read",
+        "files:write"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/sheets-editor/icon.svg",
+      "screenshots": [],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/sheets-editor/README.md",
+      "homeUrl": "/apps/sheets-editor",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/sheets-editor-1.0.0.acpkg",
+      "sha256": "544445c7d2fb9c364968a67c7cee7d333debccd30f43ec7275c609f4a6157628",
+      "signatureEd25519": "1b08f7107812f6968158b408615c1b1ef997ae472d27b57b1f37cb38d77a4d384f1687647b359520914a7b220c9a891bb1661823130dffef0aea356772353a02"
+    },
+    {
+      "id": "slides-editor",
+      "name": "Slides Editor",
+      "version": "1.0.0",
+      "description": "Blazing-fast presentation editor plugin for PPTX decks with filmstrip navigation, theme switcher, presenter mode, and Drive save.",
+      "author": "a-cloud-dev/plugins",
+      "category": "productivity",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "storage:kv",
+        "files:read",
+        "files:write"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/slides-editor/icon.svg",
+      "screenshots": [],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/slides-editor/README.md",
+      "homeUrl": "/apps/slides-editor",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/slides-editor-1.0.0.acpkg",
+      "sha256": "c6772603f6f7c201ec30025adbdff9e56da745fee861cfdf4ad5d5347bfa82d1",
+      "signatureEd25519": "8aecfe7d306f2c6d63e684ec53f82238cc3ba62c0b8e98ade4086b39267a7aae77c208aaf336f318157e81fcf4a468906f49369cddcd139bffe83e2ef830630f"
+    },
+    {
+      "id": "wiki",
+      "name": "Wiki",
+      "version": "2.0.0",
+      "description": "Spaces, collaborative Markdown pages, revision history, stars, and Drive attachments \u2014 installable with 1 click.",
+      "author": "a-cloud-dev/plugins",
+      "category": "knowledge",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "storage:collections",
+        "storage:kv",
+        "users:read",
+        "files:read",
+        "entity:links"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki/wiki.webp",
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki/editor.webp",
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki/search.webp"
+      ],
+      "videoUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki/demo.mp4",
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki/README.md",
+      "homeUrl": "/apps/wiki",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/wiki-2.0.0.acpkg",
+      "sha256": "ad7a9b25d4f19da96ed0c4d7d9504721221c1616f7d21508ee78b0c872692c92",
+      "signatureEd25519": "647477bc2dbc6ab7baf7bf29aae7e54697b20e9bcc96300cb87a5ab88c20fbcedc6a0946b34b1a710e3ac3a1820bebc329b32685888e96cf8b117a1a1fbed50e"
     }
   ]
 }
