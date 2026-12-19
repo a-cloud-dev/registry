@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "name": "a.cloud Official Registry",
+  "generated_at": 1797701433,
+  "public_key_ed25519": "90afb4374dd38b3ed5500b91734aa7bd3e194303f599b1e01a478bb54ea22c3c",
+  "packages": [
+    {
+      "id": "forms",
+      "name": "Forms & Surveys",
+      "version": "1.0.0",
+      "description": "Publicly shareable forms with one-way diode sync into Drive & Projects plus AI chart summaries.",
+      "author": "a.cloud",
+      "category": "productivity",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "storage:collections",
+        "ai:tools"
+      ],
+      "httpHosts": [],
+      "iconUrl": null,
+      "screenshots": [],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/forms/README.md",
+      "homeUrl": "/apps/forms",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/forms-1.0.0.acpkg",
+      "sha256": "e58ac99eb403b86f277ed2b660ec7a6ec22027e7748dc31166335d5db81ed218",
+      "signatureEd25519": "0e14802b82aa3a3aee3083e17f3d973a2d81a9abcecb8e428a212c3fcf207879e91af372d087096714aabc70110b49fd5ef646897fa37c2113dedd6a58e8f50c"
+    },
+    {
+      "id": "github-projects",
+      "name": "GitHub for Projects",
+      "version": "1.0.0",
+      "description": "Sync GitHub pull requests, CI statuses and smart commits directly onto a.cloud Projects boards.",
+      "author": "a.cloud",
+      "category": "developer",
+      "runtime": "wasm",
+      "minZone": "vpn",
+      "dependsOn": [
+        "projects"
+      ],
+      "scopes": [
+        "projects:read",
+        "projects:write",
+        "webhooks:receive",
+        "ai:tools"
+      ],
+      "httpHosts": [
+        "api.github.com"
+      ],
+      "iconUrl": null,
+      "screenshots": [],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/github-projects/README.md",
+      "homeUrl": "/apps/github-projects",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/github-projects-1.0.0.acpkg",
+      "sha256": "28faf6fbffb185bdb412417891cf4a9a506819b121d71ab53caea47d6c23ee82",
+      "signatureEd25519": "60b7bd7f3e4e5293d5ddd0dc440d79c219fb846a4ba46f5573dcc08b39e2b88617f2f4cc5506f1301d93b311e7bb92d8a7df6f430e7d35032b4733c30ebaa408"
+    },
+    {
+      "id": "paperless-ngx",
+      "name": "Paperless-ngx",
+      "version": "1.0.0",
+      "description": "Document archiving, OCR indexing, Drive virtual inbox mount and AI invoice lookup.",
+      "author": "a.cloud",
+      "category": "documents",
+      "runtime": "wasm",
+      "minZone": "vpn",
+      "dependsOn": [
+        "files"
+      ],
+      "scopes": [
+        "files:read",
+        "files:write",
+        "search:write",
+        "ai:tools"
+      ],
+      "httpHosts": [
+        "${config.base_url}"
+      ],
+      "iconUrl": null,
+      "screenshots": [],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/paperless-ngx/README.md",
+      "homeUrl": "/apps/paperless-ngx",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/paperless-ngx-1.0.0.acpkg",
+      "sha256": "43c4a52bd959c5c4a52549da66160ac08396acf7c9b3f486656cc5b7fc35878b",
+      "signatureEd25519": "cefe17a98ac355b6364b3e0e8e4c09f3565af31102aef654b762c49f06cb5e9c8bc1a4701b4026583d61c70b26fb5a1e52b7098b3d246d921a08a53532b2c10f"
+    }
+  ]
+}
