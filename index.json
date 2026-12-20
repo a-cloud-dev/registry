@@ -1,9 +1,35 @@
 {
   "version": 1,
   "name": "a.cloud Official Registry",
-  "generated_at": 1797706959,
+  "generated_at": 1797763910,
   "public_key_ed25519": "4fbe307623e688eea1a533d7ec78e674064e54e0e3ce5c3a33103e1392fcad57",
   "packages": [
+    {
+      "id": "diagrams",
+      "name": "Graphviz Diagrams",
+      "version": "1.1.0",
+      "description": "Edit Graphviz DOT diagrams with a live local preview and PNG export.",
+      "author": "a-cloud-dev/plugins",
+      "category": "editors",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "files:read",
+        "files:write"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/diagrams/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/diagrams/editor.png"
+      ],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/diagrams/README.md",
+      "homeUrl": "/apps/diagrams",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/diagrams-1.1.0.acpkg",
+      "sha256": "2d93cdade6857bc8a40e2aab4d69f07aa95314e621fb9e1c152a87aa0fd5d458",
+      "signatureEd25519": "a2ce2ee494ba2ed6c6d06724399d1a08634b53b2bbb74aefada72372d1da4b1fe8e310dd3c0f4010475970d65b8f34d7b4a4bd33398e7c7958acad51f2573a0d"
+    },
     {
       "id": "docs-editor",
       "name": "Docs Engine (.docx)",
@@ -197,6 +223,32 @@
       "signatureEd25519": "e5a12bd4a776644d0df1954056895520dc60b84cce9f8e5de5c89d2887e33ed2a71c62def4ebab6c75e7184e767c218fb5ba71eef3cb53356e72b552776f2c0e"
     },
     {
+      "id": "references",
+      "name": "References",
+      "version": "1.1.0",
+      "description": "A BibTeX literature library with source-preserving editing and citation tools.",
+      "author": "a-cloud-dev/plugins",
+      "category": "editors",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "files:read",
+        "files:write"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/references/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/references/editor.png"
+      ],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/references/README.md",
+      "homeUrl": "/apps/references",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/references-1.1.0.acpkg",
+      "sha256": "9c6e4f81af43f854df6e6346448412762e3afd303552bc1d3cda7a66a682efe3",
+      "signatureEd25519": "6b4f08fea29354522b86e731c278d7e62a815dea47eb9e31b71f6d19a83f138e10fbf33ce3d2f6adbc8bb9f45a5405ca5771da40e71a05b98e92bc37a248fc0e"
+    },
+    {
       "id": "sheets-editor",
       "name": "Sheets Engine (.xlsx)",
       "version": "2.0.0",
@@ -245,6 +297,33 @@
       "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/slides-editor-2.0.0.acpkg",
       "sha256": "8132365b16b19696d04319eef2d2dce24bbf56ac3e7b66aa7bd36211a6dc1f5e",
       "signatureEd25519": "b34341e4580b0d432d84f8208dd863490816b9110e3d0f45b55d9d27d732c420341c0aa7afa55357244022ab5a4a456746584a9cca6e22a2ecad2e62cfbbc604"
+    },
+    {
+      "id": "tex",
+      "name": "TeX",
+      "version": "1.1.0",
+      "description": "Multi-file LaTeX projects in Drive with chapter tabs, project search, BibTeX and local PDF compilation.",
+      "author": "a-cloud-dev/plugins",
+      "category": "editors",
+      "runtime": "wasm",
+      "minZone": "public",
+      "dependsOn": [],
+      "scopes": [
+        "files:read",
+        "files:write"
+      ],
+      "httpHosts": [],
+      "iconUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/tex/icon.svg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/tex/editor.png",
+        "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/tex/mobile.png"
+      ],
+      "videoUrl": null,
+      "readmeUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/tex/README.md",
+      "homeUrl": "/apps/tex",
+      "downloadUrl": "https://raw.githubusercontent.com/a-cloud-dev/registry/main/packages/tex-1.1.0.acpkg",
+      "sha256": "2966c66df9f188cf62b3c05a92c5c7d5b74984d6bb9ef499b09297c7438363b2",
+      "signatureEd25519": "a29397b3c61c4ffaccd0f23f3216b0dd307aa0041105cc0c20a2ac7ab820f28e270203853f41a41b6a9934c152da0baaa12b218feff3179ec0bff69abebf5e0c"
     },
     {
       "id": "wiki",
