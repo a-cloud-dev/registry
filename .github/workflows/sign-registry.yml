@@ -7,21 +7,62 @@ on:
       - 'packages/**'
       - 'tools/sign_registry.py'
   workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
 
 permissions:
   contents: write
+  pull-requests: write
+
+concurrency:
+  group: sign-registry
+  cancel-in-progress: false
 
 jobs:
+  import:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq zstd
+      - run: python3 -m unittest discover -s tools -p 'test_*.py'
+      - name: Prepare release review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(gh pr list --state open --json headRefName --jq '[.[] | select(.headRefName | startswith("registry-release-review-"))] | length')" != 0 ]; then
+            echo "A release review is already open"
+            exit 0
+          fi
+          python3 tools/import_releases.py
+          if [ -z "$(git status --porcelain -- packages)" ]; then
+            echo "No new releases"
+            exit 0
+          fi
+          git config user.name "a.cloud Registry Bot"
+          git config user.email "registry-bot@a-cloud-dev.invalid"
+          git switch -c "registry-release-review-${GITHUB_RUN_ID}"
+          git add packages
+          git commit -m "chore(registry): review plugin releases"
+          git push origin HEAD
+          gh pr create --base main --head "registry-release-review-${GITHUB_RUN_ID}" --title "Review plugin releases" --body "Review the imported packages and their source releases before merging. Signing runs after merge."
   sign:
-    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    if: github.event_name == 'push' && !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
       - name: Install zstd and cryptography
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq zstd
           python3 -m pip install --quiet cryptography
+      - name: Test release imports
+        run: python3 -m unittest discover -s tools -p 'test_*.py'
       - name: Sign packages and index.json
         env:
           REGISTRY_SIGNING_KEY: ${{ secrets.REGISTRY_SIGNING_KEY }}
@@ -36,4 +77,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore(registry): sign index.json and packages [skip ci]"
-          git push origin main
+          git push origin HEAD:main

@@ -19,3 +19,12 @@ Signed 1-click plugin catalog for [a.cloud](https://github.com/a-cloud-dev/a.clo
 | **Forms & Surveys** (`forms`) | `1.0.0` | `productivity` | `public` | `wasm` |
 
 All packages and `index.json` are signed with Ed25519. Private signing keys are stored exclusively in GitHub Actions secrets (`REGISTRY_SIGNING_KEY`) and never committed to Git.
+
+## Release review
+
+Every six hours, or on manual dispatch, the import workflow checks the official
+plugin releases for new packages and matching SHA-256 files. It validates the
+packages and opens a review PR. Enable GitHub Actions pull request creation in
+repository settings. Review source, version, permissions and package contents
+before merging. Signing runs on main after merge. The import job never receives
+the registry signing key.
