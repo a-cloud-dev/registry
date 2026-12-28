@@ -1,0 +1,2464 @@
+{
+  "generated_at": 1798469498,
+  "highlighted": null,
+  "name": "Plugins",
+  "packages": [
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "10bbba69b60e90f4e97d542962cb9dbb75c9a302723c5b215048286c15490a73",
+          "size": 554,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/screenshots/week.webp",
+          "sha256": "524b238a59e1c952eca3dab89dbfccfe9dfeb85e278475ce2cb4f9c86368f573",
+          "size": 118402,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/screenshots/create.webp",
+          "sha256": "1b52e97363f16f1f6bcf1a24c116918fc6f19faebc76080a77da05cbf42e3c78",
+          "size": 133718,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/screenshots/month-dark.webp",
+          "sha256": "50b8e6efdb4678d4fe174c2bb533b0fa15608a24d65032970f8447bbadfa4d71",
+          "size": 121710,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/screenshots/event.webp",
+          "sha256": "341356d579d335345701d414b9119aaea8f314fe2b48b6c702de0b19173fcbfa",
+          "size": 82560,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/screenshots/phone.webp",
+          "sha256": "6d5c8b0e7ed4c52c95e04542b75dbd1a66a10939717ed88b6df66bbb4b8c9a7d",
+          "size": 51090,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "productivity",
+      "changelog": [
+        {
+          "date": "2026-12-28",
+          "entries": {
+            "de": [
+              "Termine öffnen sich in einer Leiste neben dem Kalender, und der Kalender bleibt dabei benutzbar. Ein Rechtsklick zeigt das Menü eines Termins, mit deiner Antwort auf eine Einladung.",
+              "Auf dem Telefon öffnen sich drei Tage. Tag, Woche, Monat und Terminplan sind ein Tippen entfernt.",
+              "Ist ein Gast belegt, nennt der Termin die nächste Zeit, die allen passt, und ein Klick übernimmt sie.",
+              "Die Suche zeigt schon beim Tippen alles, was sie findet, mit Farbe und Tag.",
+              "Mehrere Änderungen lassen sich nacheinander rückgängig machen, und ein Termin kommt in einem Schritt in einen anderen Kalender und auf eine andere Zeit.",
+              "Große Kalenderdateien werden bis zum Ende importiert und exportiert, und das Fenster sagt, wie weit es ist."
+            ],
+            "en": [
+              "Events open in a panel beside the calendar, and the calendar stays usable meanwhile. A right click has the menu of an event, with your answer to an invitation.",
+              "A phone opens with three days. Day, week, month and schedule are one tap away.",
+              "When a guest is busy, the event names the next time that works for everyone, and one press takes it.",
+              "The search shows all it finds while you type, each with its colour and its day.",
+              "Several changes can be undone one after the other, and an event goes to another calendar and another time in one step.",
+              "Large calendar files are imported and exported to the end, and the window says how far it is."
+            ]
+          },
+          "version": "3.10.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Suche findet auch Aufgaben."
+            ],
+            "en": [
+              "The search finds tasks too."
+            ]
+          },
+          "version": "3.9.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Aufgaben neben deinem Kalender, mit Datum, Uhrzeit und Wiederholung, auch auf einem Handy, das sie abgleicht."
+            ],
+            "en": [
+              "Tasks beside your calendar, with a date, a time and repeating, also on a phone that syncs them."
+            ]
+          },
+          "version": "3.9.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Eine andere App kann nur die Termine ändern, die sie selbst geplant hat."
+            ],
+            "en": [
+              "Another app can change only the meetings it planned itself."
+            ]
+          },
+          "version": "3.8.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Hänge Dateien an einen Termin, vom Gerät oder aus Dateien."
+            ],
+            "en": [
+              "Add files to an event, from your device or from Files."
+            ]
+          },
+          "version": "3.8.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Feiertage aus 204 Ländern, für viele auch nach Region und mit Schulferien.",
+              "Abonniere Kalender von Google, Outlook und anderen Servern über ihre Webadresse."
+            ],
+            "en": [
+              "Holidays of 204 countries, for many also by region and with the school holidays.",
+              "Subscribe to calendars from Google, Outlook and other servers by their web address."
+            ]
+          },
+          "version": "3.7.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Papierkorb bewahrt gelöschte Termine 30 Tage auf, egal auf welchem Gerät sie gelöscht wurden."
+            ],
+            "en": [
+              "A trash keeps deleted events for 30 days, whichever device they were deleted on."
+            ]
+          },
+          "version": "3.6.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Suche findet Termine auch über Ort, Beschreibung und Gäste, mit mehreren Wörtern in beliebiger Reihenfolge."
+            ],
+            "en": [
+              "The search finds events by place, description and guests too, with several words in any order."
+            ]
+          },
+          "version": "3.5.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein leerer Kalender sagt, wie es losgeht, und nimmt die Termine eines anderen Kalenders aus einer Datei.",
+              "Große Dateien werden schneller und bis zum Ende importiert, und das Jahr öffnet sich auch mit sehr vielen Serien.",
+              "Gäste werden so erinnert, wie sie es im eigenen Kalender eingestellt haben, und Abgesagtes bleibt still.",
+              "Schreib allen Gästen eines Termins eine kurze Nachricht."
+            ],
+            "en": [
+              "An empty calendar says how to start, and takes the events of another calendar from a file.",
+              "Large files are imported faster and to the end, and the year opens with very many series.",
+              "Guests are reminded as set in their own calendar, and what was declined stays silent.",
+              "Write a short message to all guests of an event."
+            ]
+          },
+          "version": "3.4.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Der Kalender kann Einladungen außerhalb deiner Arbeitszeit für dich ablehnen, mit einer Nachricht."
+            ],
+            "en": [
+              "Calendar can decline invitations outside of your working hours for you, with a message."
+            ]
+          },
+          "version": "3.3.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Du kannst Gästen erlauben, einen Termin zu ändern: Sie verschieben oder bearbeiten ihn für alle und können es rückgängig machen.",
+              "Heute und die Pfeile stehen links neben dem Monat."
+            ],
+            "en": [
+              "You can allow guests to change an event: they move or edit it for everyone, and can undo it.",
+              "Today and the arrows stand on the left, beside the month."
+            ]
+          },
+          "version": "3.2.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Personen in derselben a.cloud laden sich ohne Mailserver ein und antworten einander.",
+              "Zahnrad, Ansichten und Kalender öffnen sich, ohne die Seite neu zu laden.",
+              "Gäste können für ganztägige Termine andere Tage vorschlagen."
+            ],
+            "en": [
+              "People on the same a.cloud invite and answer each other without a mail server.",
+              "The gear, the views and the calendars open without loading the page again.",
+              "Guests can propose other days for whole-day events."
+            ]
+          },
+          "version": "3.1.0"
+        },
+        {
+          "date": "2026-12-23",
+          "entries": {
+            "de": [
+              "Kalender ist jetzt eine eigene App, mit Teilen, Einladungen, Suche und Rückgängig."
+            ],
+            "en": [
+              "Calendar is now an app of its own, with sharing, invitations, search and undo."
+            ]
+          },
+          "version": "3.0.0"
+        }
+      ],
+      "connects": {},
+      "description": "Plan days and weeks, invite people and share calendars.",
+      "descriptions": {
+        "de": "Der Kalender, mit dem dein Telefon schon abgleicht, im Browser.\n\n- Tag, Woche, Monat, Jahr und Terminplan, mit zweiter Zeitzone\n- „Mittagessen mit Ben morgen um 12:30“ schreiben, und Ben ist eingeladen\n- Verschieben, verlängern und rückgängig machen mit Maus oder Tastatur\n- Wiederkehrende Termine einmal, ab hier oder alle zusammen ändern\n- Aufgaben neben den Terminen, abgehakt in der Liste oder im Kalender\n- Mehrere Kalender in eigenen Farben, geteilt mit Personen und Gruppen\n- Einladungen mit Antworten, und eine Zeit, die allen passt\n- Sehen, wohin deine Zeit geht, nach Kalender oder Farbe\n- Termine aus einer .ics- oder .csv-Datei mitbringen und alle wieder mitnehmen\n",
+        "en": "The calendar your phone already syncs with, in the browser.\n\n- Day, week, month, year and schedule, with a second time zone\n- Type \"Lunch with Ben tomorrow at 12:30\" and Ben is invited\n- Move, stretch and undo with the mouse or the keyboard\n- Repeating events, changed once, from here on or all at once\n- Tasks beside the events, ticked in the list or in the calendar\n- Several calendars in their own colours, shared with people and groups\n- Invitations with answers, and a time that suits everybody\n- See where your time goes, by calendar or colour\n- Bring your events along from an .ics or .csv file, and take them all with you\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/calendar-v3.10.0/calendar-3.10.0.acpkg",
+      "events": [
+        {
+          "name": "dates-changed",
+          "subject": "calendar",
+          "text": {
+            "en": "Dates in a calendar changed."
+          }
+        }
+      ],
+      "httpHosts": [
+        "calendar.google.com",
+        "date.nager.at",
+        "openholidaysapi.org",
+        "outlook.live.com",
+        "outlook.office365.com"
+      ],
+      "icon": "assets/icon.svg",
+      "id": "calendar",
+      "lookups": null,
+      "minAcloud": "0.8.0",
+      "name": "Calendar",
+      "names": {
+        "de": "Kalender",
+        "en": "Calendar"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/directory",
+        "acloud:platform/events",
+        "acloud:platform/files",
+        "acloud:platform/http-client",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/mail-submission",
+        "acloud:platform/notifications",
+        "acloud:platform/servers",
+        "acloud:platform/sql"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Eine Woche mit Arbeit, Familie und Sport in eigenen Farben",
+            "en": "A week with work, family and sports in their own colours"
+          },
+          "file": "assets/screenshots/week.webp"
+        },
+        {
+          "alt": {
+            "de": "„Coffee with Ben at Casa Verde“ schreiben, und Ort und Gast sind eingetragen",
+            "en": "Writing \"Coffee with Ben at Casa Verde\" fills in the place and the guest"
+          },
+          "file": "assets/screenshots/create.webp"
+        },
+        {
+          "alt": {
+            "de": "Der Monat in dunklen Farben",
+            "en": "The month in dark colours"
+          },
+          "file": "assets/screenshots/month-dark.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Termin mit Ort, Beschreibung, Benachrichtigungen und Gästen",
+            "en": "An event with place, description, notifications and guests"
+          },
+          "file": "assets/screenshots/event.webp"
+        },
+        {
+          "alt": {
+            "de": "Die nächsten Tage als Liste auf dem Telefon",
+            "en": "The coming days as a list on a phone"
+          },
+          "file": "assets/screenshots/phone.webp"
+        }
+      ],
+      "sha256": "2c813e8705b983f16ba8f9294b9ede53e04fcf5dc94e6272211e3b1a40e184aa",
+      "signatureEd25519": "ea3252fe014cd0d7b51ce8bbf4646a70f9e4db4e058615a2ce183bb8b3513419eeb533a9d96757a50a668b2633e0b1264b597ccfdf4289e1daa3f11d5d399800",
+      "summaries": {
+        "de": "Tage und Wochen planen, Personen einladen und Kalender teilen.",
+        "en": "Plan days and weeks, invite people and share calendars."
+      },
+      "version": "3.10.0",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "b0dab6e640414e17b330c17fa66e28368d0da9b703784c7670c4429a360ee891",
+          "size": 465,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/chat.webp",
+          "sha256": "b39d8c466662b910096143b5e7ad8166917b92632b261b918e7e887001efb717",
+          "size": 51760,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/channel.webp",
+          "sha256": "2b80ca5b2af354fe8ab5d5222338afddeb46498be1849e05dd03b7db989678fa",
+          "size": 66982,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/dark.webp",
+          "sha256": "b83e7aab0f7b1f530543a081610cb802b23faf36d25acefc271531602d2fc086",
+          "size": 53810,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "communication",
+      "changelog": [
+        {
+          "date": "2026-12-28",
+          "entries": {
+            "de": [
+              "Die erste Version im neuen App Store."
+            ],
+            "en": [
+              "The first version in the new App Store."
+            ]
+          },
+          "version": "0.3.8"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ohne die App Kalender spricht im Chat nichts von einem Kalender: Du triffst dich sofort oder mit einem Link.",
+              "Wer verwaltet, liest neben der Einstellung für den Medienserver, wozu sie dient."
+            ],
+            "en": [
+              "Without the Calendar app nothing in Chat speaks of a calendar: you meet right now or with a link.",
+              "An administrator reads beside the setting for the media server what it is for."
+            ]
+          },
+          "version": "0.3.7"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein verschlüsselter Chat bewahrt keinen lesbaren Entwurf auf und nimmt keine lesbare Nachricht an, auch von keinem Programm."
+            ],
+            "en": [
+              "An encrypted chat keeps no readable draft and takes no readable message, from no program either."
+            ]
+          },
+          "version": "0.3.6"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Der Chat gibt einmal Bescheid, wenn jemand wieder verfügbar ist: einzuschalten unter den Mitgliedern eines Chats zu zweit."
+            ],
+            "en": [
+              "Chat tells you once when somebody is available again: switch it on under the members of a chat of two."
+            ]
+          },
+          "version": "0.3.5"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Bricht die Verbindung ab, bleibt die erste Nachricht an jemanden im Feld stehen, und ein Entwurf wird später gespeichert."
+            ],
+            "en": [
+              "When the connection breaks, the first message to somebody stays in its field, and a draft is saved later."
+            ]
+          },
+          "version": "0.3.4"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Auf dem Telefon bleiben die Details eines Chats offen, wenn die Seite neu geladen wird."
+            ],
+            "en": [
+              "On a phone the details of a chat stay open when the page is loaded again."
+            ]
+          },
+          "version": "0.3.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Entwurf geht an seinem Ende weiter, und beim Zurückgehen stehen seine neuesten Worte da. Ein Update wartet, solange du ein Formular ausfüllst."
+            ],
+            "en": [
+              "A draft goes on at its end, and going back shows its newest words. An update waits while you fill in a form."
+            ]
+          },
+          "version": "0.3.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Wer zu einer Gruppe oder einem Team kommt, ist sofort dabei, und Gruppen haben einen Namen.",
+              "Die Suche findet jedes Wort einer Nachricht, auch einer alten, und ist schneller. In einer leeren Cloud steht, womit man beginnt."
+            ],
+            "en": [
+              "Whoever is added to a group or a team is in at once, and groups have a name.",
+              "The search finds every word of a message, however old, and is faster. An empty cloud says what to do first."
+            ]
+          },
+          "version": "0.3.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Dateien einer Unterhaltung haben Ordner und Seiten und sind über alle hinweg sortiert.",
+              "Chat zeigt von selbst, wer da, abwesend oder offline ist."
+            ],
+            "en": [
+              "The files of a conversation have folders and pages, and are sorted over all of them.",
+              "Chat shows by itself who is there, away or offline."
+            ]
+          },
+          "version": "0.3.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Umfragen, Tags, die mehrere Personen rufen, Ankündigungen, ein Beitrag in mehreren Kanälen, farbiger Code, archivierte Teams und Kanäle, in denen nur Verwaltende etwas beginnen.",
+              "Beim Planen einer Besprechung steht dabei, wer frei ist. Mehrere Nachrichten lassen sich auf einmal weiterleiten, und eine weitergeleitete führt zum Original zurück."
+            ],
+            "en": [
+              "Polls, tags that call several people, announcements, one post in several channels, code in colours, archived teams and channels where only who manages them begins.",
+              "Planning a meeting says who is free. Several messages are forwarded at once, and a forwarded one leads back to its original."
+            ]
+          },
+          "version": "0.2.0"
+        },
+        {
+          "date": "2026-12-23",
+          "entries": {
+            "de": [
+              "Der Chat ist jetzt ein eigenes Plugin, mit Chats, Teams und Kanälen, Aktivität, Besprechungen, Anrufen, gespeicherten Nachrichten und Suche."
+            ],
+            "en": [
+              "Chat is a plugin of its own now, with chats, teams and channels, activity, meetings, calls, saved messages and search."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Chats, teams and meetings in one place.",
+      "descriptions": {
+        "de": "Schreibe einer Person oder einer Gruppe und sieh auf einen Blick, wer geantwortet hat und was neu ist. Antworte mit der zitierten Nachricht, reagiere mit einem Emoji, teile Dateien und Bilder.\n\nGib jedem Team seine Kanäle. Ein Beitrag hat einen Betreff, und seine Antworten bleiben eingeklappt, bis du sie öffnest. Die Aktivität sammelt Erwähnungen, Antworten, Reaktionen und verpasste Anrufe und öffnet die Stelle neben der Liste.\n\nPlane eine Besprechung in deinem Kalender oder besprich dich sofort, und rufe aus jedem Chat an. Bild und Ton folgen mit einer späteren Version.\n",
+        "en": "Write to one person or a group, and see at a glance who answered and what is new. Answer with the message quoted, react with an emoji, share files and pictures.\n\nGive every team its channels. A post has a subject, and its replies stay folded until you open them. Activity gathers mentions, replies, reactions and missed calls, and opens the place beside the list.\n\nPlan a meeting in your calendar or meet now, and ring people from any chat. Picture and sound follow with a later version.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/chat-v0.3.8/chat-0.3.8.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "chat",
+      "lookups": null,
+      "minAcloud": "0.8.0",
+      "name": "Chat",
+      "names": {
+        "de": "Chat",
+        "en": "Chat"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/config",
+        "acloud:platform/directory",
+        "acloud:platform/http-client",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/notifications",
+        "acloud:platform/secrets",
+        "acloud:platform/servers",
+        "acloud:platform/sql",
+        "acloud:surface"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Ein Chat mit Sprechblasen, daneben die Liste der Chats",
+            "en": "A chat with bubbles, the list of chats beside it"
+          },
+          "file": "assets/chat.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Kanal mit Beiträgen, einer davon mit seinen Antworten geöffnet",
+            "en": "A channel with posts, one of them opened with its replies"
+          },
+          "file": "assets/channel.webp"
+        },
+        {
+          "alt": {
+            "de": "Die Aktivität in der dunklen Ansicht, daneben die geöffnete Stelle",
+            "en": "Activity in the dark look, with the place opened beside the list"
+          },
+          "file": "assets/dark.webp"
+        }
+      ],
+      "sha256": "2ee63a89a73c9febe977abf52ee65d31b650aa600c20f898dca97fd76adecd67",
+      "signatureEd25519": "ce658b986c2f7cc50c8659f9724945b4629f517169877c0a4d52a6825812c3769964d672bda6b449aa937715e71b768ff50ceb8ba90c0c0c4496f79c1cc4d10a",
+      "summaries": {
+        "de": "Chats, Teams und Besprechungen an einem Ort.",
+        "en": "Chats, teams and meetings in one place."
+      },
+      "version": "0.3.8",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "9ee50523f9cb95af9d11b1b009c4989656143258910871ad468d26376174438d",
+          "size": 534,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/list.webp",
+          "sha256": "20a22ec0a8d83956ee08ec30286fe7d366c3f954e296f72ea4b90e1166b8177d",
+          "size": 156426,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/person.webp",
+          "sha256": "86b941701fe85f39f8581b638137245196a858b676db4eca75638edbf7923a9b",
+          "size": 77672,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/merge.webp",
+          "sha256": "48fd8f74b85e235e85e6ff1726e992878701346335e1d4dda57edfce546eeaf7",
+          "size": 136664,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/often.webp",
+          "sha256": "73c5008b212bb3a8d0fbaac420cb051507aa55833c42cd90cdda61dad3d08824",
+          "size": 100902,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/dark.webp",
+          "sha256": "42d78cddb7368ebf1996dbb5d7e44836eb501b8dafea6b3fff0f12a646e7e85a",
+          "size": 150054,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "communication",
+      "changelog": [
+        {
+          "date": "2026-12-28",
+          "entries": {
+            "de": [
+              "Die erste Version im neuen App Store."
+            ],
+            "en": [
+              "The first version in the new App Store."
+            ]
+          },
+          "version": "0.3.8"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Seite mit den Doppelten öffnet bei vielen Kontakten fast doppelt so schnell."
+            ],
+            "en": [
+              "The page with duplicates opens almost twice as fast with many contacts."
+            ]
+          },
+          "version": "0.3.7"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Geburtstage von heute stehen auf der Startseite."
+            ],
+            "en": [
+              "The birthdays of today stand on the home page."
+            ]
+          },
+          "version": "0.3.6"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Geschwister und Verwandte aus einer Google-Tabelle und iPhone-Nummern vom Mac stehen in deiner Sprache da."
+            ],
+            "en": [
+              "Brothers, sisters and relatives from a Google table and iPhone numbers from a Mac carry their name in your language."
+            ]
+          },
+          "version": "0.3.5"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Dateien alter Handys, aus Tabellen und Mailprogrammen werden ganz gelesen, auch wenn sie stellenweise beschädigt sind.",
+              "Wer nur eine Telefonnummer teilt, wird nicht mehr als doppelt vorgeschlagen. Hat eine Adresse zwei Namen, lässt „Alle zusammenführen“ sie aus.",
+              "Das Formular lässt sich ganz mit der Tastatur ausfüllen, ohne die Stelle zu verlieren."
+            ],
+            "en": [
+              "Files of old phones, spreadsheets and mail programs are read whole, also when they are damaged in places.",
+              "People who only share a phone number are no longer suggested as duplicates. Where one address has two names, merging all at once leaves them out.",
+              "The form can be filled in with the keyboard alone, without losing the place."
+            ]
+          },
+          "version": "0.3.4"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Beim Speichern eines Adressbuchs, beim Import und beim Export steht in Worten da, wenn die Verbindung fehlt."
+            ],
+            "en": [
+              "Saving an address book, importing and exporting say in words when the connection is gone."
+            ]
+          },
+          "version": "0.3.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Eine angefangene Notiz ist noch da, nachdem die Seite neu geladen wurde."
+            ],
+            "en": [
+              "A note you have begun is still there after the page was loaded again."
+            ]
+          },
+          "version": "0.3.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Geburtstag gilt für den Tag am Ort der Person, nicht für den Tag in Greenwich.",
+              "Die App heißt auf Deutsch überall Kontakte."
+            ],
+            "en": [
+              "A birthday counts for the day at the place of the person, not for the day in Greenwich.",
+              "The app has its German name everywhere."
+            ]
+          },
+          "version": "0.3.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Offene Seiten zeigen sofort, was andere in einem geteilten Adressbuch ändern.",
+              "Ein Adressbuch lässt sich allein mit der Tastatur teilen.",
+              "Ein Kontakt, den es nicht mehr gibt, sagt das und führt zurück.",
+              "Der Papierkorb öffnet auch bei vielen Kontakten schnell."
+            ],
+            "en": [
+              "Open pages show at once what others change in a shared address book.",
+              "An address book can be shared with the keyboard alone.",
+              "A contact that is gone says so and leads back.",
+              "The bin opens quickly with many contacts."
+            ]
+          },
+          "version": "0.3.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Handys und Computer lesen und schreiben die Kontakte über diese App.",
+              "Leute, denen du geschrieben hast, werden in anderen Apps vorgeschlagen, die häufigsten zuerst.",
+              "Kontakte lassen sich drucken.",
+              "Ein Kontakt fasst bis zu 500 Einträge einer Art, und sehr lange Einträge halten keine Seite mehr an."
+            ],
+            "en": [
+              "Phones and computers read and write the contacts through this app.",
+              "People you wrote to are suggested in other apps, the ones you write to most first.",
+              "Contacts can be printed.",
+              "A contact holds up to 500 entries of a kind, and very long entries no longer stop a page."
+            ]
+          },
+          "version": "0.2.0"
+        },
+        {
+          "date": "2026-12-23",
+          "entries": {
+            "de": [
+              "Kontakte ist jetzt ein eigenes Plugin, mit Labels, Doppelten, Verlauf, Papierkorb, Import, Export und geteilten Adressbüchern."
+            ],
+            "en": [
+              "Contacts is a plugin of its own now, with labels, duplicates, history, a bin, import, export and shared address books."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Everyone you know in one place, on every device.",
+      "descriptions": {
+        "de": "Halte Menschen mit allem fest, was zu ihnen gehört: Telefonnummern, E-Mail- und Postadressen, Messenger, Geburtstage, Notizen und ein Foto. Die Suche findet schon beim Tippen einen Namen, eine Firma, einen Teil einer Nummer oder ein Wort aus einer Notiz.\n\nOrdne Menschen mit Labels, markiere die wichtigsten und ändere viele Kontakte auf einmal. Die App findet Doppelte, zeigt vorher, wie der gemeinsame Kontakt aussieht, und behält jede Angabe.\n\nNichts geht verloren: Mach eine Änderung mit einer Taste rückgängig, bring einen einzelnen Kontakt oder alle auf einen früheren Stand und hol gelöschte Kontakte 30 Tage lang aus dem Papierkorb.\n\nSieh, wem du am meisten schreibst, speichere Leute, denen du geschrieben hast, mit einem Klick, und übernimm eine Telefonnummer, die unter einer Mail stand. Das erfährt Kontakte von der Mail-App; in dein Postfach schauen kann die App nicht.\n\nTeile ein Adressbuch mit Personen oder Gruppen, zum Lesen oder zum Bearbeiten. Bring Kontakte aus Google, Outlook oder jeder vCard-Datei mit und nimm sie genauso leicht wieder mit. Handys und Computer bleiben über dein a.cloud-Konto auf dem neuesten Stand.\n",
+        "en": "Keep people with everything that belongs to them: phone numbers, email and postal addresses, messengers, birthdays, notes and a photo. Search finds a name, a company, a part of a number or a word from a note while you type.\n\nSort people with labels, star the ones you need most, and change many contacts at once. The app finds duplicates, shows what a merged contact will look like, and keeps every detail.\n\nNothing gets lost: undo a change with one key, return a single contact or all of them to an earlier time, and take deleted contacts out of the bin for 30 days.\n\nSee who you write to most, save people you wrote to with one click, and add a phone number that stood under a mail. The mail app tells Contacts for this; Contacts itself cannot look into your mailbox.\n\nShare an address book with people or groups, to read or to edit. Bring contacts along from Google, Outlook or any vCard file and take them with you just as easily. Phones and computers stay up to date through your a.cloud account.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/contacts-v0.3.8/contacts-0.3.8.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "contacts",
+      "lookups": null,
+      "minAcloud": "0.8.0",
+      "name": "Contacts",
+      "names": {
+        "de": "Kontakte",
+        "en": "Contacts"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/directory",
+        "acloud:platform/identity",
+        "acloud:platform/live",
+        "acloud:platform/sql",
+        "acloud:surface"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Alle Kontakte mit E-Mail, Firma, Telefon und Labels",
+            "en": "All contacts with email, company, phone and labels"
+          },
+          "file": "assets/list.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Kontakt mit Angaben, einer Notiz und einer Nummer aus einer Mail",
+            "en": "A contact with details, a note and a number found under a mail"
+          },
+          "file": "assets/person.webp"
+        },
+        {
+          "alt": {
+            "de": "Vorgeschlagene Doppelte, jeweils mit dem Kontakt, der daraus wird",
+            "en": "Suggested duplicates, each with the contact they become"
+          },
+          "file": "assets/merge.webp"
+        },
+        {
+          "alt": {
+            "de": "Die Kontakte, denen man am meisten schreibt",
+            "en": "The contacts one writes to most"
+          },
+          "file": "assets/often.webp"
+        },
+        {
+          "alt": {
+            "de": "Die Liste der Kontakte in dunklen Farben",
+            "en": "The list of contacts in dark colours"
+          },
+          "file": "assets/dark.webp"
+        }
+      ],
+      "sha256": "c491996530659bfa929f4f95e56f2c914de31807b19bc45e67726175094f5fed",
+      "signatureEd25519": "5428b52b0ccb552b55c0adba48971cad6a6a2b5658237612acc4ad907ba5ee0c38e5e646099f56896aaccbc317dbfad30f5ba09d13b611c467c0003e40598309",
+      "summaries": {
+        "de": "Alle, die du kennst, an einem Ort und auf jedem Gerät.",
+        "en": "Everyone you know in one place, on every device."
+      },
+      "version": "0.3.8",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "f4195cd86a2d805bc38a8587abb391e550887257edef569bed4628717817f6fd",
+          "size": 504,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/list.png",
+          "sha256": "312e02c1e5abe5ba05364c87aa8008eb5e30c42c339cf2e0d1c3e8a3b2591da5",
+          "size": 201894,
+          "type": "image/png"
+        },
+        {
+          "path": "assets/conversation.png",
+          "sha256": "649b49a06083f05f19a1c6480b44739960182199e503b2ab74e86417e3eb8db1",
+          "size": 80327,
+          "type": "image/png"
+        },
+        {
+          "path": "assets/writing.png",
+          "sha256": "699318c3e866955802076b0d06b22eda5e0bd685a033f942601ee90153d6cb2c",
+          "size": 188453,
+          "type": "image/png"
+        },
+        {
+          "path": "assets/dark.png",
+          "sha256": "0d5c769c0b6c5b228f28c9670fd0885e709e2a9fc7c6c0b15e07f8c2d0c7c826",
+          "size": 78827,
+          "type": "image/png"
+        }
+      ],
+      "author": "",
+      "category": "communication",
+      "changelog": [
+        {
+          "date": "2026-12-28",
+          "entries": {
+            "de": [
+              "Die erste Version im neuen App Store."
+            ],
+            "en": [
+              "The first version in the new App Store."
+            ]
+          },
+          "version": "0.8.12"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Du kannst sehr weit durch dein Postfach blättern, die Seite bleibt nicht mehr stehen.",
+              "Sehr lange E-Mails lassen sich öffnen und beantworten."
+            ],
+            "en": [
+              "You can scroll through a mailbox very far; the page no longer stops.",
+              "Very long mails open and can be answered."
+            ]
+          },
+          "version": "0.8.11"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Suche nach mehreren Wörtern ist etwa viermal so schnell und kennt auch die Empfänger."
+            ],
+            "en": [
+              "A search for several words is about four times as fast and also knows the receivers."
+            ]
+          },
+          "version": "0.8.10"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Sehr lange Unterhaltungen lassen sich wieder öffnen; die Mitte ist eingeklappt und kommt auf Wunsch dazu.",
+              "Listen, Unterhaltungen und die Suche nach Absender oder Betreff sind schneller."
+            ],
+            "en": [
+              "Very long conversations open again; the middle is folded and comes when you ask for it.",
+              "Lists, conversations and searches by sender or subject are faster."
+            ]
+          },
+          "version": "0.8.9"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Versteckte Zeichen können einen Dateinamen in einer E-Mail nicht mehr umdrehen."
+            ],
+            "en": [
+              "Hidden signs can no longer turn a file name in a mail around."
+            ]
+          },
+          "version": "0.8.8"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "E-Mails aus dem Telefon oder einem Mailprogramm liegen jetzt genau einmal unter Gesendet.",
+              "E-Mails mit falschem oder fehlendem Zeichensatz, kaputten Teilen oder seltsamen Kopfzeilen sind lesbar.",
+              "Allen antworten erreicht wirklich alle, auch bei mehr als sechzig Empfängern.",
+              "Markierungen, die Mailprogramme für sich setzen, erscheinen nicht mehr als Labels."
+            ],
+            "en": [
+              "Mail sent from a phone or a mail program now lies under Sent, once.",
+              "Mail with a wrong or missing character set, broken parts or odd headers is readable.",
+              "Reply to all reaches everybody, also in a mail to more than sixty people.",
+              "Marks that mail programs set for themselves no longer appear as labels."
+            ]
+          },
+          "version": "0.8.7"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Lässt sich eine Seite nicht laden, sagt Mail das jetzt."
+            ],
+            "en": [
+              "A page that could not be loaded is told in words."
+            ]
+          },
+          "version": "0.8.6"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "In den deutschen Texten heißt es überall E-Mails."
+            ],
+            "en": [
+              "One word for mail everywhere in the German texts."
+            ]
+          },
+          "version": "0.8.5"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Vorleseprogramme nennen in der Liste auch die ersten Wörter einer Mail, die Zahl der Nachrichten und ob eine Unterhaltung stumm ist."
+            ],
+            "en": [
+              "Screen readers also hear the first words of a mail in the list, how many messages a conversation has and whether it is muted."
+            ]
+          },
+          "version": "0.8.4"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Der wichtige Posteingang hält neue Mails, die du noch nicht gesehen hast, nicht mehr für liegen gelassene."
+            ],
+            "en": [
+              "The priority inbox no longer takes new mail you have not seen yet for mail you left unread."
+            ]
+          },
+          "version": "0.8.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein offener Entwurf kommt nach einem Update der App auch dann wieder, wenn er im selben Moment gespeichert wurde."
+            ],
+            "en": [
+              "A draft that is open comes back after an update of the app even when it was saved in the same moment."
+            ]
+          },
+          "version": "0.8.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Der wichtige Posteingang lernt auch aus den Wörtern der Mails, die du immer liest."
+            ],
+            "en": [
+              "The priority inbox also learns from the words of the mails you always read."
+            ]
+          },
+          "version": "0.8.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "PDF-Dateien, Dokumente, Tabellen und Präsentationen zeigen beim Öffnen ihren Text, und die Suche findet die Wörter darin."
+            ],
+            "en": [
+              "PDF files, documents, spreadsheets and presentations show their text when opened, and the search finds the words inside."
+            ]
+          },
+          "version": "0.8.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Wer noch keine Mailadresse hat, erfährt das beim Einrichten einer Weiterleitung."
+            ],
+            "en": [
+              "Who has no mail address yet is told so when setting up forwarding."
+            ]
+          },
+          "version": "0.7.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Anhänge bis 25 MB lassen sich senden.",
+              "Wen zwei Personen dieser Cloud als Spam melden, der landet auch bei den anderen im Spam, außer sie kennen den Absender.",
+              "Die Liste der Abonnements ist auf dem Handy besser lesbar."
+            ],
+            "en": [
+              "Attachments up to 25 MB can be sent.",
+              "A sender whom two people of this cloud reported as spam goes to spam for the others too, unless they know them.",
+              "The list of subscriptions is easier to read on a phone."
+            ]
+          },
+          "version": "0.7.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Offene Entwürfe sind nach dem Neuladen oder einer Aktualisierung wieder da."
+            ],
+            "en": [
+              "Open drafts come back after a reload or an update."
+            ]
+          },
+          "version": "0.6.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Anhänge bis 20 MB lassen sich senden und solche bis 28 MB öffnen; vorher ging das Senden ab etwa 8 MB nicht mehr."
+            ],
+            "en": [
+              "Attachments up to 20 MB can be sent and those up to 28 MB opened; before, sending stopped working at about 8 MB."
+            ]
+          },
+          "version": "0.6.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Auch Verteiler, die nur eine E-Mail annehmen, verlässt du mit einem Klick."
+            ],
+            "en": [
+              "Mailing lists that take only a mail are left with one click too."
+            ]
+          },
+          "version": "0.5.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Neue E-Mails lassen sich an eine andere Adresse weiterleiten, alle oder nur die eines Filters. Die Adresse stimmt vorher mit einem Code zu."
+            ],
+            "en": [
+              "New mail can be forwarded to another address, all of it or what a filter finds. The address agrees with a code first."
+            ]
+          },
+          "version": "0.4.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Mail meldet dich selbst von einem Newsletter ab, wo der Absender das erlaubt, und zeigt, wer danach weiter schreibt."
+            ],
+            "en": [
+              "Mail unsubscribes you from a newsletter by itself where the sender allows it, and shows who still writes afterwards."
+            ]
+          },
+          "version": "0.3.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "E-Mails erreichen Menschen bei anderen Servern. Kommt eine Nachricht verspätet oder gar nicht an, sagt dir ein Hinweis, wer sie nicht bekommen hat und warum.",
+              "Mailprogramme auf Handy und Computer können deine E-Mails lesen und senden.",
+              "Gefälschte Absender werden erkannt und landen mit einer Warnung im Spam.",
+              "Kollegen werden in „An“ vorgeschlagen, auch wenn sie dir noch nie geschrieben haben.",
+              "Dateien stehen in der Liste und öffnen sich mit einem Klick.",
+              "Die Suche öffnet die Nachricht, in der deine Wörter stehen, und markiert sie."
+            ],
+            "en": [
+              "Mail reaches people at other servers. When a message is late or cannot be delivered, a note tells you who did not get it and why.",
+              "Mail programs on a phone or a computer can read and send your mail.",
+              "Forged senders are recognised and land in spam with a warning.",
+              "Colleagues are suggested in \"To\" before they ever wrote to you.",
+              "Files show in the list and open with one click.",
+              "A search opens the message that holds your words and marks them."
+            ]
+          },
+          "version": "0.2.0"
+        },
+        {
+          "date": "2026-12-23",
+          "entries": {
+            "de": [
+              "E-Mail ist jetzt ein eigenes Plugin, mit Labels, Zurückstellen, geplantem Senden, Vorlagen, Filtern und einer Suche, die auch die Nachrichten liest."
+            ],
+            "en": [
+              "Mail is a plugin of its own now, with labels, snooze, scheduled sending, templates, filters and a search that reads the messages too."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {
+        "delivery": {
+          "hosts": "any",
+          "ports": [
+            25
+          ],
+          "why": {
+            "de": "Stellt Mail bei den Servern anderer zu",
+            "en": "Delivers mail to the servers of other people"
+          }
+        },
+        "farewell": {
+          "hosts": "any",
+          "ports": [
+            443
+          ],
+          "why": {
+            "de": "Meldet von Newslettern ab, wenn jemand das möchte",
+            "en": "Unsubscribes from newsletters when a person asks for it"
+          }
+        }
+      },
+      "description": "Your mail, quick to read and quick to answer.",
+      "descriptions": {
+        "de": "Lies, beantworte und ordne deine E-Mails an einem Ort. Unterhaltungen bleiben zusammen, die Antwort öffnet sich daneben, und fast alles hat eine Taste.\n\nLeg E-Mails zurück, bis du sie brauchst, schreib jetzt und sende morgen früh, und hol eine Nachricht in den ersten Sekunden nach dem Senden zurück. Labels, Ordner und Filter sortieren neue E-Mails für dich, auch mit mehreren Bedingungen zugleich.\n\nDie Suche findet Wörter in den Nachrichten und Namen angehängter Dateien und versteht die Kurzformen, die du kennst, etwa from:, has:attachment oder older_than:1y.\n\nVorlagen und Signaturen sparen Tipparbeit, die Abwesenheitsnotiz antwortet, während du weg bist, und Dateien wandern aus Dateien in eine Nachricht und zurück.\n",
+        "en": "Read, answer and sort your mail in one place. Conversations stay together, the reply opens beside them, and nearly everything has a key.\n\nPut mail away until you need it, write now and send tomorrow morning, and call a message back in the first seconds after sending it. Labels, folders and filters sort new mail for you, also with several conditions at once.\n\nSearch finds words inside messages and names of attached files, and understands the short forms you know, such as from:, has:attachment or older_than:1y.\n\nTemplates and signatures save typing, the absence reply answers while you are away, and files go from Files into a message and back.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/mail-v0.8.12/mail-0.8.12.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "mail",
+      "lookups": {
+        "why": {
+          "de": "Unterscheidet echte Absender von gefälschten",
+          "en": "Tells real senders from forged ones"
+        }
+      },
+      "minAcloud": "0.8.0",
+      "name": "Mail",
+      "names": {
+        "de": "E-Mail",
+        "en": "Mail"
+      },
+      "ports": [
+        {
+          "encryption": "later",
+          "name": "imap",
+          "port": 143
+        },
+        {
+          "encryption": "always",
+          "name": "imaps",
+          "port": 993
+        },
+        {
+          "encryption": "later",
+          "name": "smtp",
+          "port": 25
+        },
+        {
+          "encryption": "later",
+          "name": "submission",
+          "port": 587
+        },
+        {
+          "encryption": "always",
+          "name": "submissions",
+          "port": 465
+        }
+      ],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/config",
+        "acloud:platform/directory",
+        "acloud:platform/files",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/notifications",
+        "acloud:platform/search",
+        "acloud:platform/sql",
+        "acloud:surface"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Der Posteingang mit Tabs für Werbung und Benachrichtigungen",
+            "en": "The inbox with tabs for promotions and updates"
+          },
+          "file": "assets/list.png"
+        },
+        {
+          "alt": {
+            "de": "Eine Unterhaltung mit zwei Anhängen",
+            "en": "A conversation with two attachments"
+          },
+          "file": "assets/conversation.png"
+        },
+        {
+          "alt": {
+            "de": "Eine neue Nachricht neben dem Posteingang",
+            "en": "A new message beside the inbox"
+          },
+          "file": "assets/writing.png"
+        },
+        {
+          "alt": {
+            "de": "Dieselbe Unterhaltung in dunklen Farben",
+            "en": "The same conversation in dark colours"
+          },
+          "file": "assets/dark.png"
+        }
+      ],
+      "sha256": "60108f3619dc943126057cc84fd8d9d594f08f8637c48c2ae1cb19c39a6a54bf",
+      "signatureEd25519": "91ee7e725a0c777f27e440a7e84203739312c1e23b2bea1b116d397beaddb5ef2ad12f76d32c51c7dba7c0012feb2c2122df0af2b9e748f83f87fff558579302",
+      "summaries": {
+        "de": "Deine E-Mails, schnell gelesen und schnell beantwortet.",
+        "en": "Your mail, quick to read and quick to answer."
+      },
+      "version": "0.8.12",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "c71cbbefaafbaf1bd216843d2c2fd5837e7167e60a59b7ca73d7e62d88d9723a",
+          "size": 653,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/document.webp",
+          "sha256": "fb4451df0e8e1235ea2c9cf9d8803128257390192891c003ab561e73f48c12d1",
+          "size": 135672,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/sheet.webp",
+          "sha256": "a8ba479f69712b8f51b6ee17648658d6276ad5653339ff2f788e1a9cee755977",
+          "size": 99934,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/slides.webp",
+          "sha256": "f08d1ced27d89e3e8a6638c3c89a2a0428ca59e03c883ba51df4c031c9904ef0",
+          "size": 87518,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/dark.webp",
+          "sha256": "bec8660560c6101c4109d557400f176311269c1546be788fa71c7a2a0e20cc19",
+          "size": 89260,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "office",
+      "changelog": [
+        {
+          "date": "2026-12-28",
+          "entries": {
+            "de": [
+              "Die erste Version im neuen App Store."
+            ],
+            "en": [
+              "The first version in the new App Store."
+            ]
+          },
+          "version": "0.5.6"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Präsentationen kommen ohne eine Schrift mit umstrittener Lizenz aus. Jede Schrift, Wortliste, Tabelle und Vorlage in Office ist mit Quelle und Lizenz aufgeführt."
+            ],
+            "en": [
+              "Presentations come without a font whose licence is disputed. Every font, word list, table and template Office brings is listed with its source and licence."
+            ]
+          },
+          "version": "0.5.5"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Startseite durchsucht alle Dateien, die du je in Office geöffnet hast, nach Wörtern im Namen, und zeigt auf Wunsch mehr davon."
+            ],
+            "en": [
+              "The start page searches every file you ever opened in Office, by any words of its name, and shows more of them on request."
+            ]
+          },
+          "version": "0.5.4"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Du kannst schon tippen, während eine Datei noch geöffnet wird: Die Buchstaben bleiben erhalten.",
+              "Wird Office aktualisiert, während du schreibst, wird alles gespeichert, und eine Folie geht an deiner Schreibmarke weiter."
+            ],
+            "en": [
+              "You can start typing while a file is still opening: the letters are kept.",
+              "When Office is updated while you write, everything is saved, and a slide goes on where your caret stood."
+            ]
+          },
+          "version": "0.5.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Tabellen auf dem Telefon: Ein Tipp nahe am Griff einer Zelle wählt die Zelle, die du antippst.",
+              "Die Rechtschreibprüfung sieht sich auch Kopf- und Fußzeile eines Blatts an."
+            ],
+            "en": [
+              "Spreadsheets on a phone: a tap close to the grip of a cell chooses the cell you tapped.",
+              "Spelling checks the header and footer of a sheet as well."
+            ]
+          },
+          "version": "0.5.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Rich Text behält das Aussehen deines Dokuments: Einzüge, Abstände, Tabstopps, Schattierung, Großbuchstaben, ausgeblendete Wörter und Unterstreichungen.",
+              "Bilder neben dem Text, Sterne, Linien und Verbinder stehen beim Öffnen einer Rich-Text-Datei dort, wo sie standen."
+            ],
+            "en": [
+              "Rich text keeps the look of your document: indents, spacing, line height, tabs, shading, capitals, hidden words and kinds of underline, when you save and when you open.",
+              "Pictures beside the text, stars, lines and connectors stand where they stood when you open a rich text file."
+            ]
+          },
+          "version": "0.5.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Rechtschreibung auf Französisch, Spanisch, Portugiesisch, Niederländisch, Polnisch und Dänisch, in Dokumenten, Tabellen und Präsentationen, auch mit mehreren Sprachen in einem Dokument.",
+              "Die Sprache einer Präsentation wählst du unter Überprüfen, die einer Tabelle im Bereich Rechtschreibung.",
+              "Was du nach einem Klick auf einen Reiter des Menübands tippst, landet in deiner Datei."
+            ],
+            "en": [
+              "Spelling in French, Spanish, Portuguese, Dutch, Polish and Danish, in documents, spreadsheets and presentations, also with several languages in one document.",
+              "Choose the language of a presentation under Review, that of a spreadsheet in the spelling pane.",
+              "What you type after a click on a tab of the ribbon goes into your file."
+            ]
+          },
+          "version": "0.5.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Eine ausgeblendete Formel in einem geschützten Blatt bleibt auch beim Anzeigen, Überwachen, Auswerten und bei der Fehlerprüfung verborgen."
+            ],
+            "en": [
+              "A hidden formula in a protected sheet stays hidden when formulas are shown, watched, evaluated or searched for errors."
+            ]
+          },
+          "version": "0.4.9"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "In Tabellen holt Strg+Komma die Formel der Zelle darüber und Strg+Umschalt+Komma ihren Wert, Strg+Punkt schreibt das Datum.",
+              "Eine ausgeblendete Formel in einem geschützten Blatt steht nicht mehr in der Bearbeitungsleiste.",
+              "Strg+F2 druckt."
+            ],
+            "en": [
+              "In spreadsheets, Ctrl+' takes the formula of the cell above and Ctrl+Shift+\" its value.",
+              "A hidden formula in a protected sheet no longer shows in the formula bar.",
+              "Ctrl+F2 prints."
+            ]
+          },
+          "version": "0.4.8"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Innen aufgeräumt, für dich ändert sich nichts."
+            ],
+            "en": [
+              "Tidied up inside, nothing changes for you."
+            ]
+          },
+          "version": "0.4.7"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Große Dateien gehen schneller auf, und du kannst sofort darin schreiben.",
+              "Ein langes Dokument ganz zu markieren hält die Seite nicht mehr an."
+            ],
+            "en": [
+              "Large files open faster, and you can write in them at once.",
+              "Selecting a whole long document no longer makes the page stand still."
+            ]
+          },
+          "version": "0.4.6"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Auf einem Gerät, das noch keine Datei geöffnet hat, gehen Dateien um ein Drittel schneller auf."
+            ],
+            "en": [
+              "Files open a third faster on a device that has not opened one before."
+            ]
+          },
+          "version": "0.4.5"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Eine laufende Bildschirmpräsentation bleibt auf ihrer Folie, während andere in der Datei arbeiten, und zeigt, was sie ändern.",
+              "Entf direkt nach einem Klick in der Folienliste nimmt die Folie, die du angeklickt hast.",
+              "Am Tablet mit Tastatur kannst du direkt nach dem Antippen in eine Zelle schreiben."
+            ],
+            "en": [
+              "A running slide show stays on its slide while others work in the file, and shows what they change.",
+              "Delete right after a click in the list of slides takes the slide you clicked.",
+              "On a tablet with a keyboard you can type into a cell right after tapping it."
+            ]
+          },
+          "version": "0.4.4"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Als Rich Text gespeichert behält ein Dokument Diagramme, Schaubilder, gruppierte Formen und Zeichnungen als Bilder, und Bilder neben dem Text behalten ihren Platz."
+            ],
+            "en": [
+              "Saved as rich text, a document keeps its charts, diagrams, grouped shapes and drawings as pictures, and pictures beside the text keep their place."
+            ]
+          },
+          "version": "0.4.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Am Handy passen breite Bilder und Diagramme in einem Dokument auf den Bildschirm. Ihre Größe in der Datei bleibt gleich."
+            ],
+            "en": [
+              "On a phone wide pictures and charts in a document fit the screen. Their size in the file stays the same."
+            ]
+          },
+          "version": "0.4.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Wird Office aktualisiert, während eine Datei offen ist, speichert es, wartet auf eine Pause und macht an derselben Stelle weiter, auch wenn mehrere darin schreiben.",
+              "Eine Datei, die jemand anderes immer wieder ändert, hält das Speichern nicht mehr für eine Stunde auf."
+            ],
+            "en": [
+              "When Office is updated while a file is open, it saves, waits for a pause and goes on at the same place, also when several people write in it.",
+              "A file somebody else changed again and again no longer stops saving for an hour."
+            ]
+          },
+          "version": "0.4.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Rechtschreibung auf Deutsch: Falsche Wörter bekommen in Dokumenten und auf Folien eine rote Welle, ein Rechtsklick schlägt bessere vor, und F7 geht sie durch, auch in Tabellen.",
+              "Folien und Tabellen werden auch auf Englisch geprüft.",
+              "Wörter, die du zum Wörterbuch hinzufügst, bleiben dir erhalten und gelten in Dokumenten, Tabellen und Präsentationen. Du findest sie unter Datei, Optionen."
+            ],
+            "en": [
+              "Spelling in German: wrong words get a red wave in documents and on slides, a right click offers better ones, and F7 walks through them, in spreadsheets too.",
+              "Slides and spreadsheets are checked in English as well.",
+              "Words you add to the dictionary are kept for you and hold in documents, spreadsheets and presentations. You find them under File, Options."
+            ]
+          },
+          "version": "0.4.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Dateien in Calibri, Cambria, Arial, Times New Roman und Courier New brechen Zeilen und Seiten dort um, wo es das Original tut.",
+              "Ein neues Dokument liegt auf A4."
+            ],
+            "en": [
+              "Files in Calibri, Cambria, Arial, Times New Roman and Courier New break their lines and pages where the original does.",
+              "A new document lies on A4."
+            ]
+          },
+          "version": "0.3.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Tabellen: Eine Zelle mit Fehler sagt, warum, und führt zur schuldigen Zelle, dazu eine Rechtschreibprüfung, und auf Notizen und Kommentare lässt sich antworten.",
+              "Tabellen: Die gewohnten Tasten wirken, und beim Löschen oder Einfügen von Zellen fragt Office, was mit den anderen geschieht.",
+              "Nach dem Schließen eines Seitenbereichs erreichen die Tasten wieder die Datei, bei allen drei Arten von Dateien.",
+              "Wer den Zugriff auf eine offene Datei verliert, erfährt es sofort und kann ungespeicherte Änderungen auf dem Gerät sichern."
+            ],
+            "en": [
+              "Spreadsheets: a cell with an error says why and leads to the cell to blame, a spelling check, notes and comments can be answered.",
+              "Spreadsheets: the usual keys work, and deleting or inserting cells asks what happens to the others.",
+              "After closing a pane the keys reach the file again, in all three kinds of files.",
+              "Whoever loses the access to an open file is told at once and can keep unsaved changes on the device."
+            ]
+          },
+          "version": "0.2.1"
+        },
+        {
+          "date": "2026-12-23",
+          "entries": {
+            "de": [
+              "Dokumente: schreiben, kommentieren, Änderungen verfolgen, Serienbriefe, drucken und exportieren.",
+              "Tabellen: Formeln, Filter, Diagramme, Pivot-Tabellen und eine Ansicht der gedruckten Seiten.",
+              "Präsentationen: Layouts, Übergänge, Animationen und eine Referentenansicht mit Notizen."
+            ],
+            "en": [
+              "Documents: write, comment, follow changes, mail merge, print and export.",
+              "Spreadsheets: formulas, filters, charts, pivot tables and a view of the printed pages.",
+              "Presentations: layouts, transitions, animations and a presenter view with notes."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Documents, spreadsheets and presentations next to your files, in the arrangement you know.",
+      "descriptions": {
+        "de": "Öffne und schreibe Word-Dokumente dort, wo deine Dateien liegen. Formatvorlagen, Listen, Tabellen, Bilder, Kopf- und Fußzeilen, Fußnoten und Inhaltsverzeichnisse stehen da, wo du sie erwartest.\n\nKommentiere eine Stelle, verfolge die Änderungen anderer, nimm sie an oder lehne sie ab und prüfe die Rechtschreibung in acht Sprachen. Mehrere Personen können gleichzeitig in einer Datei schreiben, und jede Änderung wird von selbst gespeichert.\n\nRechne in Tabellen mit Formeln, Filtern, Diagrammen und Pivot-Tabellen. Baue Präsentationen mit Bildern, Tabellen und Animationen und zeige sie mit deinen Notizen vor dir.\n\nBeginne mit einer Vorlage, drucke oder exportiere als PDF, OpenDocument, Webseite oder Text. Das Dokument verlässt deine Cloud nie.\n",
+        "en": "Open and write Word documents where your files are. Styles, lists, tables, pictures, headers and footers, footnotes and tables of contents stand where you expect them.\n\nComment on a passage, follow the changes of others, accept or reject them, and check the spelling in eight languages. Several people can write in a file at the same time, and every change is saved by itself.\n\nCalculate in spreadsheets with formulas, filters, charts and pivot tables. Build presentations with pictures, tables and animations, and show them with your notes in front of you.\n\nStart from a template, print, or export as PDF, OpenDocument, web page or text. The document never leaves your cloud.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/office-v0.5.6/office-0.5.6.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "office",
+      "lookups": null,
+      "minAcloud": "0.8.0",
+      "name": "Office",
+      "names": {
+        "de": "Office",
+        "en": "Office"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/blobs",
+        "acloud:platform/files",
+        "acloud:platform/identity",
+        "acloud:platform/sql",
+        "acloud:surface"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Ein Bericht und der Bereich mit allen Formatvorlagen in ihrem echten Aussehen",
+            "en": "A report and the pane with all styles in their real look"
+          },
+          "file": "assets/document.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Monatsbudget mit einem ausgewählten Diagramm, darüber das Menüband mit der Registerkarte für Diagramme",
+            "en": "A monthly budget with a chosen chart, above it the ribbon with the tab for charts"
+          },
+          "file": "assets/sheet.webp"
+        },
+        {
+          "alt": {
+            "de": "Eine Präsentation mit ausgewähltem Titel, links die Folien, unten die Notizen",
+            "en": "A presentation with a chosen title, the slides at the left and the notes below"
+          },
+          "file": "assets/slides.webp"
+        },
+        {
+          "alt": {
+            "de": "Eine Tabelle in dunklen Farben, gezeigt auf den Seiten, auf denen sie gedruckt wird",
+            "en": "A spreadsheet in dark colours, shown on the pages it will be printed on"
+          },
+          "file": "assets/dark.webp"
+        }
+      ],
+      "sha256": "baa543999024e0c670da9d2663f5e600a7704981fb9572bc39b6ef6e1937c86f",
+      "signatureEd25519": "aff87bba0fe319e3eaed733c1a105f67bfe7190fc4097ba79e4b95ef3e89ab766f70840d15edc376de931c72c82782c644e3e525737447b2767c4a8fa79c7802",
+      "summaries": {
+        "de": "Dokumente, Tabellen und Präsentationen, direkt bei deinen Dateien und in gewohnter Anordnung.",
+        "en": "Documents, spreadsheets and presentations next to your files, in the arrangement you know."
+      },
+      "version": "0.5.6",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "0fa0e000ca149dd287c6510383dddfdb1a1dc8a4bc93b134a7e31950fb032b6b",
+          "size": 542,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/read.webp",
+          "sha256": "1afb4aa0fe5e761b53378e78214e86e2a40c6fd91c702db3c6f7ba1c70e514af",
+          "size": 118018,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/edit.webp",
+          "sha256": "578dba56d90f5d82d9ebc701fc2a27a0d834ff86df86a824fedb64fae794880a",
+          "size": 121364,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/sign.webp",
+          "sha256": "b2593a4ca957d21e70a9f7a2429439f4feaa74182cd8228c6ea70cd10cfcfcce",
+          "size": 55474,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/pages.webp",
+          "sha256": "84cf92cb89fc49b16d16debaa7e64e1e37662496122cae8f1124aea569d64b2b",
+          "size": 40622,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/redact.webp",
+          "sha256": "61a4e1aa72a263bccf967ee6f70a7d97756917534dd6004bba3f499754eacfb6",
+          "size": 114814,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "office",
+      "changelog": [
+        {
+          "date": "2026-12-28",
+          "entries": {
+            "de": [
+              "Die erste Version im neuen App Store."
+            ],
+            "en": [
+              "The first version in the new App Store."
+            ]
+          },
+          "version": "0.3.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Liste der zuletzt geöffneten Dateien bleibt auch bei vielen Tausend Dateien schnell, und die erste Seite wird beim Öffnen nur noch einmal gezeichnet."
+            ],
+            "en": [
+              "The list of recent files stays quick with many thousands of files, and the first page is drawn once instead of twice when a file opens."
+            ]
+          },
+          "version": "0.3.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Bricht die Verbindung ab, sagt PDF das in klaren Worten und bietet einen neuen Versuch an, statt die Datei beschädigt zu nennen."
+            ],
+            "en": [
+              "When the connection is lost, PDF says so in plain words and lets you try again, instead of calling the file damaged."
+            ]
+          },
+          "version": "0.3.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Gescannte Seiten lassen sich gerade rücken, graues Papier aufhellen. Die Kopie für die Druckerei bekommt Beschnitt, zu feine Linien werden gefunden.",
+              "Texterkennung auf Niederländisch, Polnisch und Türkisch.",
+              "Die Druckprüfung nennt auch Farben für den Bildschirm, sehr kleine Schrift, Kommentare, ein Passwort und zu viel Farbe. Sonderfarben lassen sich aus Druckfarben mischen."
+            ],
+            "en": [
+              "Scanned pages can be put straight, and grey or shaded paper can be lightened. The copy for the printer gets bleed, and lines too thin are found.",
+              "Text recognition in Dutch, Polish and Turkish.",
+              "The print check also names colours made for the screen, tiny text, comments left in the file, a password and too much ink. Special inks can be mixed from the printing inks."
+            ]
+          },
+          "version": "0.3.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "PDF vom Computer öffnen, auf Plänen messen, Seiten ersetzen, suchen und ersetzen, Formulare, die rechnen, Texterkennung, Prüfung für Druck und Barrierefreiheit, PDF/A."
+            ],
+            "en": [
+              "Open a PDF from your computer, measure on plans, replace pages, find and replace, forms that work out their sums, text recognition in scans, checks for print and accessibility, PDF/A."
+            ]
+          },
+          "version": "0.2.0"
+        },
+        {
+          "date": "2026-12-23",
+          "entries": {
+            "de": [
+              "Lesen, bearbeiten, kommentieren, unterschreiben, ordnen, zusammenführen, schwärzen, vergleichen, schützen und exportieren."
+            ],
+            "en": [
+              "Read, edit, comment, sign, arrange, combine, redact, compare, protect and export."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Read, edit, comment, sign, redact and arrange PDF files, right where they are.",
+      "descriptions": {
+        "de": "Öffne PDF-Dateien dort, wo deine Dateien liegen. Suche, hebe hervor, schreibe Kommentare und beantworte sie, zeichne, fülle Formulare aus und unterschreibe mit einer gezeichneten Unterschrift.\n\nÄndere Text und Bilder auf der Seite, setze Kopfzeile, Seitenzahlen oder ein Wasserzeichen ein und mach aus einer Seite ein Formular. Lass den Text in gescannten Seiten erkennen, auf Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Portugiesisch, Spanisch und Türkisch, damit du ihn durchsuchen und kopieren kannst. Rücke schiefe Scans gerade und helle graues Papier auf. Schwärze Wörter und Bereiche: In der gespeicherten Kopie sind sie weg, nicht nur überdeckt. Vergleiche zwei Fassungen einer Datei.\n\nOrdne Seiten: drehen, verschieben, löschen, einfügen und aufteilen. Führe mehrere Dateien zusammen, verkleinere sie, schütze sie mit einem Passwort oder exportiere sie als Word, Excel, PowerPoint, Webseite oder Text.\n\nMehrere Personen können gleichzeitig an einer Datei arbeiten, und jede Änderung wird von selbst gespeichert. Die Datei verlässt deine Cloud nie, und Skripte in einem PDF laufen nie. Eine digitale Signatur mit Zertifikat zeigt, ob die Datei nach dem Unterschreiben geändert wurde; wer unterschrieben hat, wird noch nicht geprüft.\n",
+        "en": "Open PDF files where your files are. Search, highlight, write comments and answer them, draw, fill in forms and sign with a drawn signature.\n\nChange text and pictures on the page, add a header, page numbers or a watermark, and turn a page into a form. Recognise the text in scanned pages, in German, English, French, Italian, Dutch, Polish, Portuguese, Spanish and Turkish, so that you can search and copy it. Put crooked scans straight and lighten grey paper. Redact words and areas: they are gone from the saved copy, not only covered. Compare two versions of a file.\n\nArrange pages: turn, move, delete, insert and split. Combine several files, make them smaller, protect them with a password, or export them as Word, Excel, PowerPoint, web page or text.\n\nSeveral people can work on a file at the same time, and every change is saved by itself. The file never leaves your cloud, and scripts inside a PDF never run. A digital signature with a certificate shows if the file was changed after signing; who signed is not checked yet.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/pdf-v0.3.3/pdf-0.3.3.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "pdf",
+      "lookups": null,
+      "minAcloud": "0.8.0",
+      "name": "PDF",
+      "names": {
+        "de": "PDF",
+        "en": "PDF"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/blobs",
+        "acloud:platform/files",
+        "acloud:platform/identity",
+        "acloud:platform/sql",
+        "acloud:surface"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Ein Plan mit hervorgehobenem Satz, einem Diagramm und zwei Kommentaren daneben",
+            "en": "A plan with a highlighted sentence, a chart and two comments beside it"
+          },
+          "file": "assets/read.webp"
+        },
+        {
+          "alt": {
+            "de": "Eine Überschrift der Seite ist gewählt, daneben Schrift, Größe und Farbe",
+            "en": "A headline of the page is chosen, with font, size and colour beside it"
+          },
+          "file": "assets/edit.webp"
+        },
+        {
+          "alt": {
+            "de": "Eine gezeichnete Unterschrift auf der Linie am Ende eines Plans",
+            "en": "A drawn signature on the line at the end of a plan"
+          },
+          "file": "assets/sign.webp"
+        },
+        {
+          "alt": {
+            "de": "Vier Seiten in einem Raster, mit Knöpfen zum Drehen, Einfügen und Aufteilen",
+            "en": "Four pages in a grid, with buttons to turn, insert and split"
+          },
+          "file": "assets/pages.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Name ist markiert und wird entfernt, bevor eine Kopie weitergegeben wird",
+            "en": "A name is marked to be removed before a copy is given away"
+          },
+          "file": "assets/redact.webp"
+        }
+      ],
+      "sha256": "b4e72e2e4b76411426cc49e96325b06bea297fa88eb7267bcc9db7e0ef39ce19",
+      "signatureEd25519": "805e1ba9d53a327ff0614a4da736923813c1f389bf90aea9f593a70c5a603a6c7b582cc8b2163c50796b3a015e90bb935065c35b19a2812b4cd0918c3c322909",
+      "summaries": {
+        "de": "PDF-Dateien lesen, bearbeiten, kommentieren, unterschreiben, schwärzen und ordnen, direkt an ihrem Platz.",
+        "en": "Read, edit, comment, sign, redact and arrange PDF files, right where they are."
+      },
+      "version": "0.3.3",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "e8f4790a61519a8f0e64c5c3d3672093cbdec43975b920a146815e29347f8f34",
+          "size": 409,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/board.webp",
+          "sha256": "1bb6a41773a746159084c083c597b4594a383b2135c6b894cceacb8fbb925ce9",
+          "size": 50664,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/backlog.webp",
+          "sha256": "cbc83466b6afe37aa0f5b14349e14bdf89536ae192fdec8dea9c3cb7aac4a58c",
+          "size": 65162,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/issue.webp",
+          "sha256": "6c65e56e5c5962c2961d3dc451404066de0402ba379ee859dfb127232d93789a",
+          "size": 88788,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/list.webp",
+          "sha256": "66b5346dc72d2945992b50565e110b38dc526fb8717f1b62377100a925054dde",
+          "size": 69902,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/plan.webp",
+          "sha256": "8873cce6ef18b648ed68be29852052bfb990f0283fd658b8704a22f327770545",
+          "size": 44054,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "productivity",
+      "changelog": [
+        {
+          "date": "2026-12-28",
+          "entries": {
+            "de": [
+              "Die erste Version im neuen App Store."
+            ],
+            "en": [
+              "The first version in the new App Store."
+            ]
+          },
+          "version": "3.8.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Acht weitere Vorlagen: Fertigung, Prüfungen, Rücksendungen, Auslieferung, Produktstrategie, Partnerschaften, Urlaub und Spenden."
+            ],
+            "en": [
+              "Eight more templates: production, inspections, returns, delivery, product strategy, partnerships, time off and donations."
+            ]
+          },
+          "version": "3.7.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Board mit 2.000 Vorgängen öffnet sich um gut ein Viertel schneller."
+            ],
+            "en": [
+              "A board with 2,000 issues opens a good quarter faster."
+            ]
+          },
+          "version": "3.6.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein mit Escape geschlossener neuer Vorgang behält das Geschriebene.",
+              "Was eine Regel nach der eigenen Änderung tut, meldet sich nicht mehr bei einem selbst."
+            ],
+            "en": [
+              "A new issue closed with Escape keeps what was written.",
+              "Nobody is told of what a rule did after their own change."
+            ]
+          },
+          "version": "3.6.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Vorgang öffnet sich deutlich schneller neben großen Boards, Backlogs, Listen, Roadmaps und Kalendern."
+            ],
+            "en": [
+              "An issue opens much faster beside a large board, backlog, list, roadmap or calendar."
+            ]
+          },
+          "version": "3.6.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Zwanzig weitere Vorlagen, von Dienstreisen bis Datenschutz, nach Bereichen geordnet."
+            ],
+            "en": [
+              "Twenty more templates, from business trips to data protection, sorted into areas."
+            ]
+          },
+          "version": "3.6.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Board zeigt bis zu 2.000 Vorgänge, doppelt so viele wie bisher."
+            ],
+            "en": [
+              "A board shows up to 2,000 issues, twice as many as before."
+            ]
+          },
+          "version": "3.5.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Lege einen Branch bei GitHub, GitLab, Gitea oder Forgejo an, ohne den Vorgang zu verlassen, sobald die Administration einen Zugangsschlüssel eingetragen hat."
+            ],
+            "en": [
+              "Create a branch on GitHub, GitLab, Gitea or Forgejo without leaving the issue, once an administrator has entered an access key."
+            ]
+          },
+          "version": "3.4.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Zwölf weitere Vorlagen, darunter Bau, Mängel, Abnahmetests, Auslagen, Haushalt, soziale Medien, Ablauf einer Veranstaltung und eigene Aufgaben."
+            ],
+            "en": [
+              "Twelve more templates, among them construction, defects, acceptance tests, expenses, budget, social media, the programme of an event and your own tasks."
+            ]
+          },
+          "version": "3.3.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Titel nahe der erlaubten Länge oder ein sehr langer Text in einem eigenen Feld hält Liste und Suche nicht mehr an; er wird dort gekürzt."
+            ],
+            "en": [
+              "A title close to the longest allowed, or a very long text in an own field, no longer stops the list and the search; it is shortened there."
+            ]
+          },
+          "version": "3.2.5"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Heute ist der Tag an deinem Ort: Überfälliges, Zeiterfassung, Kalender und Abfragen wie due < startOfDay() folgen deiner Zeitzone."
+            ],
+            "en": [
+              "Today is the day where you are: overdue issues, the time sheet, the calendar and queries such as due < startOfDay() follow your time zone."
+            ]
+          },
+          "version": "3.2.4"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Was nicht gespeichert werden konnte, bleibt im Feld stehen, und die Meldung sagt, ob der Server nicht geantwortet hat, einen Fehler hatte oder es abgelehnt hat."
+            ],
+            "en": [
+              "What could not be saved stays in its field, and the message says whether the server gave no answer, had a fault or refused it."
+            ]
+          },
+          "version": "3.2.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Bei langsamer Leitung legt ein doppelter Klick Sprint, Version, Ziel oder Board nicht mehr doppelt an."
+            ],
+            "en": [
+              "On a slow line, pressing a button twice no longer creates a sprint, a version, a goal or a board twice."
+            ]
+          },
+          "version": "3.2.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Link zu einem Vorgang neben Board, Liste oder Plan öffnet den Vorgang auch am Telefon."
+            ],
+            "en": [
+              "A link to an issue beside a board, a list or a plan opens the issue on a phone too."
+            ]
+          },
+          "version": "3.2.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Schritt im Workflow kann verlangen, dass ein Feld einem Muster folgt.",
+              "Ein Branch beginnt beim Vorgang, auf der Seite seines Repositorys.",
+              "Ohne Projekt führt jede Seite, die eines braucht, zum ersten."
+            ],
+            "en": [
+              "A step of a workflow can ask that a field follows a pattern.",
+              "A branch begins from the issue, on the page of its repository.",
+              "Without a project, every page that needs one leads to the first."
+            ]
+          },
+          "version": "3.2.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Eigene Felder stehen auf den Karten eines Boards und als Spalten in der Liste und lassen sich dort eintippen.",
+              "Eine Auswahl kann von einer anderen abhängen, und eine Zahl kann eine Einheit haben.",
+              "Regeln hören auf mehrere Ereignisse und können zu einer gewählten Stunde laufen."
+            ],
+            "en": [
+              "Custom fields can be shown on the cards of a board and as columns of the list, and typed into the list.",
+              "A choice can depend on another one, and a number can have a unit.",
+              "Rules listen to several events and can run at a chosen hour."
+            ]
+          },
+          "version": "3.1.0"
+        },
+        {
+          "date": "2026-12-22",
+          "entries": {
+            "de": [
+              "Projekte ist jetzt mit dem Plugin-SDK gebaut."
+            ],
+            "en": [
+              "Projects is now built with the plugin SDK."
+            ]
+          },
+          "version": "3.0.0"
+        }
+      ],
+      "connects": {},
+      "description": "Plan work with issues, boards, sprints and reports.",
+      "descriptions": {
+        "de": "Plane und verfolge die Arbeit eines Teams, von der ersten Idee bis zur Version.\n\n- Vorgänge mit Typen, Unteraufgaben, Verknüpfungen, Dateien, Kommentaren, Schätzungen und erfasster Arbeit\n- Boards mit Limits und Bahnen, auch über mehrere Projekte\n- Backlog, parallele Sprints, Kapazität und Punkte je Person\n- Arbeitsabläufe mit Bedingungen und Pflichtfeldern, dazu Regeln für wiederkehrende Schritte\n- Suche mit Abfragesprache, gespeicherte und geteilte Filter, viele Vorgänge auf einmal ändern\n- Roadmap, ein Plan über mehrere Projekte mit Abhängigkeiten und Kapazität, Ziele, Versionen\n- Zwölf Berichte, geteilte Dashboards und ein Zeitnachweis für jede Woche\n- Sicherheitsstufen für Vorgänge, die nur bestimmte Personen sehen dürfen\n- Import und Export als CSV, auch aus einem Jira-Export\n",
+        "en": "Plan and follow the work of a team, from the first idea to the release.\n\n- Issues with types, subtasks, links, files, comments, estimates and logged work\n- Boards with limits and lanes, also over several projects\n- Backlog, sprints that run side by side, capacity and points per person\n- Workflows with conditions and required fields, and rules that do the routine work\n- Search with a query language, saved and shared filters, changes to many issues at once\n- Roadmap, a plan over several projects with dependencies and capacity, goals, versions\n- Twelve reports, shared dashboards and a time sheet for every week\n- Security levels for issues that only some people may see\n- Import and export as CSV, also from a Jira export\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/projects-v3.8.0/projects-3.8.0.acpkg",
+      "events": [
+        {
+          "name": "item-changed",
+          "subject": "issue",
+          "text": {
+            "en": "An issue was created or changed."
+          }
+        },
+        {
+          "name": "item-removed",
+          "subject": "issue",
+          "text": {
+            "en": "An issue was removed."
+          }
+        },
+        {
+          "name": "project-removed",
+          "subject": "project",
+          "text": {
+            "en": "A project was removed with all its issues."
+          }
+        }
+      ],
+      "httpHosts": [
+        "api.github.com",
+        "gitlab.com"
+      ],
+      "icon": "assets/icon.svg",
+      "id": "projects",
+      "lookups": null,
+      "minAcloud": "0.8.0",
+      "name": "Projects",
+      "names": {
+        "de": "Projekte",
+        "en": "Projects"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/directory",
+        "acloud:platform/events",
+        "acloud:platform/files",
+        "acloud:platform/http-client",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/notifications",
+        "acloud:platform/search",
+        "acloud:platform/secrets",
+        "acloud:platform/servers",
+        "acloud:platform/sql",
+        "acloud:platform/webhooks",
+        "acloud:surface",
+        "acloud:platform/assistant-tools"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Ein Sprint-Board mit vier Spalten",
+            "en": "A sprint board with four columns"
+          },
+          "file": "assets/board.webp"
+        },
+        {
+          "alt": {
+            "de": "Das Backlog mit einem laufenden und einem geplanten Sprint",
+            "en": "The backlog with a running and a planned sprint"
+          },
+          "file": "assets/backlog.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Vorgang neben dem Backlog",
+            "en": "An issue beside the backlog"
+          },
+          "file": "assets/issue.webp"
+        },
+        {
+          "alt": {
+            "de": "Alle Vorgänge eines Projekts als Tabelle",
+            "en": "All issues of a project as a table"
+          },
+          "file": "assets/list.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Plan mit den Epics von drei Projekten und ihren Abhängigkeiten",
+            "en": "A plan with the epics of three projects and their dependencies"
+          },
+          "file": "assets/plan.webp"
+        }
+      ],
+      "sha256": "9d1640482e4af33670602ac4739dd9e5862c3fe63e57a6a58b68a99c6e3bb855",
+      "signatureEd25519": "04d91bccff16bfad19d97e8a35f94e3cd7753622ac7aca294b387ae02b10e88423cefb2631ce88344429b4623f694711ce821264170c0fdfc427ce8bd984010f",
+      "summaries": {
+        "de": "Arbeit mit Vorgängen, Boards, Sprints und Berichten planen.",
+        "en": "Plan work with issues, boards, sprints and reports."
+      },
+      "version": "3.8.0",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "20f30f22af783c90f21cd5c8881c074dc0f9b24b5e1131558a8e15a92d1097a9",
+          "size": 494,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/read.webp",
+          "sha256": "3d16c872eab7d871c59817ed3d3729cfd13fccb6741274f532443710a4d9c283",
+          "size": 121132,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/home.webp",
+          "sha256": "f3a3ef8fa2d9e84899884d8496bddd44d4cf619675f91ff4d23301404e58f180",
+          "size": 90086,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/write.webp",
+          "sha256": "53f12a5cdd3b84fc08b1582e2bace3d56b9ad3add992d84e583c985cff66d027",
+          "size": 102066,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/history.webp",
+          "sha256": "aef87532e4b90a90884883e3d17ecce4b8b3dddaa0e75321507c3c05bb358175",
+          "size": 79710,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/search.webp",
+          "sha256": "677934d7934e816ff90d6887c027ec956109389e782465b686e6865811f1290f",
+          "size": 72814,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "knowledge",
+      "changelog": [
+        {
+          "date": "2026-12-28",
+          "entries": {
+            "de": [
+              "Die erste Version im neuen App Store."
+            ],
+            "en": [
+              "The first version in the new App Store."
+            ]
+          },
+          "version": "0.3.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Die Suche findet mehr in PDF-Dateien: ausgefüllte Formulare und gesperrte Schrift."
+            ],
+            "en": [
+              "The search finds more in PDF files: filled in forms and spaced letters."
+            ]
+          },
+          "version": "0.3.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Suche und Listen in großen Wikis sind etwas schneller."
+            ],
+            "en": [
+              "Search and lists in large wikis are a little faster."
+            ]
+          },
+          "version": "0.3.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Schnelllinks eines Bereichs führen auch ins Netz.",
+              "Das Wiki bleibt schnell, wenn viele Konten auf einmal gelöscht werden."
+            ],
+            "en": [
+              "Shortcuts of a space also lead to the web.",
+              "The wiki stays fast when many accounts are removed at once."
+            ]
+          },
+          "version": "0.3.0"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Kommt eine Änderung nicht an, sagt das Wiki es in Worten."
+            ],
+            "en": [
+              "When a change does not arrive, the wiki says so in words."
+            ]
+          },
+          "version": "0.2.3"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Ein Titel, den du gerade tippst, bleibt erhalten, wenn das Wiki dabei aktualisiert wird."
+            ],
+            "en": [
+              "A title you are typing is kept when the wiki is updated meanwhile."
+            ]
+          },
+          "version": "0.2.2"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Enter nimmt die erste gefundene Person oder Seite, und ein neuer Bereich beginnt mit seinem Namen.",
+              "Die Startseite eines neuen Bereichs nennt die mitgelieferten Seiten.",
+              "Die Suche antwortet schneller, wenn es viele Kommentare gibt."
+            ],
+            "en": [
+              "Enter takes the first person or page found, and a new space starts with its name.",
+              "The home page of a new space lists the pages that came with it.",
+              "Search answers faster when many comments exist."
+            ]
+          },
+          "version": "0.2.1"
+        },
+        {
+          "date": "2026-12-25",
+          "entries": {
+            "de": [
+              "Lass Personen beim Teilen einer Seite gleich in den Bereich oder auf eine eingeschränkte Seite, und erfahre, wenn eine erwähnte Person die Seite nicht sehen kann.",
+              "Der Import aus Confluence bringt alte Versionen mit und lässt eingeschränkte Seiten geschlossen.",
+              "Verschiebe, beschrifte, archiviere oder lösche mehrere Seiten auf einmal.",
+              "Zeige einen Abschnitt einer Seite auf anderen Seiten."
+            ],
+            "en": [
+              "Let people into the space or a restricted page while you share it, and learn when somebody you mention cannot see the page.",
+              "The import from Confluence brings old versions along and keeps restricted pages closed.",
+              "Move, label, archive or delete several pages at once.",
+              "Show a section of a page on other pages."
+            ]
+          },
+          "version": "0.2.0"
+        },
+        {
+          "date": "2026-12-23",
+          "entries": {
+            "de": [
+              "Das Wiki ist jetzt ein eigenes Plugin, mit Bereichen, Seitenbaum, Versionen, Kommentaren, Einschränkungen, Suche und Export."
+            ],
+            "en": [
+              "The wiki is a plugin of its own now, with spaces, a page tree, versions, comments, restrictions, search and export."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Write down what your team knows, and find it again.",
+      "descriptions": {
+        "de": "Sammle Wissen in Bereichen und ordne Seiten in einem Baum. Schreibe mit Überschriften, Tabellen, Hinweisen, Checklisten und Bildern; schreibt gleichzeitig an einer Seite und veröffentlicht sie, wenn sie fertig ist.\n\nSieh Wort für Wort, was sich zwischen zwei Versionen geändert hat, und hole eine alte zurück. Besprich eine Seite in Kommentaren, erwähne Personen, beobachte Seiten und Bereiche und reagiere mit einem Emoji.\n\nLege für jeden Bereich fest, wer liest, kommentiert, bearbeitet oder verwaltet, und schränke einzelne Seiten auf wenige Personen ein. Die Suche findet nur, was du sehen darfst. Nimm Seiten oder ganze Bereiche als Markdown, Webseite oder Word-Dokument mit.\n",
+        "en": "Collect knowledge in spaces and arrange pages in a tree. Write with headings, tables, panels, checklists and pictures; write on a page together at the same time, and publish when it is ready.\n\nSee what changed between two versions, word by word, and bring an old one back. Discuss a page in threads, mention people, watch pages and spaces, and react with an emoji.\n\nDecide for each space who reads, comments, edits or administers it, and lock single pages for a few people. Search finds only what you may see. Take pages or whole spaces with you as Markdown, a web page or a Word document.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/wiki-v0.3.3/wiki-0.3.3.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "wiki",
+      "lookups": null,
+      "minAcloud": "0.8.0",
+      "name": "Wiki",
+      "names": {
+        "de": "Wiki",
+        "en": "Wiki"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/directory",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/notifications",
+        "acloud:platform/search",
+        "acloud:platform/sql",
+        "acloud:platform/assistant-tools"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Eine Seite mit Überschriften, Tabelle und Warnung, daneben der Seitenbaum und ein Kommentar zu einer Stelle",
+            "en": "A page with headings, a table and a warning, the page tree beside it and a comment on a passage"
+          },
+          "file": "assets/read.webp"
+        },
+        {
+          "alt": {
+            "de": "Die Startseite eines Bereichs mit Titelbild, seinen Seiten und den letzten Änderungen",
+            "en": "The home page of a space with a cover, its pages and what changed lately"
+          },
+          "file": "assets/home.webp"
+        },
+        {
+          "alt": {
+            "de": "Zwei Personen schreiben an derselben Seite, mit dem Cursor der anderen im Text",
+            "en": "Two people write on the same page, with the cursor of the other in the text"
+          },
+          "file": "assets/write.webp"
+        },
+        {
+          "alt": {
+            "de": "Zwei Versionen einer Seite, Wort für Wort verglichen, in der dunklen Ansicht",
+            "en": "Two versions of a page compared word by word, in the dark look"
+          },
+          "file": "assets/history.webp"
+        },
+        {
+          "alt": {
+            "de": "Suchtreffer mit Filtern für Bereich, Label, Zeit und Person",
+            "en": "Search results with filters for space, label, time and person"
+          },
+          "file": "assets/search.webp"
+        }
+      ],
+      "sha256": "2fbda5727579c81257fa181c52b5cd1e80fda4f7a8c1316f158aff419b5e12f6",
+      "signatureEd25519": "ebc210cb89a6ef3cdc6a2743745c89c6328870b344bb3f1b0f13cadde6d20f9a08667232063553a4e644492351209c1d584622926fb17e3f634db67245611d03",
+      "summaries": {
+        "de": "Aufschreiben, was dein Team weiß, und es wiederfinden.",
+        "en": "Write down what your team knows, and find it again."
+      },
+      "version": "0.3.3",
+      "video": null
+    }
+  ],
+  "public_key_ed25519": "0972a310a0a87adf66533305cd89820e2076791b7e1f1bae330cff0c9a2fe49f",
+  "version": 1
+}
