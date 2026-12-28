@@ -85,7 +85,7 @@ look() {
     if [ -n "$last" ] && ! is_newer "$version" "$last"; then continue; fi
     if ! why=$(take "$app" "$version" "$last" 2>&1 > /dev/null); then
       rm -f "$work/new/$app-$version.acpkg"
-      printf '%s %s: %s\n' "$app" "$version" "$why" | tr -d '`' >> "$work/refused"
+      printf '%s %s: %s\n' "$app" "$version" "$why" | sed "s|$work/new/||g" | tr -d '`' >> "$work/refused"
       continue
     fi
     if [ -n "$last" ]; then before+=(--before "$work/before/$app-$last.acpkg"); fi
