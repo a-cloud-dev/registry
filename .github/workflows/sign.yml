@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: a-cloud-dev/sdk
-          ref: 70752a4dd398055092ea68615fd3bf6e4de74263
+          ref: bde54c18df4c19bc33d6ae0a8c82d0af23e23360
           persist-credentials: false
       - run: |
           rustup toolchain install 1.99 --profile minimal
