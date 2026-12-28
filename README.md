@@ -3,7 +3,7 @@
 This is where the App Store of [a.cloud](https://github.com/a-cloud-dev/a.cloud) finds its apps. Here lie the signed list and the pictures the store shows. The apps themselves lie at the [releases of `plugins`](https://github.com/a-cloud-dev/plugins/releases), where their source is.
 
 - Address: `https://raw.githubusercontent.com/a-cloud-dev/registry/main/index.json`
-- Public key: `4fbe307623e688eea1a533d7ec78e674064e54e0e3ce5c3a33103e1392fcad57`
+- Public key: `0972a310a0a87adf66533305cd89820e2076791b7e1f1bae330cff0c9a2fe49f`
 
 An administrator enters both in a.cloud. From then on a.cloud refuses a list, a picture or an app that was changed after it was signed.
 
