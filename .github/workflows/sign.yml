@@ -1,0 +1,135 @@
+name: sign
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sign
+  cancel-in-progress: false
+
+env:
+  WORK: ${{ github.workspace }}/.work
+
+jobs:
+  tool:
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: a-cloud-dev/sdk
+          ref: 70752a4dd398055092ea68615fd3bf6e4de74263
+          persist-credentials: false
+      - run: |
+          rustup toolchain install 1.99 --profile minimal
+          cargo +1.99 build --locked --release -p acloud-cli
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tool
+          path: target/release/acloud-plugin
+          if-no-files-found: error
+
+  look:
+    needs: tool
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      list: ${{ steps.look.outputs.list }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - &tool
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: tool
+          path: .work/bin
+      - &path
+        run: |
+          chmod +x "$WORK/bin/acloud-plugin"
+          echo "$WORK/bin" >> "$GITHUB_PATH"
+      - id: look
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ./registry.sh look
+          cat "$WORK/review.md" >> "$GITHUB_STEP_SUMMARY"
+          { echo "list<<END"; cat "$WORK/list"; echo END; } >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: reviewed
+          path: |
+            .work/review.md
+            .work/new
+            .work/before
+          include-hidden-files: true
+
+  guard:
+    needs: look
+    if: ${{ needs.look.outputs.list != '' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: ./registry.sh guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ENVIRONMENTS: https://api.github.com/repos/${{ github.repository }}/environments
+
+  sign:
+    needs: [look, guard]
+    environment: signing
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - *tool
+      - *path
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: reviewed
+          path: .work
+      - run: ./registry.sh sign
+        env:
+          LIST: ${{ needs.look.outputs.list }}
+          REGISTRY_SIGNING_KEY: ${{ secrets.REGISTRY_SIGNING_KEY }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: signed
+          path: .work/signed
+          include-hidden-files: true
+          if-no-files-found: error
+
+  keep:
+    needs: [look, sign]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: signed
+          path: .work/signed
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ./registry.sh keep
+        env:
+          LIST: ${{ needs.look.outputs.list }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
