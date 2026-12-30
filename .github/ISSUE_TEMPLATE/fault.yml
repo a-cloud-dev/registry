@@ -1,0 +1,21 @@
+name: Something in the list is wrong
+description: A signature, a picture, a text or a version in the store does not fit.
+labels: [bug]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App and version
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What is wrong, and how do you see it?
+      description: A dangerous app does not belong here. Report it privately in the Security tab.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of a.cloud

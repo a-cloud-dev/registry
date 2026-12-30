@@ -1,0 +1,63 @@
+name: Propose an app
+description: Tell us about an app of yours that should stand in the App Store one day.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The App Store does not take apps of other authors yet, and there is no date for it. A proposal shows that there is interest. It reserves no id and promises no place.
+        Until then you can offer your app through a [registry of your own](https://github.com/a-cloud-dev/a.cloud/blob/main/docs/plugin-registry.md).
+  - type: input
+    id: name
+    attributes:
+      label: Name of the app
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: Id
+      description: As in plugin.toml. Small letters and digits, words joined by single hyphens, each word begins with a letter, at most 40 characters.
+      placeholder: time-sheet
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: Address of the source
+      placeholder: https://github.com/you/time-sheet
+    validations:
+      required: true
+  - type: input
+    id: publisher
+    attributes:
+      label: Who publishes it?
+      description: The name people would see, and the GitHub account that releases it. It becomes public here.
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What is it for, and who uses it already?
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Which rights does it ask for, and which servers does it call?
+      description: The output of acloud-plugin review is enough.
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Checked
+      options:
+        - label: The app is mine, or I may speak for its authors.
+          required: true
+        - label: I have read that the store does not take apps of other authors yet.
+          required: true
