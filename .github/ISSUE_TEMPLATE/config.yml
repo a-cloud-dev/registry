@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security fault
+    url: https://github.com/a-cloud-dev/registry/security/advisories/new
+    about: Report it privately. Never in an issue.
+  - name: An app does not work
+    url: https://github.com/a-cloud-dev/plugins/issues/new/choose
+    about: Faults in our apps belong to the repository plugins.
+  - name: A registry of your own
+    url: https://github.com/a-cloud-dev/a.cloud/blob/main/docs/plugin-registry.md
+    about: Offer apps today, without this store.
