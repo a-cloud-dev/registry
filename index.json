@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798469498,
+  "generated_at": 1798714478,
   "highlighted": null,
   "name": "Plugins",
   "packages": [
@@ -45,6 +45,28 @@
       "author": "",
       "category": "productivity",
       "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Aufgaben haben Listen, Unteraufgaben, Sterne und deine eigene Reihenfolge.",
+              "Geburtstage aus den Kontakten haben einen eigenen Kalender.",
+              "Lade eine ganze Gruppe auf einmal ein.",
+              "Dateien an einem Termin werden aus „Dateien“ verlinkt statt kopiert.",
+              "Die Suche deiner Cloud findet Termine und Aufgaben.",
+              "Ein geteilter Kalender bleibt, wenn sein Besitzer geht."
+            ],
+            "en": [
+              "Tasks have lists, subtasks, stars and your own order.",
+              "Birthdays from Contacts have a calendar of their own.",
+              "Invite a whole group at once.",
+              "Files at an event are linked from Files instead of copied.",
+              "The search of your cloud finds events and tasks.",
+              "A shared calendar stays when its owner leaves."
+            ]
+          },
+          "version": "3.11.0"
+        },
         {
           "date": "2026-12-28",
           "entries": {
@@ -229,10 +251,10 @@
       "connects": {},
       "description": "Plan days and weeks, invite people and share calendars.",
       "descriptions": {
-        "de": "Der Kalender, mit dem dein Telefon schon abgleicht, im Browser.\n\n- Tag, Woche, Monat, Jahr und Terminplan, mit zweiter Zeitzone\n- „Mittagessen mit Ben morgen um 12:30“ schreiben, und Ben ist eingeladen\n- Verschieben, verlängern und rückgängig machen mit Maus oder Tastatur\n- Wiederkehrende Termine einmal, ab hier oder alle zusammen ändern\n- Aufgaben neben den Terminen, abgehakt in der Liste oder im Kalender\n- Mehrere Kalender in eigenen Farben, geteilt mit Personen und Gruppen\n- Einladungen mit Antworten, und eine Zeit, die allen passt\n- Sehen, wohin deine Zeit geht, nach Kalender oder Farbe\n- Termine aus einer .ics- oder .csv-Datei mitbringen und alle wieder mitnehmen\n",
-        "en": "The calendar your phone already syncs with, in the browser.\n\n- Day, week, month, year and schedule, with a second time zone\n- Type \"Lunch with Ben tomorrow at 12:30\" and Ben is invited\n- Move, stretch and undo with the mouse or the keyboard\n- Repeating events, changed once, from here on or all at once\n- Tasks beside the events, ticked in the list or in the calendar\n- Several calendars in their own colours, shared with people and groups\n- Invitations with answers, and a time that suits everybody\n- See where your time goes, by calendar or colour\n- Bring your events along from an .ics or .csv file, and take them all with you\n"
+        "de": "Der Kalender, mit dem dein Telefon schon abgleicht, im Browser.\n\n- Tag, Woche, Monat, Jahr und Terminplan, mit zweiter Zeitzone\n- „Mittagessen mit Ben morgen um 12:30“ schreiben, und Ben ist eingeladen\n- Verschieben, verlängern und rückgängig machen mit Maus oder Tastatur\n- Wiederkehrende Termine einmal, ab hier oder alle zusammen ändern\n- Aufgaben in Listen mit Unteraufgaben und Sternen, auf eigener Seite und neben dem Kalender\n- Mehrere Kalender in eigenen Farben, geteilt mit Personen und Gruppen\n- Einladungen mit Antworten, und eine Zeit, die allen passt\n- Sehen, wohin deine Zeit geht, nach Kalender oder Farbe\n- Termine aus einer .ics- oder .csv-Datei mitbringen und alle wieder mitnehmen\n",
+        "en": "The calendar your phone already syncs with, in the browser.\n\n- Day, week, month, year and schedule, with a second time zone\n- Type \"Lunch with Ben tomorrow at 12:30\" and Ben is invited\n- Move, stretch and undo with the mouse or the keyboard\n- Repeating events, changed once, from here on or all at once\n- Tasks in lists with subtasks and stars, on their own page and beside the calendar\n- Several calendars in their own colours, shared with people and groups\n- Invitations with answers, and a time that suits everybody\n- See where your time goes, by calendar or colour\n- Bring your events along from an .ics or .csv file, and take them all with you\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/calendar-v3.10.0/calendar-3.10.0.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/calendar-v3.11.0/calendar-3.11.0.acpkg",
       "events": [
         {
           "name": "dates-changed",
@@ -252,7 +274,7 @@
       "icon": "assets/icon.svg",
       "id": "calendar",
       "lookups": null,
-      "minAcloud": "0.8.0",
+      "minAcloud": "0.8.4",
       "name": "Calendar",
       "names": {
         "de": "Kalender",
@@ -263,6 +285,7 @@
       "scopes": [
         "acloud:platform/authorization",
         "acloud:platform/blobs",
+        "acloud:platform/config",
         "acloud:platform/directory",
         "acloud:platform/events",
         "acloud:platform/files",
@@ -272,6 +295,7 @@
         "acloud:platform/live",
         "acloud:platform/mail-submission",
         "acloud:platform/notifications",
+        "acloud:platform/search",
         "acloud:platform/servers",
         "acloud:platform/sql"
       ],
@@ -312,13 +336,13 @@
           "file": "assets/screenshots/phone.webp"
         }
       ],
-      "sha256": "2c813e8705b983f16ba8f9294b9ede53e04fcf5dc94e6272211e3b1a40e184aa",
-      "signatureEd25519": "ea3252fe014cd0d7b51ce8bbf4646a70f9e4db4e058615a2ce183bb8b3513419eeb533a9d96757a50a668b2633e0b1264b597ccfdf4289e1daa3f11d5d399800",
+      "sha256": "cad49c4fc40743d264bc2e6b0b10789da11af23410de97cbe7e22635f8e539c3",
+      "signatureEd25519": "edc716847863d3cd4309afb36e56a0b9b1aa8a6ba03273e1100c1d8b66625fe4c0fd80ba63fb3bd059bea70f4982a3824ef19814ea49edb2d934acd89742090a",
       "summaries": {
         "de": "Tage und Wochen planen, Personen einladen und Kalender teilen.",
         "en": "Plan days and weeks, invite people and share calendars."
       },
-      "version": "3.10.0",
+      "version": "3.11.0",
       "video": null
     },
     {
@@ -351,6 +375,24 @@
       "author": "",
       "category": "communication",
       "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Chats zu zweit können verschlüsselt werden, sobald ein Administrator das einschaltet. Die Schlüssel bleiben auf deinen Geräten.",
+              "Dateien aus „Dateien“ werden verlinkt. Nur wer Zugriff hat, kann sie öffnen.",
+              "Die Suche deiner Cloud findet Nachrichten.",
+              "Dateien aus einem Chat lassen sich in „Dateien“ speichern."
+            ],
+            "en": [
+              "Chats between two people can be encrypted, once an administrator turns this on. The keys stay on your devices.",
+              "Files from Files are linked. Only people with access can open them.",
+              "The search of your cloud finds messages.",
+              "Files of a chat can be saved to Files."
+            ]
+          },
+          "version": "0.3.9"
+        },
         {
           "date": "2026-12-28",
           "entries": {
@@ -498,13 +540,13 @@
         "de": "Schreibe einer Person oder einer Gruppe und sieh auf einen Blick, wer geantwortet hat und was neu ist. Antworte mit der zitierten Nachricht, reagiere mit einem Emoji, teile Dateien und Bilder.\n\nGib jedem Team seine Kanäle. Ein Beitrag hat einen Betreff, und seine Antworten bleiben eingeklappt, bis du sie öffnest. Die Aktivität sammelt Erwähnungen, Antworten, Reaktionen und verpasste Anrufe und öffnet die Stelle neben der Liste.\n\nPlane eine Besprechung in deinem Kalender oder besprich dich sofort, und rufe aus jedem Chat an. Bild und Ton folgen mit einer späteren Version.\n",
         "en": "Write to one person or a group, and see at a glance who answered and what is new. Answer with the message quoted, react with an emoji, share files and pictures.\n\nGive every team its channels. A post has a subject, and its replies stay folded until you open them. Activity gathers mentions, replies, reactions and missed calls, and opens the place beside the list.\n\nPlan a meeting in your calendar or meet now, and ring people from any chat. Picture and sound follow with a later version.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/chat-v0.3.8/chat-0.3.8.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/chat-v0.3.9/chat-0.3.9.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
       "id": "chat",
       "lookups": null,
-      "minAcloud": "0.8.0",
+      "minAcloud": "0.8.4",
       "name": "Chat",
       "names": {
         "de": "Chat",
@@ -517,15 +559,18 @@
         "acloud:platform/blobs",
         "acloud:platform/config",
         "acloud:platform/directory",
+        "acloud:platform/files",
         "acloud:platform/http-client",
         "acloud:platform/identity",
         "acloud:platform/jobs",
         "acloud:platform/live",
         "acloud:platform/notifications",
+        "acloud:platform/search",
         "acloud:platform/secrets",
         "acloud:platform/servers",
         "acloud:platform/sql",
-        "acloud:surface"
+        "acloud:surface",
+        "acloud:device-store"
       ],
       "screenshots": [
         {
@@ -550,13 +595,13 @@
           "file": "assets/dark.webp"
         }
       ],
-      "sha256": "2ee63a89a73c9febe977abf52ee65d31b650aa600c20f898dca97fd76adecd67",
-      "signatureEd25519": "ce658b986c2f7cc50c8659f9724945b4629f517169877c0a4d52a6825812c3769964d672bda6b449aa937715e71b768ff50ceb8ba90c0c0c4496f79c1cc4d10a",
+      "sha256": "8c2a57b7a5d586c20f4d9a270a2602403ef69185e16e7d01cfb9031664f03c1d",
+      "signatureEd25519": "7531d1cffa16c60343e8352655f363cd3e3459f4d722e857d8b4b953cde52590893871256e5888bc89a2f56d7d59ec370bdbb1c873c8cc3cec1ecb414a9ca500",
       "summaries": {
         "de": "Chats, Teams und Besprechungen an einem Ort.",
         "en": "Chats, teams and meetings in one place."
       },
-      "version": "0.3.8",
+      "version": "0.3.9",
       "video": null
     },
     {
@@ -601,6 +646,28 @@
       "author": "",
       "category": "communication",
       "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Die Leute deiner Cloud stehen neben deinen eigenen Kontakten.",
+              "Sieh dir eine Datei vor dem Import an, hole sie aus „Dateien“ und speichere Exporte dort.",
+              "Beim Import wird erkannt, wer schon da ist.",
+              "Die Suche deiner Cloud findet Kontakte.",
+              "Fotos lassen sich aus „Dateien“ wählen.",
+              "Verlässt jemand die Cloud, gehen die Adressbücher an die gewählte Person oder warten auf eine Entscheidung."
+            ],
+            "en": [
+              "People of your cloud stand beside your own contacts.",
+              "Look at a file before you import it, bring it from Files and save exports there.",
+              "People who are already there are recognised during an import.",
+              "The search of your cloud finds contacts.",
+              "Photos can be chosen from Files.",
+              "When somebody leaves, their address books go to the person the administrator chose, or wait for a decision."
+            ]
+          },
+          "version": "0.3.9"
+        },
         {
           "date": "2026-12-28",
           "entries": {
@@ -758,13 +825,13 @@
         "de": "Halte Menschen mit allem fest, was zu ihnen gehört: Telefonnummern, E-Mail- und Postadressen, Messenger, Geburtstage, Notizen und ein Foto. Die Suche findet schon beim Tippen einen Namen, eine Firma, einen Teil einer Nummer oder ein Wort aus einer Notiz.\n\nOrdne Menschen mit Labels, markiere die wichtigsten und ändere viele Kontakte auf einmal. Die App findet Doppelte, zeigt vorher, wie der gemeinsame Kontakt aussieht, und behält jede Angabe.\n\nNichts geht verloren: Mach eine Änderung mit einer Taste rückgängig, bring einen einzelnen Kontakt oder alle auf einen früheren Stand und hol gelöschte Kontakte 30 Tage lang aus dem Papierkorb.\n\nSieh, wem du am meisten schreibst, speichere Leute, denen du geschrieben hast, mit einem Klick, und übernimm eine Telefonnummer, die unter einer Mail stand. Das erfährt Kontakte von der Mail-App; in dein Postfach schauen kann die App nicht.\n\nTeile ein Adressbuch mit Personen oder Gruppen, zum Lesen oder zum Bearbeiten. Bring Kontakte aus Google, Outlook oder jeder vCard-Datei mit und nimm sie genauso leicht wieder mit. Handys und Computer bleiben über dein a.cloud-Konto auf dem neuesten Stand.\n",
         "en": "Keep people with everything that belongs to them: phone numbers, email and postal addresses, messengers, birthdays, notes and a photo. Search finds a name, a company, a part of a number or a word from a note while you type.\n\nSort people with labels, star the ones you need most, and change many contacts at once. The app finds duplicates, shows what a merged contact will look like, and keeps every detail.\n\nNothing gets lost: undo a change with one key, return a single contact or all of them to an earlier time, and take deleted contacts out of the bin for 30 days.\n\nSee who you write to most, save people you wrote to with one click, and add a phone number that stood under a mail. The mail app tells Contacts for this; Contacts itself cannot look into your mailbox.\n\nShare an address book with people or groups, to read or to edit. Bring contacts along from Google, Outlook or any vCard file and take them with you just as easily. Phones and computers stay up to date through your a.cloud account.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/contacts-v0.3.8/contacts-0.3.8.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/contacts-v0.3.9/contacts-0.3.9.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
       "id": "contacts",
       "lookups": null,
-      "minAcloud": "0.8.0",
+      "minAcloud": "0.8.4",
       "name": "Contacts",
       "names": {
         "de": "Kontakte",
@@ -776,8 +843,12 @@
         "acloud:platform/authorization",
         "acloud:platform/blobs",
         "acloud:platform/directory",
+        "acloud:platform/files",
         "acloud:platform/identity",
+        "acloud:platform/jobs",
         "acloud:platform/live",
+        "acloud:platform/notifications",
+        "acloud:platform/search",
         "acloud:platform/sql",
         "acloud:surface"
       ],
@@ -818,13 +889,13 @@
           "file": "assets/dark.webp"
         }
       ],
-      "sha256": "c491996530659bfa929f4f95e56f2c914de31807b19bc45e67726175094f5fed",
-      "signatureEd25519": "5428b52b0ccb552b55c0adba48971cad6a6a2b5658237612acc4ad907ba5ee0c38e5e646099f56896aaccbc317dbfad30f5ba09d13b611c467c0003e40598309",
+      "sha256": "654f08a4d09550a0abaefe1ca634f55421c4d81c7a20bc0625fa9c1f5fe6475a",
+      "signatureEd25519": "53bd1406122bb191af2a6fa0a69d9dd860c70db9d013f9a507dda98dc5f400f90f19869ce02224121b3d0b12a033f7156261ff439671664d641248759cb2b501",
       "summaries": {
         "de": "Alle, die du kennst, an einem Ort und auf jedem Gerät.",
         "en": "Everyone you know in one place, on every device."
       },
-      "version": "0.3.8",
+      "version": "0.3.9",
       "video": null
     },
     {
@@ -1893,6 +1964,22 @@
       "category": "productivity",
       "changelog": [
         {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Ein Import läuft von selbst weiter und bringt nichts doppelt.",
+              "Vor einem Import siehst du, was nicht unverändert übernommen wird.",
+              "Listen, Labels und die Übersicht sehen aus und funktionieren wie in den anderen Apps."
+            ],
+            "en": [
+              "An import goes on by itself and brings nothing twice.",
+              "Before an import you see what will not come over as it is.",
+              "Lists, labels and the summary look and work as in the other apps."
+            ]
+          },
+          "version": "3.9.0"
+        },
+        {
           "date": "2026-12-28",
           "entries": {
             "de": [
@@ -2113,7 +2200,7 @@
         "de": "Plane und verfolge die Arbeit eines Teams, von der ersten Idee bis zur Version.\n\n- Vorgänge mit Typen, Unteraufgaben, Verknüpfungen, Dateien, Kommentaren, Schätzungen und erfasster Arbeit\n- Boards mit Limits und Bahnen, auch über mehrere Projekte\n- Backlog, parallele Sprints, Kapazität und Punkte je Person\n- Arbeitsabläufe mit Bedingungen und Pflichtfeldern, dazu Regeln für wiederkehrende Schritte\n- Suche mit Abfragesprache, gespeicherte und geteilte Filter, viele Vorgänge auf einmal ändern\n- Roadmap, ein Plan über mehrere Projekte mit Abhängigkeiten und Kapazität, Ziele, Versionen\n- Zwölf Berichte, geteilte Dashboards und ein Zeitnachweis für jede Woche\n- Sicherheitsstufen für Vorgänge, die nur bestimmte Personen sehen dürfen\n- Import und Export als CSV, auch aus einem Jira-Export\n",
         "en": "Plan and follow the work of a team, from the first idea to the release.\n\n- Issues with types, subtasks, links, files, comments, estimates and logged work\n- Boards with limits and lanes, also over several projects\n- Backlog, sprints that run side by side, capacity and points per person\n- Workflows with conditions and required fields, and rules that do the routine work\n- Search with a query language, saved and shared filters, changes to many issues at once\n- Roadmap, a plan over several projects with dependencies and capacity, goals, versions\n- Twelve reports, shared dashboards and a time sheet for every week\n- Security levels for issues that only some people may see\n- Import and export as CSV, also from a Jira export\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/projects-v3.8.0/projects-3.8.0.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/projects-v3.9.0/projects-3.9.0.acpkg",
       "events": [
         {
           "name": "item-changed",
@@ -2144,7 +2231,7 @@
       "icon": "assets/icon.svg",
       "id": "projects",
       "lookups": null,
-      "minAcloud": "0.8.0",
+      "minAcloud": "0.8.4",
       "name": "Projects",
       "names": {
         "de": "Projekte",
@@ -2208,13 +2295,13 @@
           "file": "assets/plan.webp"
         }
       ],
-      "sha256": "9d1640482e4af33670602ac4739dd9e5862c3fe63e57a6a58b68a99c6e3bb855",
-      "signatureEd25519": "04d91bccff16bfad19d97e8a35f94e3cd7753622ac7aca294b387ae02b10e88423cefb2631ce88344429b4623f694711ce821264170c0fdfc427ce8bd984010f",
+      "sha256": "3f0ffc8f8c17ad1ae6464b7acb39a0bcdabf7f293bfa84ac9705dd39c57cccc8",
+      "signatureEd25519": "07482b3871b94ef1cdbdd82965af2fab123dba0f2122e387721958e07eb130c87e5de14c114221f398f2c0bde8e1f7523996e29a09ec87b615453cda091a2b03",
       "summaries": {
         "de": "Arbeit mit Vorgängen, Boards, Sprints und Berichten planen.",
         "en": "Plan work with issues, boards, sprints and reports."
       },
-      "version": "3.8.0",
+      "version": "3.9.0",
       "video": null
     },
     {
@@ -2259,6 +2346,24 @@
       "author": "",
       "category": "knowledge",
       "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Kommentare funktionieren wie in den anderen Apps, mit Antworten direkt darunter.",
+              "Labels werden in einem Feld gefunden und angelegt.",
+              "Dateien werden über das Menü angehängt, öffnen sich groß und kommen nach dem Löschen mit einem Klick zurück.",
+              "Lange Listen werden seitenweise gezeigt und nennen die Zahl der Einträge."
+            ],
+            "en": [
+              "Comments work as in the other apps, with answers below each one.",
+              "Labels are found and made in one field.",
+              "Files are attached from the menu, open large, and come back with one press after deleting.",
+              "Long lists are shown in pages and say how many entries there are."
+            ]
+          },
+          "version": "0.3.4"
+        },
         {
           "date": "2026-12-28",
           "entries": {
@@ -2386,13 +2491,13 @@
         "de": "Sammle Wissen in Bereichen und ordne Seiten in einem Baum. Schreibe mit Überschriften, Tabellen, Hinweisen, Checklisten und Bildern; schreibt gleichzeitig an einer Seite und veröffentlicht sie, wenn sie fertig ist.\n\nSieh Wort für Wort, was sich zwischen zwei Versionen geändert hat, und hole eine alte zurück. Besprich eine Seite in Kommentaren, erwähne Personen, beobachte Seiten und Bereiche und reagiere mit einem Emoji.\n\nLege für jeden Bereich fest, wer liest, kommentiert, bearbeitet oder verwaltet, und schränke einzelne Seiten auf wenige Personen ein. Die Suche findet nur, was du sehen darfst. Nimm Seiten oder ganze Bereiche als Markdown, Webseite oder Word-Dokument mit.\n",
         "en": "Collect knowledge in spaces and arrange pages in a tree. Write with headings, tables, panels, checklists and pictures; write on a page together at the same time, and publish when it is ready.\n\nSee what changed between two versions, word by word, and bring an old one back. Discuss a page in threads, mention people, watch pages and spaces, and react with an emoji.\n\nDecide for each space who reads, comments, edits or administers it, and lock single pages for a few people. Search finds only what you may see. Take pages or whole spaces with you as Markdown, a web page or a Word document.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/wiki-v0.3.3/wiki-0.3.3.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/wiki-v0.3.4/wiki-0.3.4.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
       "id": "wiki",
       "lookups": null,
-      "minAcloud": "0.8.0",
+      "minAcloud": "0.8.4",
       "name": "Wiki",
       "names": {
         "de": "Wiki",
@@ -2449,13 +2554,13 @@
           "file": "assets/search.webp"
         }
       ],
-      "sha256": "2fbda5727579c81257fa181c52b5cd1e80fda4f7a8c1316f158aff419b5e12f6",
-      "signatureEd25519": "ebc210cb89a6ef3cdc6a2743745c89c6328870b344bb3f1b0f13cadde6d20f9a08667232063553a4e644492351209c1d584622926fb17e3f634db67245611d03",
+      "sha256": "c76a295ce9179326ac2f6495b1e61a9e51131e0a9c715a297f3d33aed90823e2",
+      "signatureEd25519": "b9898b7ad1b9321deaacbc9700f12db6c434e7c1ff7c4dd14462af00668465e6ed0bd2f493c9139da07f5a223037e8f8bf8a6c2c6c4a624691280cfa022b790c",
       "summaries": {
         "de": "Aufschreiben, was dein Team weiß, und es wiederfinden.",
         "en": "Write down what your team knows, and find it again."
       },
-      "version": "0.3.3",
+      "version": "0.3.4",
       "video": null
     }
   ],
