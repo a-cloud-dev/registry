@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798820336,
+  "generated_at": 1798830349,
   "highlighted": null,
   "name": "Plugins",
   "packages": [
@@ -45,6 +45,22 @@
       "author": "",
       "category": "productivity",
       "changelog": [
+        {
+          "date": "2027-01-01",
+          "entries": {
+            "de": [
+              "Ein geteilter Kalender, dessen Besitzer gelöscht wird, wartet auf eine Entscheidung der Verwaltung, statt verloren zu gehen.",
+              "Auch sehr viele Geburtstage aus den Kontakten werden alle angezeigt.",
+              "Ein Datum außerhalb des möglichen Bereichs öffnet das nächstliegende."
+            ],
+            "en": [
+              "A shared calendar whose owner is deleted waits for a decision of the administrators instead of being lost.",
+              "Very many birthdays from Contacts are all shown.",
+              "A date outside the possible range opens the nearest one."
+            ]
+          },
+          "version": "3.11.1"
+        },
         {
           "date": "2026-12-30",
           "entries": {
@@ -254,7 +270,7 @@
         "de": "Der Kalender, mit dem dein Telefon schon abgleicht, im Browser.\n\n- Tag, Woche, Monat, Jahr und Terminplan, mit zweiter Zeitzone\n- „Mittagessen mit Ben morgen um 12:30“ schreiben, und Ben ist eingeladen\n- Verschieben, verlängern und rückgängig machen mit Maus oder Tastatur\n- Wiederkehrende Termine einmal, ab hier oder alle zusammen ändern\n- Aufgaben in Listen mit Unteraufgaben und Sternen, auf eigener Seite und neben dem Kalender\n- Mehrere Kalender in eigenen Farben, geteilt mit Personen und Gruppen\n- Einladungen mit Antworten, und eine Zeit, die allen passt\n- Sehen, wohin deine Zeit geht, nach Kalender oder Farbe\n- Termine aus einer .ics- oder .csv-Datei mitbringen und alle wieder mitnehmen\n",
         "en": "The calendar your phone already syncs with, in the browser.\n\n- Day, week, month, year and schedule, with a second time zone\n- Type \"Lunch with Ben tomorrow at 12:30\" and Ben is invited\n- Move, stretch and undo with the mouse or the keyboard\n- Repeating events, changed once, from here on or all at once\n- Tasks in lists with subtasks and stars, on their own page and beside the calendar\n- Several calendars in their own colours, shared with people and groups\n- Invitations with answers, and a time that suits everybody\n- See where your time goes, by calendar or colour\n- Bring your events along from an .ics or .csv file, and take them all with you\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/calendar-v3.11.0/calendar-3.11.0.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/calendar-v3.11.1/calendar-3.11.1.acpkg",
       "events": [
         {
           "name": "dates-changed",
@@ -336,13 +352,13 @@
           "file": "assets/screenshots/phone.webp"
         }
       ],
-      "sha256": "cad49c4fc40743d264bc2e6b0b10789da11af23410de97cbe7e22635f8e539c3",
-      "signatureEd25519": "edc716847863d3cd4309afb36e56a0b9b1aa8a6ba03273e1100c1d8b66625fe4c0fd80ba63fb3bd059bea70f4982a3824ef19814ea49edb2d934acd89742090a",
+      "sha256": "3b24539ad8d30e13dbbd6a7f7f15964e97be069166c1e0cb257865bf9849df0e",
+      "signatureEd25519": "4b3be37ef9322c4e917082d751326250bb5b473b22c56db1e36677a1165c1ef1deb235e867ec38916293086912001f99c545f71b98f2a967676d2d4bc914640a",
       "summaries": {
         "de": "Tage und Wochen planen, Personen einladen und Kalender teilen.",
         "en": "Plan days and weeks, invite people and share calendars."
       },
-      "version": "3.11.0",
+      "version": "3.11.1",
       "video": null
     },
     {
@@ -375,6 +391,20 @@
       "author": "",
       "category": "communication",
       "changelog": [
+        {
+          "date": "2027-01-01",
+          "entries": {
+            "de": [
+              "Wer vorübergehend gesperrt ist, bleibt zu Besprechungen eingeladen und behält seine Geräte für verschlüsselte Chats.",
+              "Auch ein Konto mit Tausenden Chats lässt sich löschen."
+            ],
+            "en": [
+              "Somebody whose account is switched off for a while stays invited to meetings and keeps their devices for encrypted chats.",
+              "An account with thousands of chats can be deleted."
+            ]
+          },
+          "version": "0.3.10"
+        },
         {
           "date": "2026-12-30",
           "entries": {
@@ -540,7 +570,7 @@
         "de": "Schreibe einer Person oder einer Gruppe und sieh auf einen Blick, wer geantwortet hat und was neu ist. Antworte mit der zitierten Nachricht, reagiere mit einem Emoji, teile Dateien und Bilder.\n\nGib jedem Team seine Kanäle. Ein Beitrag hat einen Betreff, und seine Antworten bleiben eingeklappt, bis du sie öffnest. Die Aktivität sammelt Erwähnungen, Antworten, Reaktionen und verpasste Anrufe und öffnet die Stelle neben der Liste.\n\nPlane eine Besprechung in deinem Kalender oder besprich dich sofort, und rufe aus jedem Chat an. Bild und Ton folgen mit einer späteren Version.\n",
         "en": "Write to one person or a group, and see at a glance who answered and what is new. Answer with the message quoted, react with an emoji, share files and pictures.\n\nGive every team its channels. A post has a subject, and its replies stay folded until you open them. Activity gathers mentions, replies, reactions and missed calls, and opens the place beside the list.\n\nPlan a meeting in your calendar or meet now, and ring people from any chat. Picture and sound follow with a later version.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/chat-v0.3.9/chat-0.3.9.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/chat-v0.3.10/chat-0.3.10.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
@@ -595,13 +625,13 @@
           "file": "assets/dark.webp"
         }
       ],
-      "sha256": "8c2a57b7a5d586c20f4d9a270a2602403ef69185e16e7d01cfb9031664f03c1d",
-      "signatureEd25519": "7531d1cffa16c60343e8352655f363cd3e3459f4d722e857d8b4b953cde52590893871256e5888bc89a2f56d7d59ec370bdbb1c873c8cc3cec1ecb414a9ca500",
+      "sha256": "95d59159da13eab2af3a45c243d6adf5a75b09400e52f69e928ecd40fa937211",
+      "signatureEd25519": "6129faa88ec90d7276869fbaf00e05942f729d67311d32c08757757bf02dde500029c0c042fc5bab5b951eacd7a31e981d15fef1abf3e90d4aa8f6307611cb01",
       "summaries": {
         "de": "Chats, Teams und Besprechungen an einem Ort.",
         "en": "Chats, teams and meetings in one place."
       },
-      "version": "0.3.9",
+      "version": "0.3.10",
       "video": null
     },
     {
@@ -646,6 +676,20 @@
       "author": "",
       "category": "communication",
       "changelog": [
+        {
+          "date": "2027-01-01",
+          "entries": {
+            "de": [
+              "Schlägt das Löschen eines Adressbuchs fehl, bleibt es mit denselben Personen geteilt.",
+              "Namen sind auf jedem Server gleich sortiert."
+            ],
+            "en": [
+              "If deleting an address book fails, it stays shared with the same people.",
+              "Names are sorted the same on every server."
+            ]
+          },
+          "version": "0.3.10"
+        },
         {
           "date": "2026-12-30",
           "entries": {
@@ -825,7 +869,7 @@
         "de": "Halte Menschen mit allem fest, was zu ihnen gehört: Telefonnummern, E-Mail- und Postadressen, Messenger, Geburtstage, Notizen und ein Foto. Die Suche findet schon beim Tippen einen Namen, eine Firma, einen Teil einer Nummer oder ein Wort aus einer Notiz.\n\nOrdne Menschen mit Labels, markiere die wichtigsten und ändere viele Kontakte auf einmal. Die App findet Doppelte, zeigt vorher, wie der gemeinsame Kontakt aussieht, und behält jede Angabe.\n\nNichts geht verloren: Mach eine Änderung mit einer Taste rückgängig, bring einen einzelnen Kontakt oder alle auf einen früheren Stand und hol gelöschte Kontakte 30 Tage lang aus dem Papierkorb.\n\nSieh, wem du am meisten schreibst, speichere Leute, denen du geschrieben hast, mit einem Klick, und übernimm eine Telefonnummer, die unter einer Mail stand. Das erfährt Kontakte von der Mail-App; in dein Postfach schauen kann die App nicht.\n\nTeile ein Adressbuch mit Personen oder Gruppen, zum Lesen oder zum Bearbeiten. Bring Kontakte aus Google, Outlook oder jeder vCard-Datei mit und nimm sie genauso leicht wieder mit. Handys und Computer bleiben über dein a.cloud-Konto auf dem neuesten Stand.\n",
         "en": "Keep people with everything that belongs to them: phone numbers, email and postal addresses, messengers, birthdays, notes and a photo. Search finds a name, a company, a part of a number or a word from a note while you type.\n\nSort people with labels, star the ones you need most, and change many contacts at once. The app finds duplicates, shows what a merged contact will look like, and keeps every detail.\n\nNothing gets lost: undo a change with one key, return a single contact or all of them to an earlier time, and take deleted contacts out of the bin for 30 days.\n\nSee who you write to most, save people you wrote to with one click, and add a phone number that stood under a mail. The mail app tells Contacts for this; Contacts itself cannot look into your mailbox.\n\nShare an address book with people or groups, to read or to edit. Bring contacts along from Google, Outlook or any vCard file and take them with you just as easily. Phones and computers stay up to date through your a.cloud account.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/contacts-v0.3.9/contacts-0.3.9.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/contacts-v0.3.10/contacts-0.3.10.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
@@ -889,13 +933,13 @@
           "file": "assets/dark.webp"
         }
       ],
-      "sha256": "654f08a4d09550a0abaefe1ca634f55421c4d81c7a20bc0625fa9c1f5fe6475a",
-      "signatureEd25519": "53bd1406122bb191af2a6fa0a69d9dd860c70db9d013f9a507dda98dc5f400f90f19869ce02224121b3d0b12a033f7156261ff439671664d641248759cb2b501",
+      "sha256": "bc24837873c816b8ac5999ee6769993d0e6ff36c1bade505aec089890957256b",
+      "signatureEd25519": "cb0e4749151223b347114a577988754a4cff9c88dd4457639e15588dbfb5ce2019e5bb49cca714eff60cbe666780e6afa92e8b8fc5baddb48a770dfbe79fa00d",
       "summaries": {
         "de": "Alle, die du kennst, an einem Ort und auf jedem Gerät.",
         "en": "Everyone you know in one place, on every device."
       },
-      "version": "0.3.9",
+      "version": "0.3.10",
       "video": null
     },
     {
@@ -1803,6 +1847,20 @@
       "category": "office",
       "changelog": [
         {
+          "date": "2027-01-01",
+          "entries": {
+            "de": [
+              "Kommt eine Datei zurück, zum Beispiel aus einem vorübergehend gesperrten Ordner, behält sie ihren Stern.",
+              "Auch der Ordner für neue Dateien bleibt gemerkt."
+            ],
+            "en": [
+              "A file that comes back, for example from a folder that was closed for a while, keeps its star.",
+              "The folder for new files is remembered too."
+            ]
+          },
+          "version": "0.5.7"
+        },
+        {
           "date": "2026-12-28",
           "entries": {
             "de": [
@@ -2087,13 +2145,13 @@
         "de": "Öffne und schreibe Word-Dokumente dort, wo deine Dateien liegen. Formatvorlagen, Listen, Tabellen, Bilder, Kopf- und Fußzeilen, Fußnoten und Inhaltsverzeichnisse stehen da, wo du sie erwartest.\n\nKommentiere eine Stelle, verfolge die Änderungen anderer, nimm sie an oder lehne sie ab und prüfe die Rechtschreibung in acht Sprachen. Mehrere Personen können gleichzeitig in einer Datei schreiben, und jede Änderung wird von selbst gespeichert.\n\nRechne in Tabellen mit Formeln, Filtern, Diagrammen und Pivot-Tabellen. Baue Präsentationen mit Bildern, Tabellen und Animationen und zeige sie mit deinen Notizen vor dir.\n\nBeginne mit einer Vorlage, drucke oder exportiere als PDF, OpenDocument, Webseite oder Text. Das Dokument verlässt deine Cloud nie.\n",
         "en": "Open and write Word documents where your files are. Styles, lists, tables, pictures, headers and footers, footnotes and tables of contents stand where you expect them.\n\nComment on a passage, follow the changes of others, accept or reject them, and check the spelling in eight languages. Several people can write in a file at the same time, and every change is saved by itself.\n\nCalculate in spreadsheets with formulas, filters, charts and pivot tables. Build presentations with pictures, tables and animations, and show them with your notes in front of you.\n\nStart from a template, print, or export as PDF, OpenDocument, web page or text. The document never leaves your cloud.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/office-v0.5.6/office-0.5.6.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/office-v0.5.7/office-0.5.7.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
       "id": "office",
       "lookups": null,
-      "minAcloud": "0.8.0",
+      "minAcloud": "0.8.4",
       "name": "Office",
       "names": {
         "de": "Office",
@@ -2105,6 +2163,7 @@
         "acloud:platform/blobs",
         "acloud:platform/files",
         "acloud:platform/identity",
+        "acloud:platform/jobs",
         "acloud:platform/sql",
         "acloud:surface"
       ],
@@ -2138,13 +2197,13 @@
           "file": "assets/dark.webp"
         }
       ],
-      "sha256": "baa543999024e0c670da9d2663f5e600a7704981fb9572bc39b6ef6e1937c86f",
-      "signatureEd25519": "aff87bba0fe319e3eaed733c1a105f67bfe7190fc4097ba79e4b95ef3e89ab766f70840d15edc376de931c72c82782c644e3e525737447b2767c4a8fa79c7802",
+      "sha256": "ecd15c7bf0059143cd2ae182253a5a4780a48faed58f343109c5db7fff2f4fe8",
+      "signatureEd25519": "f90382b065712ad248aeb5cf1c521cc24634efc00edca62584cd24cb2bce1b903e5e71f6913d984ced41670c9ac2ccb7bfb3bda04317e0f794e94fda90d03d05",
       "summaries": {
         "de": "Dokumente, Tabellen und Präsentationen, direkt bei deinen Dateien und in gewohnter Anordnung.",
         "en": "Documents, spreadsheets and presentations next to your files, in the arrangement you know."
       },
-      "version": "0.5.6",
+      "version": "0.5.7",
       "video": null
     },
     {
@@ -2298,6 +2357,18 @@
       "category": "office",
       "changelog": [
         {
+          "date": "2027-01-01",
+          "entries": {
+            "de": [
+              "Kommt eine Datei zurück, zum Beispiel aus einem vorübergehend gesperrten Ordner, behält sie ihren Stern und die Seite, auf der du warst."
+            ],
+            "en": [
+              "A file that comes back, for example from a folder that was closed for a while, keeps its star and the page you were on."
+            ]
+          },
+          "version": "0.3.4"
+        },
+        {
           "date": "2026-12-28",
           "entries": {
             "de": [
@@ -2380,13 +2451,13 @@
         "de": "Öffne PDF-Dateien dort, wo deine Dateien liegen. Suche, hebe hervor, schreibe Kommentare und beantworte sie, zeichne, fülle Formulare aus und unterschreibe mit einer gezeichneten Unterschrift.\n\nÄndere Text und Bilder auf der Seite, setze Kopfzeile, Seitenzahlen oder ein Wasserzeichen ein und mach aus einer Seite ein Formular. Lass den Text in gescannten Seiten erkennen, auf Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Portugiesisch, Spanisch und Türkisch, damit du ihn durchsuchen und kopieren kannst. Rücke schiefe Scans gerade und helle graues Papier auf. Schwärze Wörter und Bereiche: In der gespeicherten Kopie sind sie weg, nicht nur überdeckt. Vergleiche zwei Fassungen einer Datei.\n\nOrdne Seiten: drehen, verschieben, löschen, einfügen und aufteilen. Führe mehrere Dateien zusammen, verkleinere sie, schütze sie mit einem Passwort oder exportiere sie als Word, Excel, PowerPoint, Webseite oder Text.\n\nMehrere Personen können gleichzeitig an einer Datei arbeiten, und jede Änderung wird von selbst gespeichert. Die Datei verlässt deine Cloud nie, und Skripte in einem PDF laufen nie. Eine digitale Signatur mit Zertifikat zeigt, ob die Datei nach dem Unterschreiben geändert wurde; wer unterschrieben hat, wird noch nicht geprüft.\n",
         "en": "Open PDF files where your files are. Search, highlight, write comments and answer them, draw, fill in forms and sign with a drawn signature.\n\nChange text and pictures on the page, add a header, page numbers or a watermark, and turn a page into a form. Recognise the text in scanned pages, in German, English, French, Italian, Dutch, Polish, Portuguese, Spanish and Turkish, so that you can search and copy it. Put crooked scans straight and lighten grey paper. Redact words and areas: they are gone from the saved copy, not only covered. Compare two versions of a file.\n\nArrange pages: turn, move, delete, insert and split. Combine several files, make them smaller, protect them with a password, or export them as Word, Excel, PowerPoint, web page or text.\n\nSeveral people can work on a file at the same time, and every change is saved by itself. The file never leaves your cloud, and scripts inside a PDF never run. A digital signature with a certificate shows if the file was changed after signing; who signed is not checked yet.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/pdf-v0.3.3/pdf-0.3.3.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/pdf-v0.3.4/pdf-0.3.4.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
       "id": "pdf",
       "lookups": null,
-      "minAcloud": "0.8.0",
+      "minAcloud": "0.8.4",
       "name": "PDF",
       "names": {
         "de": "PDF",
@@ -2398,6 +2469,7 @@
         "acloud:platform/blobs",
         "acloud:platform/files",
         "acloud:platform/identity",
+        "acloud:platform/jobs",
         "acloud:platform/sql",
         "acloud:surface"
       ],
@@ -2438,13 +2510,13 @@
           "file": "assets/redact.webp"
         }
       ],
-      "sha256": "b4e72e2e4b76411426cc49e96325b06bea297fa88eb7267bcc9db7e0ef39ce19",
-      "signatureEd25519": "805e1ba9d53a327ff0614a4da736923813c1f389bf90aea9f593a70c5a603a6c7b582cc8b2163c50796b3a015e90bb935065c35b19a2812b4cd0918c3c322909",
+      "sha256": "bf2a338e3aab2abf63e1a51921f2f4bcbce8efa9671dad8b6c9a9b491673ad5e",
+      "signatureEd25519": "f511db195920e8c8aa47cb6d01944088e126fa332d0c87e1b2a2ad9febb2b953a9cc81b5c63df50fe4b8ed538830c3b793eae1635d288a777eea101644e1c704",
       "summaries": {
         "de": "PDF-Dateien lesen, bearbeiten, kommentieren, unterschreiben, schwärzen und ordnen, direkt an ihrem Platz.",
         "en": "Read, edit, comment, sign, redact and arrange PDF files, right where they are."
       },
-      "version": "0.3.3",
+      "version": "0.3.4",
       "video": null
     },
     {
@@ -2617,6 +2689,20 @@
       "author": "",
       "category": "productivity",
       "changelog": [
+        {
+          "date": "2027-01-01",
+          "entries": {
+            "de": [
+              "Abonnierte Filter bleiben, wenn ein Konto vorübergehend gesperrt ist.",
+              "Geteilte Filter, Dashboards und Pläne bleiben den anderen, wenn ihr Besitzer gelöscht wird."
+            ],
+            "en": [
+              "Subscriptions to filters stay when an account is switched off for a while.",
+              "Shared filters, dashboards and plans stay with the others when their owner is deleted."
+            ]
+          },
+          "version": "3.9.1"
+        },
         {
           "date": "2026-12-30",
           "entries": {
@@ -2854,7 +2940,7 @@
         "de": "Plane und verfolge die Arbeit eines Teams, von der ersten Idee bis zur Version.\n\n- Vorgänge mit Typen, Unteraufgaben, Verknüpfungen, Dateien, Kommentaren, Schätzungen und erfasster Arbeit\n- Boards mit Limits und Bahnen, auch über mehrere Projekte\n- Backlog, parallele Sprints, Kapazität und Punkte je Person\n- Arbeitsabläufe mit Bedingungen und Pflichtfeldern, dazu Regeln für wiederkehrende Schritte\n- Suche mit Abfragesprache, gespeicherte und geteilte Filter, viele Vorgänge auf einmal ändern\n- Roadmap, ein Plan über mehrere Projekte mit Abhängigkeiten und Kapazität, Ziele, Versionen\n- Zwölf Berichte, geteilte Dashboards und ein Zeitnachweis für jede Woche\n- Sicherheitsstufen für Vorgänge, die nur bestimmte Personen sehen dürfen\n- Import und Export als CSV, auch aus einem Jira-Export\n",
         "en": "Plan and follow the work of a team, from the first idea to the release.\n\n- Issues with types, subtasks, links, files, comments, estimates and logged work\n- Boards with limits and lanes, also over several projects\n- Backlog, sprints that run side by side, capacity and points per person\n- Workflows with conditions and required fields, and rules that do the routine work\n- Search with a query language, saved and shared filters, changes to many issues at once\n- Roadmap, a plan over several projects with dependencies and capacity, goals, versions\n- Twelve reports, shared dashboards and a time sheet for every week\n- Security levels for issues that only some people may see\n- Import and export as CSV, also from a Jira export\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/projects-v3.9.0/projects-3.9.0.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/projects-v3.9.1/projects-3.9.1.acpkg",
       "events": [
         {
           "name": "item-changed",
@@ -2949,13 +3035,13 @@
           "file": "assets/plan.webp"
         }
       ],
-      "sha256": "3f0ffc8f8c17ad1ae6464b7acb39a0bcdabf7f293bfa84ac9705dd39c57cccc8",
-      "signatureEd25519": "07482b3871b94ef1cdbdd82965af2fab123dba0f2122e387721958e07eb130c87e5de14c114221f398f2c0bde8e1f7523996e29a09ec87b615453cda091a2b03",
+      "sha256": "ea5e1a20aefce5f2c0b1e868506577cc2f86e5a38120a326af63c6e9ae0eff86",
+      "signatureEd25519": "35f701c0ff7a08e4f1f18ca8ec641aa4c30a79e27a107400a41760d27ba82965db5074f9adc6fa7f56130ca50f0fae93146d41223be7ef00e045eac716b74e0d",
       "summaries": {
         "de": "Arbeit mit Vorgängen, Boards, Sprints und Berichten planen.",
         "en": "Plan work with issues, boards, sprints and reports."
       },
-      "version": "3.9.0",
+      "version": "3.9.1",
       "video": null
     },
     {
@@ -3122,6 +3208,20 @@
       "category": "knowledge",
       "changelog": [
         {
+          "date": "2027-01-01",
+          "entries": {
+            "de": [
+              "Wird ein Konto gelöscht, werden auch seine Exporte und Importe sofort gelöscht.",
+              "Namen sind auf jedem Server gleich sortiert."
+            ],
+            "en": [
+              "When an account is deleted, its exports and imports are deleted at once.",
+              "Names are sorted the same on every server."
+            ]
+          },
+          "version": "0.3.5"
+        },
+        {
           "date": "2026-12-30",
           "entries": {
             "de": [
@@ -3266,7 +3366,7 @@
         "de": "Sammle Wissen in Bereichen und ordne Seiten in einem Baum. Schreibe mit Überschriften, Tabellen, Hinweisen, Checklisten und Bildern; schreibt gleichzeitig an einer Seite und veröffentlicht sie, wenn sie fertig ist.\n\nSieh Wort für Wort, was sich zwischen zwei Versionen geändert hat, und hole eine alte zurück. Besprich eine Seite in Kommentaren, erwähne Personen, beobachte Seiten und Bereiche und reagiere mit einem Emoji.\n\nLege für jeden Bereich fest, wer liest, kommentiert, bearbeitet oder verwaltet, und schränke einzelne Seiten auf wenige Personen ein. Die Suche findet nur, was du sehen darfst. Nimm Seiten oder ganze Bereiche als Markdown, Webseite oder Word-Dokument mit.\n",
         "en": "Collect knowledge in spaces and arrange pages in a tree. Write with headings, tables, panels, checklists and pictures; write on a page together at the same time, and publish when it is ready.\n\nSee what changed between two versions, word by word, and bring an old one back. Discuss a page in threads, mention people, watch pages and spaces, and react with an emoji.\n\nDecide for each space who reads, comments, edits or administers it, and lock single pages for a few people. Search finds only what you may see. Take pages or whole spaces with you as Markdown, a web page or a Word document.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/wiki-v0.3.4/wiki-0.3.4.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/wiki-v0.3.5/wiki-0.3.5.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
@@ -3329,13 +3429,13 @@
           "file": "assets/search.webp"
         }
       ],
-      "sha256": "c76a295ce9179326ac2f6495b1e61a9e51131e0a9c715a297f3d33aed90823e2",
-      "signatureEd25519": "b9898b7ad1b9321deaacbc9700f12db6c434e7c1ff7c4dd14462af00668465e6ed0bd2f493c9139da07f5a223037e8f8bf8a6c2c6c4a624691280cfa022b790c",
+      "sha256": "8e39acf0e8f35790bebdc6b0397ba4d387a4e7d2f0c7f75727ae3fd21f31f5da",
+      "signatureEd25519": "68f335ec5c31128a49f9f7b7ff69c6371b7ccf0f66ae6774d88e144cc16eb363823455b45d284cae3b1c4e368d053ab182dc9d6fcc75e73b25eefe77832e9a02",
       "summaries": {
         "de": "Aufschreiben, was dein Team weiß, und es wiederfinden.",
         "en": "Write down what your team knows, and find it again."
       },
-      "version": "0.3.4",
+      "version": "0.3.5",
       "video": null
     }
   ],
