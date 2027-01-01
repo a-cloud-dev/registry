@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798714478,
+  "generated_at": 1798820336,
   "highlighted": null,
   "name": "Plugins",
   "packages": [
@@ -902,6 +902,376 @@
       "artwork": [
         {
           "path": "assets/icon.svg",
+          "sha256": "7514dbbead64428faf4225d360b21cd3738f5973c02a2448dea2e52764ea7650",
+          "size": 500,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/search.webp",
+          "sha256": "2531950d7636795ec6e69c5c915d0eac4bd2e8d6fc3ddd88d9b974343788f602",
+          "size": 257278,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/text.webp",
+          "sha256": "5a99b7465800f3e0ddbade12ecdddd756eecc3c199aa38cd3f4a2dcb8959612e",
+          "size": 236462,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/tiles.webp",
+          "sha256": "a97767a93c9ce619cad15780dc7c99a0414505c41e2a81ef41d382a6755f9745",
+          "size": 183304,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "office",
+      "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Jedes PDF, Bild und Office-Dokument an den Wörtern darin finden, auch in Scans und fotografierten Seiten.",
+              "Absender, Art, Datum, Betrag und Nummer werden aus dem Text vorgeschlagen. Du bestätigst oder änderst sie, und die App lernt daraus.",
+              "Neue Dokumente warten darauf, geprüft zu werden, mit der Seite neben den Feldern. Ein Ordner in Dateien kann dein Eingang sein.",
+              "Filter, Schlagwörter, Regeln und Ansichten halten Ordnung."
+            ],
+            "en": [
+              "Find every PDF, picture and Office file by the words in it, also in scans and photographed pages.",
+              "Sender, kind, day, amount and number are proposed from the text. You confirm or correct them, and the app learns from it.",
+              "New documents wait to be checked, with the page beside the fields. A folder in Files can be your inbox.",
+              "Filters, tags, rules and views keep things in order."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Find every document by the words in it, also in scans, and keep them in order.",
+      "descriptions": {
+        "de": "Wähle Ordner mit PDFs, Bildern oder Office-Dateien aus, und jedes Dokument darin lässt sich an den Wörtern darin finden. Auch Scans und fotografierte Seiten werden gelesen, auf deinem eigenen Server; nichts verlässt deine Cloud.\n\nDie Dateien bleiben in Dateien, wo sie sind. Umbenannt oder verschoben bleibt eine Datei dasselbe Dokument; gelöscht oder nicht mehr geteilt ist sie hier sofort weg.\n\nSchränke die Liste nach Absender, Art, Schlagwort, Datum und Ordner ein und behalte als Ansicht, was du oft brauchst, etwa „Steuer 2026“. Doppelt abgelegte Dateien werden genannt. Was nicht gelesen werden konnte, steht mit dem Grund in der Liste.\n",
+        "en": "Choose folders with PDFs, pictures or Office files, and every document in them is found by the words in it. Scans and photographed pages are read too, on your own server; nothing leaves your cloud.\n\nThe files stay where they are in Files. Renamed or moved, a file stays the same document; deleted or no longer shared, it is gone here at once.\n\nNarrow the list by sender, kind, tag, date and folder, and keep what you need often as a view, such as \"Taxes 2026\". The same file stored twice is pointed out. What could not be read is listed with the reason.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/documents-v0.1.0/documents-0.1.0.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "documents",
+      "lookups": null,
+      "minAcloud": "0.8.4",
+      "name": "Documents",
+      "names": {
+        "de": "Dokumente",
+        "en": "Documents"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/blobs",
+        "acloud:platform/files",
+        "acloud:platform/identity",
+        "acloud:platform/live",
+        "acloud:platform/sql",
+        "acloud:surface"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Dokumente und Scans zu einem Wort, jeweils mit der Stelle darin",
+            "en": "Documents and scans found by a word, each with the passage around it"
+          },
+          "file": "assets/search.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein gescannter Brief mit Absender, Art, Schlagwörtern und dem gelesenen Text",
+            "en": "A scanned letter with its sender, kind, tags and the text read from it"
+          },
+          "file": "assets/text.webp"
+        },
+        {
+          "alt": {
+            "de": "Dokumente als Kacheln mit Vorschau der ersten Seite, in der dunklen Ansicht",
+            "en": "Documents as tiles with a preview of the first page, in the dark look"
+          },
+          "file": "assets/tiles.webp"
+        }
+      ],
+      "sha256": "6cf346ec7068b559e45a84cfb25020f540c30bc1f24bcdff8ca2e9ae65efee6b",
+      "signatureEd25519": "ed4299fa1da737d6864d5c6bb11e3de602089751955009a0b98248b8e615196893c6ea0756ca1bb89f4cdc8d2fa9d24317dd61e8ec3df1a9e09379e33e7a830c",
+      "summaries": {
+        "de": "Findet jedes Dokument an den Wörtern darin, auch in Scans, und hält Ordnung.",
+        "en": "Find every document by the words in it, also in scans, and keep them in order."
+      },
+      "version": "0.1.0",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "58c098fdf7749fef42855c4c18afccdc5e68e313548d571bd3be88692c139c40",
+          "size": 672,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/make.webp",
+          "sha256": "1a9843b49dd690fc201eee15803b839bc01f7ad25cf10ae5edbbe61693569141",
+          "size": 76568,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/fill.webp",
+          "sha256": "c0dbe71d9fe44785794fcab8ed605910732c40a71c7e6bac3a4c0e20d9ccfb45",
+          "size": 42284,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/answers.webp",
+          "sha256": "0b4405f9ed1bd9f070b9eacfe1bae2b639857de5fe6eba8007ba02fe513b7163",
+          "size": 67738,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/phone.webp",
+          "sha256": "fe0b302e8e1dfbc0c4caec705e7bc8798ced64b87adfb8e3b9cb0e07261672dd",
+          "size": 172094,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/start.webp",
+          "sha256": "dcc05be1cd4608c066b6d0faf01e382763edf62254a3bb20120366ca7d371a52",
+          "size": 40372,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "productivity",
+      "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Die erste Version."
+            ],
+            "en": [
+              "The first version."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Ask questions, collect answers and see the result at once.",
+      "descriptions": {
+        "de": "Mach in wenigen Minuten eine Anmeldung, eine Umfrage, eine Bestellung oder ein Quiz. Nimm eine Vorlage oder fang leer an, wähle ein Design, gespeichert wird von selbst. Frage mit Auswahl, Skalen, Sternen, Tabellen, Datum, Dateien und mehr, teile lange Formulare in Seiten und zeige eine Frage nur, wenn sie passt.\n\nSchick den Link an Personen und Gruppen deiner Cloud. Das Formular sieht aus wie eine eigene Seite, mit deinem Bild, Logo und deiner Farbe. Lege fest, ob Namen gespeichert werden, wie viele Antworten es geben darf und bis wann. Begrenzte Plätze werden nie doppelt vergeben.\n\nSieh Diagramme, während die Antworten kommen, lies sie einzeln und nimm sie als Excel oder CSV mit. Führe in Dateien eine Tabelle, die beim Öffnen der Antworten auf den neuesten Stand kommt. Vergib Punkte im Quiz, oder lass Anträge von den Personen genehmigen, die du nennst.\n",
+        "en": "Make a registration, a survey, an order or a quiz in a few minutes. Choose a template or start empty, pick a design, and everything saves by itself. Ask with choices, scales, stars, grids, dates, files and more, split long forms into pages, and show a question only when it fits.\n\nSend the link to people and groups of your cloud. The form looks like a page of its own, with your picture, logo and colour. Decide whether names are kept, how many answers there may be and until when. Places that are limited are never given away twice.\n\nSee charts while the answers come in, read them one by one, and take them with you as Excel or CSV. Keep a table in Files that is brought up to date when you open the answers. Give points in a quiz, or let requests be agreed to by the people you name.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/forms-v0.1.0/forms-0.1.0.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "forms",
+      "lookups": null,
+      "minAcloud": "0.8.4",
+      "name": "Forms",
+      "names": {
+        "de": "Formulare",
+        "en": "Forms"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/directory",
+        "acloud:platform/files",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/notifications",
+        "acloud:platform/search",
+        "acloud:platform/sql",
+        "acloud:platform/assistant-tools"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Eine Anmeldung in Arbeit, mit Titelbild und den Fragen darunter",
+            "en": "A registration in the making, with a picture on top and its questions below"
+          },
+          "file": "assets/make.webp"
+        },
+        {
+          "alt": {
+            "de": "Das Formular als eigene Seite, in der dunklen Ansicht",
+            "en": "The form as a page of its own, in the dark look"
+          },
+          "file": "assets/fill.webp"
+        },
+        {
+          "alt": {
+            "de": "Die Antworten von 200 Personen in Diagrammen, in der dunklen Ansicht",
+            "en": "The answers of 200 people in charts, in the dark look"
+          },
+          "file": "assets/answers.webp"
+        },
+        {
+          "alt": {
+            "de": "Ausfüllen, Antworten lesen und Bearbeiten auf dem Handy, hell und dunkel",
+            "en": "Filling in, reading answers and editing on a phone, light and dark"
+          },
+          "file": "assets/phone.webp"
+        },
+        {
+          "alt": {
+            "de": "Die Startseite mit Vorlagen und den eigenen Formularen",
+            "en": "The start page with templates and the own forms"
+          },
+          "file": "assets/start.webp"
+        }
+      ],
+      "sha256": "7a73b60de521f884f29be1d0dd79d0af727367a817d5269add73dc3ab5bc3d59",
+      "signatureEd25519": "5a9dbe2c1d938595757870af89c40e0e65635b5231adca954f58ff2db0daa0c53572fd52b74b479ebcc2ff7f8c856d3ed1ae6e2ea28a3ff7834982341c198403",
+      "summaries": {
+        "de": "Fragen stellen, Antworten sammeln und das Ergebnis sofort sehen.",
+        "en": "Ask questions, collect answers and see the result at once."
+      },
+      "version": "0.1.0",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "d2ad519721be73a58aeca0f0511b022bda986ed33eb47cdf9f7d7acf4bc45eef",
+          "size": 355,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/write.webp",
+          "sha256": "f288cf3fadf5b0945ac65bbf4ff6df518e11003aab60ab161a62b86c44aa6ab7",
+          "size": 30706,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/error.webp",
+          "sha256": "e18af164a1ee04c10e1939df387b73e2573258c18a51831ed6fd1ca25bfd87fd",
+          "size": 32248,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/slides.webp",
+          "sha256": "08499ffa751e07e3512bf1b0823a6a20de5591b601500e2a4cf8768503fc7f24",
+          "size": 26758,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "office",
+      "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Projekte aus einer Vorlage, einer Zip-Datei, einem Repository, Word oder Markdown.",
+              "Ein Editor mit Vorschlägen, eine Ansicht ohne Befehle und die fertige Seite daneben.",
+              "Gemeinsames Schreiben, Kommentare, vorgeschlagene Änderungen und ein Verlauf der Fassungen.",
+              "Repositories, Quellen über DOI und Zotero, jeweils von der Verwaltung eingeschaltet."
+            ],
+            "en": [
+              "Projects from a template, a zip file, a repository, Word or Markdown.",
+              "An editor with suggestions, a view without commands, and the finished page beside it.",
+              "Writing together, comments, suggested changes and a history of versions.",
+              "Repositories, sources by DOI and Zotero, each switched on by the administrator."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Write LaTeX together and see the finished page beside it.",
+      "descriptions": {
+        "de": "Schreibe Artikel, Abschlussarbeiten, Folien und Briefe in LaTeX, allein oder mit anderen. Die fertige Seite steht neben dem Text; ein Druck darauf führt zur Zeile und zurück.\n\nBeginne mit einer Vorlage oder bring ein Projekt als Zip-Datei mit, auch aus einem anderen LaTeX-Dienst. Befehle, Marken, Quellen und Dateinamen werden beim Tippen vorgeschlagen. Was nicht stimmt, steht in einfachen Worten an der Zeile, und die letzte gute Seite bleibt sichtbar.\n\nGesetzt wird auf deinem eigenen Gerät, mit den Paketen und Schriften von TeX Live und mit Biber. Es gibt keine Warteschlange, ein langes Dokument darf bis zu 15 Minuten brauchen, und das zweite Mal geht viel schneller als das erste.\n\nErwähne jemanden in einem Kommentar, und die Person erfährt es. Nimm Bilder aus Dateien, leg das PDF dort ab und finde jedes Projekt über seine Wörter in der Suche. Aus einem Dokument von Word oder Markdown wird ein Projekt.\n\nWenn die Verwaltung es erlaubt, bleibt ein Projekt mit einem Repository auf GitHub, GitLab, Gitea oder Forgejo auf gleichem Stand, eine Quelle findet sich über ihren DOI, und Listen kommen aus Zotero. Alle nutzen dafür einen eigenen Schlüssel.\n\nNoch nicht dabei: Chinesisch, Japanisch und Koreanisch, LuaLaTeX, ältere Jahrgänge von TeX Live und einige Schriftfamilien wie EB Garamond, Lato und Roboto. Mit XeLaTeX geht eine Schrift, wenn du ihre Datei ins Projekt legst. Fehlt etwas, nennt die App es an der Zeile.\n\nBeim ersten Mal werden der Setzer und die Pakete deines Dokuments geladen, etwa 13 MB bis zur ersten Seite. Sie bleiben auf deinem Gerät, deshalb geht es beim nächsten Mal schneller los.\n",
+        "en": "Write articles, theses, slides and letters in LaTeX, alone or with others. The finished page stands beside the text; a press on it leads to the line, and back.\n\nStart from a template or bring a project as a zip file, also one from another LaTeX service. Commands, labels, sources and file names are suggested while you type. What is wrong is said in plain words at its line, and the last good page stays in view.\n\nThe typesetting runs on your own device, with the packages and fonts of TeX Live and with Biber. There is no queue, a long document may take up to 15 minutes, and the second time is much faster than the first.\n\nMention people in a comment and they are told. Take pictures from Files, keep the PDF there, and find every project by its words in the search. A document from Word or Markdown becomes a project.\n\nIf the administrator allows it, a project is kept in step with a repository on GitHub, GitLab, Gitea or Forgejo, a source is found by its DOI, and lists come from Zotero. Everybody brings an own key.\n\nNot in it yet: Chinese, Japanese and Korean, LuaLaTeX, older years of TeX Live, and some font families such as EB Garamond, Lato and Roboto. A font works with XeLaTeX when you put its file into the project. When something is missing, the app names it at the line.\n\nThe first time, the typesetter and the packages of your document are loaded, about 13 MB until the first page. They stay on your device, so the next time starts faster.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/latex-v0.1.0/latex-0.1.0.acpkg",
+      "events": [],
+      "httpHosts": [
+        "doi.org",
+        "api.crossref.org",
+        "data.crosscite.org",
+        "api.github.com",
+        "codeload.github.com",
+        "gitlab.com",
+        "api.zotero.org"
+      ],
+      "icon": "assets/icon.svg",
+      "id": "latex",
+      "lookups": null,
+      "minAcloud": "0.8.4",
+      "name": "LaTeX",
+      "names": {
+        "de": "LaTeX",
+        "en": "LaTeX"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/config",
+        "acloud:platform/directory",
+        "acloud:platform/files",
+        "acloud:platform/http-client",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/notifications",
+        "acloud:platform/search",
+        "acloud:platform/secrets",
+        "acloud:platform/servers",
+        "acloud:platform/sql",
+        "acloud:surface",
+        "acloud:device-store"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Ein Artikel: links der Text, rechts die fertige Seite",
+            "en": "An article: its text on the left, the finished page on the right"
+          },
+          "file": "assets/write.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein falsch geschriebener Befehl wird unter dem Text in einfachen Worten erklärt",
+            "en": "A misspelt command is explained in plain words below the text"
+          },
+          "file": "assets/error.webp"
+        },
+        {
+          "alt": {
+            "de": "Folien in LaTeX, daneben die fertigen Folien",
+            "en": "Slides written in LaTeX, with the finished slides beside the text"
+          },
+          "file": "assets/slides.webp"
+        }
+      ],
+      "sha256": "c469391d710a8d2183f51c2cdbf1e7d340b660ecd56aca24f40ce4522a0b7274",
+      "signatureEd25519": "f22cfe4073ffdc6521dcc2982c434c5cccb24bcbbeec0b257cf3218427d4ad4ab485ac0486fb6229caf64c0b03ed5cd0023dcea4b8ae6ecf437e6e6071c06700",
+      "summaries": {
+        "de": "Zusammen LaTeX schreiben und die fertige Seite daneben sehen.",
+        "en": "Write LaTeX together and see the finished page beside it."
+      },
+      "version": "0.1.0",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
           "sha256": "f4195cd86a2d805bc38a8587abb391e550887257edef569bed4628717817f6fd",
           "size": 504,
           "type": "image/svg+xml"
@@ -934,6 +1304,32 @@
       "author": "",
       "category": "communication",
       "changelog": [
+        {
+          "date": "2027-01-01",
+          "entries": {
+            "de": [
+              "Du kannst eine E-Mail oder eine ganze Unterhaltung drucken.",
+              "Anhänge lassen sich in „Dateien“ sichern, alle auf einmal oder einzeln, ganze E-Mails auch. Eine Datei aus „Dateien“ kannst du als Link oder als Kopie senden.",
+              "Du kannst Postfächer bei anderen Anbietern verbinden, etwa web.de, GMX oder Posteo, und dort von hier aus lesen, suchen, schreiben und aufräumen. Die Administration erlaubt das zuerst.",
+              "Deine E-Mails werden signiert, damit andere Anbieter erkennen, dass sie wirklich von dir sind.",
+              "Sehr lange Unterhaltungen werden bis zur letzten E-Mail archiviert, gelöscht oder mit einem Label versehen. Dauert das länger, sagt Mail, dass der Rest folgt.",
+              "Du kannst an eine Gruppe schreiben, zu der du gehörst: Mail trägt ihre Personen ein.",
+              "Spam wird früher an dem erkannt, was du markierst. Wurde eine E-Mail von einem deiner Kontakte aus Versehen für Spam gehalten, kommt sie in den Posteingang zurück.",
+              "Für die Administration: Signierte E-Mails brauchen einen Eintrag im DNS deiner Domain. Unter Einstellungen, Domains steht, welcher es ist und ob er da ist."
+            ],
+            "en": [
+              "You can print a mail or a whole conversation.",
+              "Attachments are saved to Files, all at once or one by one, and whole mails too. A file from Files can be sent as a link or as a copy.",
+              "You can connect mailboxes at other providers, for example web.de, GMX or Posteo, and read, search, write and tidy up there from here. The administrator allows this first.",
+              "Your mail is signed, so that other providers can tell it is really from you.",
+              "Very long conversations are put away, deleted or labelled to the last mail. If that takes longer, Mail says that the rest follows.",
+              "You can write to a group you belong to: Mail fills in its people.",
+              "Spam is recognised sooner from what you mark. If mail from one of your contacts was taken for spam by mistake, it comes back to the inbox.",
+              "For administrators: signed mail needs an entry in the DNS of your domain. Settings, Domains shows which one, and whether it is there."
+            ]
+          },
+          "version": "0.8.13"
+        },
         {
           "date": "2026-12-28",
           "entries": {
@@ -1243,6 +1639,27 @@
             "de": "Meldet von Newslettern ab, wenn jemand das möchte",
             "en": "Unsubscribes from newsletters when a person asks for it"
           }
+        },
+        "mailbox": {
+          "hosts": "any",
+          "ports": [
+            993
+          ],
+          "why": {
+            "de": "Holt die Mail aus Postfächern, die Personen verbinden",
+            "en": "Fetches the mail of mailboxes that people connect"
+          }
+        },
+        "outlet": {
+          "hosts": "any",
+          "ports": [
+            465,
+            587
+          ],
+          "why": {
+            "de": "Verschickt die Mail aus Postfächern, die Personen verbinden",
+            "en": "Sends the mail of mailboxes that people connect"
+          }
         }
       },
       "description": "Your mail, quick to read and quick to answer.",
@@ -1250,7 +1667,7 @@
         "de": "Lies, beantworte und ordne deine E-Mails an einem Ort. Unterhaltungen bleiben zusammen, die Antwort öffnet sich daneben, und fast alles hat eine Taste.\n\nLeg E-Mails zurück, bis du sie brauchst, schreib jetzt und sende morgen früh, und hol eine Nachricht in den ersten Sekunden nach dem Senden zurück. Labels, Ordner und Filter sortieren neue E-Mails für dich, auch mit mehreren Bedingungen zugleich.\n\nDie Suche findet Wörter in den Nachrichten und Namen angehängter Dateien und versteht die Kurzformen, die du kennst, etwa from:, has:attachment oder older_than:1y.\n\nVorlagen und Signaturen sparen Tipparbeit, die Abwesenheitsnotiz antwortet, während du weg bist, und Dateien wandern aus Dateien in eine Nachricht und zurück.\n",
         "en": "Read, answer and sort your mail in one place. Conversations stay together, the reply opens beside them, and nearly everything has a key.\n\nPut mail away until you need it, write now and send tomorrow morning, and call a message back in the first seconds after sending it. Labels, folders and filters sort new mail for you, also with several conditions at once.\n\nSearch finds words inside messages and names of attached files, and understands the short forms you know, such as from:, has:attachment or older_than:1y.\n\nTemplates and signatures save typing, the absence reply answers while you are away, and files go from Files into a message and back.\n"
       },
-      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/mail-v0.8.12/mail-0.8.12.acpkg",
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/mail-v0.8.13/mail-0.8.13.acpkg",
       "events": [],
       "httpHosts": [],
       "icon": "assets/icon.svg",
@@ -1261,7 +1678,7 @@
           "en": "Tells real senders from forged ones"
         }
       },
-      "minAcloud": "0.8.0",
+      "minAcloud": "0.8.4",
       "name": "Mail",
       "names": {
         "de": "E-Mail",
@@ -1306,6 +1723,7 @@
         "acloud:platform/live",
         "acloud:platform/notifications",
         "acloud:platform/search",
+        "acloud:platform/secrets",
         "acloud:platform/sql",
         "acloud:surface"
       ],
@@ -1339,13 +1757,13 @@
           "file": "assets/dark.png"
         }
       ],
-      "sha256": "60108f3619dc943126057cc84fd8d9d594f08f8637c48c2ae1cb19c39a6a54bf",
-      "signatureEd25519": "91ee7e725a0c777f27e440a7e84203739312c1e23b2bea1b116d397beaddb5ef2ad12f76d32c51c7dba7c0012feb2c2122df0af2b9e748f83f87fff558579302",
+      "sha256": "fb6a59c28c92495ad6d8bc90df94cbe6564a9ed68909fb184e7cbbabb11a0432",
+      "signatureEd25519": "4868d8571eea28b2b2fd6271e5b0a759f591abeec694e7ece398f0ba61e39a6231245016bb998e24721541fcfe995c989b54a27b5477ce7c1ef4fed45d711100",
       "summaries": {
         "de": "Deine E-Mails, schnell gelesen und schnell beantwortet.",
         "en": "Your mail, quick to read and quick to answer."
       },
-      "version": "0.8.12",
+      "version": "0.8.13",
       "video": null
     },
     {
@@ -1733,6 +2151,114 @@
       "artwork": [
         {
           "path": "assets/icon.svg",
+          "sha256": "fdb727b777993a11f67f27a557a26ba44db39295d10a7d14b3ccd9e61800e238",
+          "size": 576,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/chart.webp",
+          "sha256": "98fc90842099f131b383ae3cef3d5fc00ffa0ecf1a5ed2bfe8218ee0eee138ed",
+          "size": 102980,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/moved.webp",
+          "sha256": "44e7e7b172bf537dab9afb5a231ce7ace571f995b4efb7398e7f423e9187d539",
+          "size": 102164,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/preview.webp",
+          "sha256": "350eaa929cf77f680d4b40bc3328a5256267e9c93693a0c9a53e50a3cf5dd0a4",
+          "size": 57220,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "office",
+      "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Die erste Version."
+            ],
+            "en": [
+              "The first version."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Who does what, and who leads whom.",
+      "descriptions": {
+        "de": "Sieh deine Firma auf einen Blick: wer wen leitet, wer in welcher Abteilung arbeitet und wen man anruft. Die Suche findet Namen, Titel und Abteilungen.\n\nZieh eine Person zu einer anderen Leitung und nimm es mit einer Taste zurück. Eine Änderung kann auf ihren Tag warten. Offene Stellen bleiben im Organigramm, bis jemand sie besetzt.\n\nBring deine Leute aus Excel oder CSV mit. Die App zeigt vorher, was sich ändert, und dieselbe Datei lässt sich jederzeit noch einmal einlesen.\n",
+        "en": "See your company at a glance: who leads whom, who works in which department, and whom to call. Search finds a name, a title or a department.\n\nMove a person to another lead by dragging, and take it back with one key. A change can wait for its day. Open positions stay in the chart until somebody fills them.\n\nBring your people along from Excel or CSV. The app shows first what will change, and the same file can be read again at any time.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/orgchart-v0.1.0/orgchart-0.1.0.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "orgchart",
+      "lookups": null,
+      "minAcloud": "0.8.4",
+      "name": "Org chart",
+      "names": {
+        "de": "Organigramm",
+        "en": "Org chart"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/directory",
+        "acloud:platform/files",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/search",
+        "acloud:platform/sql",
+        "acloud:surface",
+        "acloud:platform/assistant-tools"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Eine Firma von oben nach unten, daneben die Karte einer Person mit ihrem Team",
+            "en": "A company from the top down, beside it the card of one person with their team"
+          },
+          "file": "assets/chart.webp"
+        },
+        {
+          "alt": {
+            "de": "Eine Person wird zu einer anderen Leitung gezogen",
+            "en": "A person is dragged to another lead"
+          },
+          "file": "assets/moved.webp"
+        },
+        {
+          "alt": {
+            "de": "Bevor eine Liste übernommen wird, zeigt die App, wer neu ist und was sich ändert",
+            "en": "Before a list is taken over, the app shows who is new and what changes"
+          },
+          "file": "assets/preview.webp"
+        }
+      ],
+      "sha256": "5cab40c09293aad8f312043fd2d8168f06f4a462395d0e483d111f42125cfd00",
+      "signatureEd25519": "009b00250c15be2fbf09112e2bf0a64d646990bc61e835035b161b64da93292e8c3128888f4bb9d71fd95cc4a2a730f7dd4463c39bcccb8793b62bfc1e365c0f",
+      "summaries": {
+        "de": "Wer macht was, und wer leitet wen.",
+        "en": "Who does what, and who leads whom."
+      },
+      "version": "0.1.0",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
           "sha256": "0fa0e000ca149dd287c6510383dddfdb1a1dc8a4bc93b134a7e31950fb032b6b",
           "size": 542,
           "type": "image/svg+xml"
@@ -1919,6 +2445,134 @@
         "en": "Read, edit, comment, sign, redact and arrange PDF files, right where they are."
       },
       "version": "0.3.3",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "68a38fd28ab02d80367fcb36f8d27e18d0442c8ec754314de0aa42926a4db05a",
+          "size": 465,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/timeline.webp",
+          "sha256": "8c573dc19be1ca0589d4650ca7184b403a67b646f64f6bebaccad543bb8b4e12",
+          "size": 228790,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/large.webp",
+          "sha256": "247bd64f644d248f081926bd464af3a27f20df978afbbbf432e61e629ba6578c",
+          "size": 147500,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/album.webp",
+          "sha256": "9614c9ef59e0eb3af53592fe9b7710da744b2aed2a72495302a9a8b37c155adb",
+          "size": 88246,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/phone.webp",
+          "sha256": "3aa8a637ec35507373ca3a637649cde087a038469bf7ba33dd1ce19b8a5a0a02",
+          "size": 86190,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "productivity",
+      "changelog": [
+        {
+          "date": "2026-12-29",
+          "entries": {
+            "de": [
+              "Die Zeitleiste aller Fotos und Videos in den Ordnern, die du wählst.",
+              "Alben, für dich oder mit anderen geteilt, und die Bilder dieser Woche aus früheren Jahren.",
+              "Eine Karte, eine Suche nach Tag, Ort und Kamera, doppelte Bilder, und Drehen, Zuschneiden, Licht und Farbe.",
+              "Ein Bild in den Papierkorb von Dateien legen, auch rückgängig.",
+              "Personen in deinen Bildern, aus, bis du es für dich einschaltest."
+            ],
+            "en": [
+              "The timeline of all photos and videos in the folders you choose.",
+              "Albums, alone or shared with others, and the pictures of this week in earlier years.",
+              "A map, a search by day, place and camera, duplicates, and turning, cropping, light and colour.",
+              "Deleting a picture into the trash of Files, with undo.",
+              "People in your pictures, off until you switch it on for yourself."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "All your photos and videos by the day they were taken, right from your files.",
+      "descriptions": {
+        "de": "Wähle die Ordner mit deinen Fotos, und Fotos zeigt sie auf einer Zeitleiste, egal wie viele es sind. Spring zu einem Monat, öffne ein Bild, vergrößere es, spiel ein Video ab, markiere Favoriten und leg weg, was du nicht jeden Tag sehen willst.\n\nLeg Bilder in Alben und teile sie, sieh auf einer Karte, wo sie entstanden sind, such nach Tag, Ort oder Kamera, finde doppelte und dreh, beschneide oder erhelle ein Bild. Wenn du magst, findet Fotos auch die Personen in deinen Bildern. Das ist aus, bis du es für dich einschaltest, es kann sich irren, und beim Ausschalten wird alles über Gesichter gelöscht.\n\nDie Dateien bleiben in Dateien, wo sie sind. Was du dort änderst, verschiebst oder löschst, folgt hier sofort. Nur du siehst deine Zeitleiste, und kein Bild, kein Ort und kein Name verlässt deine Cloud.\n",
+        "en": "Choose the folders with your photos, and Photos shows them on one timeline, however many there are. Jump to a month, open a picture, zoom in, play a video, mark favourites and put away what you do not want to see every day.\n\nPut pictures into albums and share them, see on a map where they were taken, search by day, place or camera, find duplicates, and turn, crop or brighten a picture. If you like, Photos also finds the people in your pictures. That is off until you switch it on for yourself, it can be wrong, and switching it off deletes everything about faces.\n\nThe files stay in Files, where they are. What you change, move or delete there follows here at once. Only you see your timeline, and no picture, place or name leaves your cloud.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/photos-v0.1.0/photos-0.1.0.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "photos",
+      "lookups": null,
+      "minAcloud": "0.8.4",
+      "name": "Photos",
+      "names": {
+        "de": "Fotos",
+        "en": "Photos"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/authorization",
+        "acloud:platform/blobs",
+        "acloud:platform/config",
+        "acloud:platform/directory",
+        "acloud:platform/files",
+        "acloud:platform/identity",
+        "acloud:platform/live",
+        "acloud:platform/search",
+        "acloud:platform/sql",
+        "acloud:surface"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Die Zeitleiste mit den Tagen über den Bildern und der Leiste rechts, die zu einem Monat springt",
+            "en": "The timeline with the days above the pictures and the bar on the right that jumps to a month"
+          },
+          "file": "assets/timeline.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Bild in der großen Ansicht, mit seinem Tag und den Knöpfen für Favorit, Herunterladen, Archiv und Details",
+            "en": "One picture in the large view, with its day and the buttons for favourite, download, archive and details"
+          },
+          "file": "assets/large.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein Album und die Personen, mit denen es geteilt ist",
+            "en": "An album and the people it is shared with"
+          },
+          "file": "assets/album.webp"
+        },
+        {
+          "alt": {
+            "de": "Die Zeitleiste und ein Bild auf einem Telefon, in der dunklen Ansicht",
+            "en": "The timeline and a picture on a phone, in the dark look"
+          },
+          "file": "assets/phone.webp"
+        }
+      ],
+      "sha256": "251d29efeb8754728589e42b288d774c734efa034d49160e5347976c53509e60",
+      "signatureEd25519": "56a862278343b6efb43759d6673b0c34989b1222dc264094d722195aa105f49c33322b6ffeb5f9d2d8b9e3bda73b5804ae551f23e5279181b42cc0709e930704",
+      "summaries": {
+        "de": "Alle deine Fotos und Videos nach dem Tag der Aufnahme, direkt aus deinen Dateien.",
+        "en": "All your photos and videos by the day they were taken, right from your files."
+      },
+      "version": "0.1.0",
       "video": null
     },
     {
@@ -2302,6 +2956,127 @@
         "en": "Plan work with issues, boards, sprints and reports."
       },
       "version": "3.9.0",
+      "video": null
+    },
+    {
+      "artwork": [
+        {
+          "path": "assets/icon.svg",
+          "sha256": "22aeac6e7770fa2980a6cad6695efc4edb7ebfbd3ed129a2909556f9da87b9df",
+          "size": 525,
+          "type": "image/svg+xml"
+        },
+        {
+          "path": "assets/board.webp",
+          "sha256": "2eca9ec0ed7970df59676b6d10f2cfd52e3f005e2c39837abaf6f5ec6de8a6d3",
+          "size": 82380,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/voting.webp",
+          "sha256": "9965a080ecea52bcfe212546d4b97203ad6a70dcd1d385d9b31e3deb91a24113",
+          "size": 88478,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/comments.webp",
+          "sha256": "8737faa76ec6522308a0b724b2df4d723da14b786f41505be241fdb0fec752b9",
+          "size": 88544,
+          "type": "image/webp"
+        },
+        {
+          "path": "assets/dark.webp",
+          "sha256": "d62d82c636380b5993d2edb1bb6cb365787e4409d8c43f21970d42a23003f04b",
+          "size": 81352,
+          "type": "image/webp"
+        }
+      ],
+      "author": "",
+      "category": "office",
+      "changelog": [
+        {
+          "date": "2026-12-30",
+          "entries": {
+            "de": [
+              "Gemeinsam auf einem Board zeichnen und schreiben, mit Vorlagen, Kommentaren, Abstimmung, Uhr und Rahmen zum Vorführen.",
+              "Als Bild, SVG oder PDF speichern und drucken."
+            ],
+            "en": [
+              "Draw and write together on one board, with templates, comments, voting, a timer and frames to present.",
+              "Save as a picture, SVG or PDF, and print."
+            ]
+          },
+          "version": "0.1.0"
+        }
+      ],
+      "connects": {},
+      "description": "Think together on one large board: notes, shapes, arrows and pictures.",
+      "descriptions": {
+        "de": "Ein Board ohne Rand für Notizzettel, Text, Formen, Pfeile, Zeichnungen und Bilder. Pfeile bleiben verbunden, wenn du verschiebst, worauf sie zeigen. Gruppiere, richte aus und räume auf, was du ausgewählt hast, und halte Bereiche in Rahmen zusammen. Fang mit einem leeren Board an oder mit einer Vorlage: Rückblick, Plan, Aufgaben, Woche, Mindmap oder Ablauf.\n\nMehrere Personen arbeiten gleichzeitig an einem Board und sehen gegenseitig ihre Zeiger. Schreibt Kommentare an die Stelle, um die es geht, stimmt ab, ohne die Stimmen der anderen vor dem Ende zu sehen, stellt eine Uhr und führt Rahmen für Rahmen vor. Reißt die Verbindung ab, arbeite einfach weiter: Deine Änderungen folgen, sobald sie wieder da ist.\n\nEin Board ist eine gewöhnliche Datei in Dateien. Dort teilst, kopierst, verschiebst und stellst du es wieder her, und alle haben die Rechte, die sie an der Datei haben. Das Format ist offen, deshalb kann auch Excalidraw es lesen. Speichere ein Board oder einen Teil davon als Bild, SVG oder PDF, oder drucke es.\n",
+        "en": "A board without edges for notes, text, shapes, arrows, drawings and pictures. Arrows stay attached when you move what they point to. Group, align and tidy up what you have chosen, and keep areas together in frames. Begin with an empty board or with a template: looking back, plan, tasks, week, mind map or flow.\n\nSeveral people work on a board at the same time and see each other's pointers. Write comments at the place they are about, let everybody vote without seeing the votes of the others until the end, set a timer, and present frame by frame. If the connection breaks, go on working: your changes follow as soon as it is back.\n\nA board is an ordinary file in Files. You share, copy, move and restore it there, and everybody has the rights they have on the file. The format is open, so Excalidraw can read it too. Save a board or a part of it as a picture, SVG or PDF, or print it.\n"
+      },
+      "downloadUrl": "https://github.com/a-cloud-dev/plugins/releases/download/whiteboard-v0.1.0/whiteboard-0.1.0.acpkg",
+      "events": [],
+      "httpHosts": [],
+      "icon": "assets/icon.svg",
+      "id": "whiteboard",
+      "lookups": null,
+      "minAcloud": "0.8.4",
+      "name": "Whiteboard",
+      "names": {
+        "de": "Whiteboard",
+        "en": "Whiteboard"
+      },
+      "ports": [],
+      "runtime": "component",
+      "scopes": [
+        "acloud:platform/blobs",
+        "acloud:platform/directory",
+        "acloud:platform/files",
+        "acloud:platform/identity",
+        "acloud:platform/jobs",
+        "acloud:platform/live",
+        "acloud:platform/notifications",
+        "acloud:platform/sql",
+        "acloud:surface"
+      ],
+      "screenshots": [
+        {
+          "alt": {
+            "de": "Ein Board mit bunten Notizzetteln in drei Spalten, darunter ein Ablauf und die Zeiger von zwei anderen",
+            "en": "A board with coloured notes in three columns, a flow below and the pointers of two others"
+          },
+          "file": "assets/board.webp"
+        },
+        {
+          "alt": {
+            "de": "Eine Abstimmung läuft: Stimmen an den Notizzetteln, darüber eine Uhr",
+            "en": "A voting is running: votes on the notes, a timer above"
+          },
+          "file": "assets/voting.webp"
+        },
+        {
+          "alt": {
+            "de": "Zwei Kommentare neben dem Board, ihre Stellen sind darauf markiert",
+            "en": "Two comments beside the board, with their places marked on it"
+          },
+          "file": "assets/comments.webp"
+        },
+        {
+          "alt": {
+            "de": "Ein solches Board in dunklen Farben",
+            "en": "The same kind of board in dark colours"
+          },
+          "file": "assets/dark.webp"
+        }
+      ],
+      "sha256": "014a33a6e47835637a4224b753be02bc8d7f55e1519834787e751385e02210b4",
+      "signatureEd25519": "c2abb1b93e185422a4512e9404dd0e040431ef3689ad11e0392a2d73abc3d8b0c5ccac467cfbcd964b2ca81e6d457d0b6b23a337425d857dc3612f403395120c",
+      "summaries": {
+        "de": "Gemeinsam auf einem großen Board denken: Notizzettel, Formen, Pfeile und Bilder.",
+        "en": "Think together on one large board: notes, shapes, arrows and pictures."
+      },
+      "version": "0.1.0",
       "video": null
     },
     {
